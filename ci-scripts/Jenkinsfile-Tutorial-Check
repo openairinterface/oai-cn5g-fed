@@ -41,6 +41,7 @@ run_mongo_db = true
 run_qos = true
 run_ethernet_pdu = true
 run_framed_routing = true
+run_paging = true
 
 //-------------------------------------------------------------------------------
 // Pipeline start
@@ -146,6 +147,7 @@ pipeline {
                 run_qos = true
                 run_ethernet_pdu = false
                 run_framed_routing = false
+                run_paging = false
               }
             }
             if (ii == AMF) {
@@ -162,6 +164,7 @@ pipeline {
                 run_qos = true
                 run_ethernet_pdu = false
                 run_framed_routing = false
+                run_paging = true
               }
             }
             if (ii == SMF) {
@@ -178,6 +181,7 @@ pipeline {
                 run_qos = true
                 run_ethernet_pdu = true
                 run_framed_routing = true
+                run_paging = true
               }
             }
             if (ii == UPF) {
@@ -194,6 +198,7 @@ pipeline {
                 run_qos = true
                 run_ethernet_pdu = true
                 run_framed_routing = true
+                run_paging = true
               }
             }
             if (ii == AUSF) {
@@ -210,6 +215,7 @@ pipeline {
                 run_qos = true
                 run_ethernet_pdu = false
                 run_framed_routing = false
+                run_paging = false
               }
             }
             if (ii == UDM) {
@@ -226,6 +232,7 @@ pipeline {
                 run_qos = true
                 run_ethernet_pdu = false
                 run_framed_routing = true
+                run_paging = false
               }
             }
             if (ii == UDR) {
@@ -242,6 +249,7 @@ pipeline {
                 run_qos = true
                 run_ethernet_pdu = false
                 run_framed_routing = true
+                run_paging = false
               }
             }
             if (ii == NSSF) {
@@ -258,6 +266,7 @@ pipeline {
                 run_qos = false
                 run_ethernet_pdu = false
                 run_framed_routing = false
+                run_paging = false
               }
             }
             if (ii == PCF) {
@@ -274,6 +283,7 @@ pipeline {
                 run_qos = true
                 run_ethernet_pdu = false
                 run_framed_routing = false
+                run_paging = false
               }
             }
           }
@@ -351,6 +361,31 @@ pipeline {
             echo "Basic Deployment Tutorial FAILED"
           }
           archivesArtifacts('docker-compose/docker-compose-basic-nrf.yaml', 'basic-deployment')
+          cleanUpDockerCompose('docker-compose/docker-compose-basic-nrf.yaml')
+        }
+      }
+    }
+    stage ('Check Paging With PacketRusher Tutorial') {
+      when { expression {run_paging} }
+      steps {
+        script {
+          updateDockerCompose('docker-compose/docker-compose-basic-nrf.yaml', ranTag)
+          dir ('ci-scripts') {
+            // Tee will make the command always pass
+            // Please use the same log name as the folder used in the tutorial
+            sh './checkTutorial.py --tutorial DEPLOY_SA5G_PAGING_WITH_PACKETRUSHER.md | tee ../archives/paging-packetrusher.log'
+          }
+          try {
+            sh 'grep -l "is PASS" archives/paging-packetrusher.log > /dev/null'
+            echo "Paging With PacketRusher Tutorial PASSED"
+          } catch (Exception e) {
+            currentBuild.result = 'FAILURE'
+            echo "Paging With PacketRusher Tutorial FAILED"
+          }
+          archivesArtifacts('docker-compose/docker-compose-basic-nrf.yaml', 'paging-packetrusher')
+          archivesArtifacts('docker-compose/ran-conf/packetrusher.yaml', 'paging-packetrusher')
+          // The tutorial edits both files and only reverts them when it runs to the end
+          sh 'git checkout -- docker-compose/conf/basic_nrf_config.yaml docker-compose/ran-conf/packetrusher.yaml'
           cleanUpDockerCompose('docker-compose/docker-compose-basic-nrf.yaml')
         }
       }
