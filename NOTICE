@@ -121,3 +121,11 @@ Files: docker-compose/conf/mini_qos_phine_af_config.yaml
 NOTE: Modified: adapted the configuration for the OAI PCF
 
 ------------------------------------------------------------------
+
+ocudu gNB configuration
+Source: https://gitlab.com/ocudu/ocudu
+Author: Software Radio Systems Limited
+License: BSD-3-Clause-Open-MPI
+Files: test/template/ocudu.yml
+
+------------------------------------------------------------------
