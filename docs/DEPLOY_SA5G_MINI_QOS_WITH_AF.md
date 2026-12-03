@@ -96,8 +96,8 @@ There is **no NRF, UDR, UDM or AUSF container**:
 
 * The AMF authenticates the UE with its internal AUSF/UDM
   (`amf.support_features_options.enable_simple_scenario: yes`), reading the
-  subscriber key from the legacy `users` table in
-  [database/oai_db1.sql](../docker-compose/database/oai_db1.sql). MySQL is the
+  subscriber key from the `AuthenticationSubscription` table in
+  [database/oai_db2.sql](../docker-compose/database/oai_db2.sql). MySQL is the
   only reason a fifth core container exists.
 * The SMF takes the PCF from the static `nfs:` section. It would do that even
   with an NRF present: `discover_pcf` is hardcoded to `false` in the SMF
