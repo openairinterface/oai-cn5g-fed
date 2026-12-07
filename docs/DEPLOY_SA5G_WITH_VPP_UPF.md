@@ -371,7 +371,7 @@ Now create asymmetrical traffic with iperf3 in Downlink:
 
 ``` shell
 docker-compose-host $: docker exec -d gnbsim-vpp /bin/bash -c "nohup iperf3 -B 12.1.1.2 -s -i 1 > /tmp/iperf-server-dl.log 2>&1"
-docker-compose-host $: sleep 1
+docker-compose-host $: timeout 10 docker exec gnbsim-vpp sh -c 'until ss -H -ltn "sport = :5201" | grep -q .; do sleep 0.2; done'
 docker-compose-host $: docker exec oai-ext-dn iperf3 -c 12.1.1.2 -t 20 -i 1
 docker-compose-host $: sleep 10
 docker-compose-host $: docker logs oai-smf > /tmp/oai/vpp-upf-gnbsim/smf.log 2>&1

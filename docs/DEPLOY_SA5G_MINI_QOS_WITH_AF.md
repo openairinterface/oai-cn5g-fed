@@ -199,6 +199,8 @@ correctly scoped rule must leave it alone.
 ``` shell
 docker-compose-host $: docker exec -d oai-nr-ue-basic iperf3 -s -B 12.1.1.2 -p 5000
 docker-compose-host $: docker exec -d oai-nr-ue-basic iperf3 -s -B 12.1.1.2 -p 5001
+docker-compose-host $: timeout 10 docker exec oai-nr-ue-basic sh -c 'until ss -H -ltn "sport = :5000" | grep -q .; do sleep 0.2; done'
+docker-compose-host $: timeout 10 docker exec oai-nr-ue-basic sh -c 'until ss -H -ltn "sport = :5001" | grep -q .; do sleep 0.2; done'
 docker-compose-host $: docker exec oai-ext-dn iperf3 -t 6 -O 1 -c 12.1.1.2 -p 5000 -B 192.168.70.135
 docker-compose-host $: docker exec oai-ext-dn iperf3 -t 6 -O 1 -c 12.1.1.2 -p 5001 -B 192.168.70.135
 ```
