@@ -1,0 +1,671 @@
+2026-12-07T01:31:06.244610824Z 
+2026-12-07T01:31:06.244645700Z                   [94m▓▓▓▓▓▓[97m╗  [94m▓▓▓▓▓[97m╗ [94m▓▓[97m╗  [92m▓▓  [97m▓▓  [97m▓▓[92m▓▓▓▓  [92m▓▓[97m▓▓[92m▓▓[97m▓▓[0m
+2026-12-07T01:31:06.244652755Z                  [94m▓▓[97m╔═══[94m▓▓[97m╗[94m▓▓[97m╔══[94m▓▓[97m╗[94m▓▓[97m║  [97m▓▓  [92m▓▓  [92m▓▓  [97m▓▓  [92m▓▓      [0m
+2026-12-07T01:31:06.244656338Z                  [94m▓▓[97m║   [94m▓▓[97m║[94m▓▓▓▓▓▓▓[97m║[94m▓▓[97m║  [92m▓▓  [97m▓▓  [97m▓▓[92m▓▓▓▓  [92m▓▓▓▓[97m▓▓  [0m
+2026-12-07T01:31:06.244660004Z                  [94m▓▓[97m║   [94m▓▓[97m║[94m▓▓[97m╔══[94m▓▓[97m║[94m▓▓[97m║  [97m▓▓  [92m▓▓  [92m▓▓      [97m▓▓      [0m
+2026-12-07T01:31:06.244663352Z                  [97m╚[94m▓▓▓▓▓▓[97m╔╝[94m▓▓[97m║  [94m▓▓[97m║[94m▓▓[97m║  [92m▓▓[97m▓▓[92m▓▓  [92m▓▓      [97m▓▓  [33mv3.0[0m
+2026-12-07T01:31:06.244666847Z                   [97m╚═════╝ ╚═╝  ╚═╝╚═╝[0m
+2026-12-07T01:31:06.244669442Z                  [2;37m───────────────────────────────────────────────────────────────[0m
+2026-12-07T01:31:06.244672307Z                  [96mOpenAirInterface[2;37m  ·  [92mUser Plane Function[2;37m  ·  [92m5G Core · N4[0m
+2026-12-07T01:31:06.244675037Z                  [37m3GPP TS 29.244  ·  PFCP V17.10.0  ·  Release 17[0m
+2026-12-07T01:31:06.244677517Z                  [33m© OpenAirInterface Software Alliance[0m
+2026-12-07T01:31:06.244679941Z 
+2026-12-07T01:31:06.244682151Z Trying to read .yaml configuration file: /openair-upf/etc/config.yaml
+2026-12-07T01:31:06.244684509Z LTTNG Tracing disabled at build-time!
+2026-12-07T01:31:06.244686806Z [2026-12-07 02:31:06.243] [upf_app] [start] ==============================================================================
+2026-12-07T01:31:06.244689206Z [2026-12-07 02:31:06.244] [upf_app] [start]                      5G User Plane Function (UPF)
+2026-12-07T01:31:06.244691529Z [2026-12-07 02:31:06.244] [upf_app] [start]                         OpenAirInterface
+2026-12-07T01:31:06.244693852Z [2026-12-07 02:31:06.244] [upf_app] [start]                       3GPP Rel-17 Compliant
+2026-12-07T01:31:06.244697365Z [2026-12-07 02:31:06.244] [upf_app] [start] ==============================================================================
+2026-12-07T01:31:06.244699846Z [2026-12-07 02:31:06.244] [upf_app] [start] 
+2026-12-07T01:31:06.244702225Z [2026-12-07 02:31:06.244] [upf_app] [start] ┌─────────────────────────────────────────────────────────────────────────────┐
+2026-12-07T01:31:06.244711425Z [2026-12-07 02:31:06.244] [upf_app] [start] │                           VERSION INFORMATION                               │
+2026-12-07T01:31:06.244714884Z [2026-12-07 02:31:06.244] [upf_app] [start] ├──────────────────────────────┬──────────────────────────────────────────────┤
+2026-12-07T01:31:06.244718274Z [2026-12-07 02:31:06.244] [upf_app] [start] │ Git Branch                   │ hr-roaming-support                           │
+2026-12-07T01:31:06.244721845Z [2026-12-07 02:31:06.244] [upf_app] [start] │ Git Commit Hash              │ 0f33716                                      │
+2026-12-07T01:31:06.244725559Z [2026-12-07 02:31:06.244] [upf_app] [start] │ Git Commit Date              │ Sun Dec 6 14:35:29 2026 +0100                │
+2026-12-07T01:31:06.244769866Z [2026-12-07 02:31:06.244] [upf_app] [start] │ Build Time                   │ 2026-12-06 21:00:11                          │
+2026-12-07T01:31:06.244790075Z [2026-12-07 02:31:06.244] [upf_app] [start] │ 3GPP Release                 │ Rel-17                                       │
+2026-12-07T01:31:06.244812033Z [2026-12-07 02:31:06.244] [upf_app] [start] ├──────────────────────────────┼──────────────────────────────────────────────┤
+2026-12-07T01:31:06.244901933Z [2026-12-07 02:31:06.244] [upf_app] [start] │ Kernel Version               │ 7.0.0-38-generic                             │
+2026-12-07T01:31:06.244960392Z [2026-12-07 02:31:06.244] [upf_app] [start] │ libbpf Version               │ 1.5                                          │
+2026-12-07T01:31:06.244992146Z [2026-12-07 02:31:06.244] [upf_app] [start] │ Compiler                     │ GCC 13.3.0                                   │
+2026-12-07T01:31:06.245021715Z [2026-12-07 02:31:06.244] [upf_app] [start] │ Architecture                 │ x86_64                                       │
+2026-12-07T01:31:06.245052452Z [2026-12-07 02:31:06.244] [upf_app] [start] │ System Uptime                │ 5d 13h 17m                                   │
+2026-12-07T01:31:06.245078842Z [2026-12-07 02:31:06.244] [upf_app] [start] │ UPF Process Uptime           │ 0d 0h 0m                                     │
+2026-12-07T01:31:06.245109632Z [2026-12-07 02:31:06.244] [upf_app] [start] ├──────────────────────────────┼──────────────────────────────────────────────┤
+2026-12-07T01:31:06.245149869Z [2026-12-07 02:31:06.244] [upf_app] [start] │ Bug Reports                  │ openaircn-user@lists.eurecom.fr              │
+2026-12-07T01:31:06.245193549Z [2026-12-07 02:31:06.244] [upf_app] [start] └──────────────────────────────┴──────────────────────────────────────────────┘
+2026-12-07T01:31:06.245266813Z [2026-12-07 02:31:06.244] [upf_app] [start] 
+2026-12-07T01:31:06.245298037Z [2026-12-07 02:31:06.244] [upf_app] [start] Options parsed
+2026-12-07T01:31:06.245331550Z [2026-12-07 02:31:06.244] [config ] [info] Reading NF configuration from /openair-upf/etc/config.yaml
+2026-12-07T01:31:06.263359390Z [2026-12-07 02:31:06.263] [config ] [debug] Unknown NF amf in configuration. Ignored
+2026-12-07T01:31:06.263377697Z [2026-12-07 02:31:06.263] [config ] [debug] Unknown NF udm in configuration. Ignored
+2026-12-07T01:31:06.263381718Z [2026-12-07 02:31:06.263] [config ] [debug] Unknown NF udr in configuration. Ignored
+2026-12-07T01:31:06.263384909Z [2026-12-07 02:31:06.263] [config ] [debug] Unknown NF ausf in configuration. Ignored
+2026-12-07T01:31:06.263388001Z [2026-12-07 02:31:06.263] [config ] [debug] Unknown NF sepp in configuration. Ignored
+2026-12-07T01:31:06.263392454Z [2026-12-07 02:31:06.263] [config ] [warning] SNAT (Source Network Address Translation) requested but not implemented within UPF - forcing to disabled. Check the Ext-DN for SNAT configuration
+2026-12-07T01:31:06.264600235Z [2026-12-07 02:31:06.264] [config ] [debug] Validating configuration of log_level
+2026-12-07T01:31:06.264649660Z [2026-12-07 02:31:06.264] [config ] [debug] Validating configuration of register_nf
+2026-12-07T01:31:06.264657989Z [2026-12-07 02:31:06.264] [config ] [debug] Validating configuration of http_version
+2026-12-07T01:31:06.264663014Z [2026-12-07 02:31:06.264] [config ] [debug] Validating configuration of http_request_timeout
+2026-12-07T01:31:06.264666122Z [2026-12-07 02:31:06.264] [config ] [debug] Validating configuration of NRF
+2026-12-07T01:31:06.266174703Z [2026-12-07 02:31:06.266] [config ] [debug] Validating configuration of SMF
+2026-12-07T01:31:06.266185070Z [2026-12-07 02:31:06.266] [config ] [debug] Validating configuration of UPF Configuration
+2026-12-07T01:31:06.270590390Z [2026-12-07 02:31:06.270] [config ] [debug] Validating configuration of DNN
+2026-12-07T01:31:06.271567326Z [2026-12-07 02:31:06.271] [config ] [debug] Validating configuration of DNN
+2026-12-07T01:31:06.272546589Z [2026-12-07 02:31:06.272] [config ] [debug] Validating configuration of DNN
+2026-12-07T01:31:06.273620134Z [2026-12-07 02:31:06.273] [config ] [debug] Validating configuration of DNN
+2026-12-07T01:31:06.274615704Z [2026-12-07 02:31:06.274] [config ] [warning] The IPv6 prefix / length  is not valid
+2026-12-07T01:31:06.274626135Z [2026-12-07 02:31:06.274] [config ] [debug] Validating configuration of database
+2026-12-07T01:31:06.274630393Z [2026-12-07 02:31:06.274] [common] [debug] Resolving a DNS (name localhost)
+2026-12-07T01:31:06.274634068Z [2026-12-07 02:31:06.274] [common] [debug] Resolving DNS Try #0
+2026-12-07T01:31:06.276538441Z [2026-12-07 02:31:06.276] [common] [debug] Resolved a DNS (name localhost, protocol http): Ip Addr ::1, port 80
+2026-12-07T01:31:06.276570484Z [2026-12-07 02:31:06.276] [common] [debug] Resolved a DNS (name localhost, protocol http): Ip Addr 127.0.0.1, port 80
+2026-12-07T01:31:06.276574904Z [2026-12-07 02:31:06.276] [config ] [info] Datapath configuration transferred: max_pdu_sessions=100, max_upf_interfaces=4, max_arp_entries=256, n3_rx_threads=1, dl_rx_queues=1, qos_burst_ms=400, qos_shape_ms=0, qos_shape_ul_ms=0
+2026-12-07T01:31:06.276648752Z [2026-12-07 02:31:06.276] [config ] [debug] PDN Network validation for UE Subnet:  12.2.1.128 
+2026-12-07T01:31:06.276655792Z [2026-12-07 02:31:06.276] [config ] [debug] IP Pool :  12.2.1.129 - 12.2.1.254
+2026-12-07T01:31:06.276659663Z [2026-12-07 02:31:06.276] [config ] [debug] PDN Network validation for UE Subnet:  12.1.1.64 
+2026-12-07T01:31:06.276663115Z [2026-12-07 02:31:06.276] [config ] [debug] IP Pool :  12.1.1.65 - 12.1.1.126
+2026-12-07T01:31:06.276666882Z [2026-12-07 02:31:06.276] [config ] [debug] PDN Network validation for UE Subnet:  12.1.1.0 
+2026-12-07T01:31:06.276669540Z [2026-12-07 02:31:06.276] [config ] [debug] IP Pool :  12.1.1.1 - 12.1.1.62
+2026-12-07T01:31:06.276673002Z [2026-12-07 02:31:06.276] [config ] [debug] PDN Network validation for UE Subnet:  14.1.1.2 
+2026-12-07T01:31:06.276676246Z [2026-12-07 02:31:06.276] [config ] [debug] IP Pool :  14.1.1.1 - 14.1.1.254
+2026-12-07T01:31:06.276689251Z [2026-12-07 02:31:06.276] [config ] [info] ==== OPENAIRINTERFACE upf vBranch: hr-roaming-support Abrev. Hash: 0f33716 Date: Sun Dec 6 14:35:29 2026 +0100 ====
+2026-12-07T01:31:06.276692330Z [2026-12-07 02:31:06.276] [config ] [info] Basic Configuration:
+2026-12-07T01:31:06.276694737Z [2026-12-07 02:31:06.276] [config ] [info]   - log_level..................................: debug
+2026-12-07T01:31:06.276697633Z [2026-12-07 02:31:06.276] [config ] [info]   - register_nf................................: Yes
+2026-12-07T01:31:06.276701073Z [2026-12-07 02:31:06.276] [config ] [info]   - http_version...............................: 2
+2026-12-07T01:31:06.276704538Z [2026-12-07 02:31:06.276] [config ] [info]   TLS:
+2026-12-07T01:31:06.276708097Z [2026-12-07 02:31:06.276] [config ] [info]     - Enable TLS.................................: No
+2026-12-07T01:31:06.276710872Z [2026-12-07 02:31:06.276] [config ] [info]   - HTTP Request Timeout.......................: 3000 (ms)
+2026-12-07T01:31:06.276713268Z [2026-12-07 02:31:06.276] [config ] [info] UPF Configuration:
+2026-12-07T01:31:06.276715586Z [2026-12-07 02:31:06.276] [config ] [info]   - host.......................................: upf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:31:06.276717989Z [2026-12-07 02:31:06.276] [config ] [info]   - SBI
+2026-12-07T01:31:06.276720313Z [2026-12-07 02:31:06.276] [config ] [info]     + URL......................................: upf.5gc.mnc10.mcc999.3gppnetwork.org:8080
+2026-12-07T01:31:06.276722860Z [2026-12-07 02:31:06.276] [config ] [info]     + API Version..............................: v1
+2026-12-07T01:31:06.276726289Z [2026-12-07 02:31:06.276] [config ] [info]     + IPv4 Address ............................: 192.168.73.139
+2026-12-07T01:31:06.276729608Z [2026-12-07 02:31:06.276] [config ] [info]   - N3:
+2026-12-07T01:31:06.276740198Z [2026-12-07 02:31:06.276] [config ] [info]     + Port.....................................: 2152
+2026-12-07T01:31:06.276744492Z [2026-12-07 02:31:06.276] [config ] [info]     + IPv4 Address ............................: 192.168.73.139
+2026-12-07T01:31:06.276774538Z [2026-12-07 02:31:06.276] [config ] [info]     + MTU......................................: 1500
+2026-12-07T01:31:06.276778728Z [2026-12-07 02:31:06.276] [config ] [info]     + Interface name: .........................: eth0
+2026-12-07T01:31:06.276782425Z [2026-12-07 02:31:06.276] [config ] [info]     + Network Instance.........................: access.oai.org
+2026-12-07T01:31:06.276786301Z [2026-12-07 02:31:06.276] [config ] [info]   - N4:
+2026-12-07T01:31:06.276789838Z [2026-12-07 02:31:06.276] [config ] [info]     + Port.....................................: 8805
+2026-12-07T01:31:06.276793428Z [2026-12-07 02:31:06.276] [config ] [info]     + IPv4 Address ............................: 192.168.73.139
+2026-12-07T01:31:06.276797196Z [2026-12-07 02:31:06.276] [config ] [info]     + MTU......................................: 1500
+2026-12-07T01:31:06.276800912Z [2026-12-07 02:31:06.276] [config ] [info]     + Interface name: .........................: eth0
+2026-12-07T01:31:06.276804545Z [2026-12-07 02:31:06.276] [config ] [info]   - N6:
+2026-12-07T01:31:06.276808014Z [2026-12-07 02:31:06.276] [config ] [info]     + Port.....................................: 2152
+2026-12-07T01:31:06.276811604Z [2026-12-07 02:31:06.276] [config ] [info]     + IPv4 Address ............................: 192.168.73.139
+2026-12-07T01:31:06.276815368Z [2026-12-07 02:31:06.276] [config ] [info]     + MTU......................................: 1500
+2026-12-07T01:31:06.276818684Z [2026-12-07 02:31:06.276] [config ] [info]     + Interface name: .........................: eth0
+2026-12-07T01:31:06.276822174Z [2026-12-07 02:31:06.276] [config ] [info]     + Network Instance.........................: core.oai.org
+2026-12-07T01:31:06.276826127Z [2026-12-07 02:31:06.276] [config ] [info]   - Instance ID................................: 0
+2026-12-07T01:31:06.276829729Z [2026-12-07 02:31:06.276] [config ] [info]   - Remote N6 Gateway..........................: localhost
+2026-12-07T01:31:06.276833240Z [2026-12-07 02:31:06.276] [config ] [info]   - Support Features:
+2026-12-07T01:31:06.276845611Z [2026-12-07 02:31:06.276] [config ] [info]     + Enable BPF Datapath......................: No
+2026-12-07T01:31:06.276849638Z [2026-12-07 02:31:06.276] [config ] [info]     + Enable QoS Enforcement  (QER)............: No
+2026-12-07T01:31:06.276852814Z [2026-12-07 02:31:06.276] [config ] [info]     + Enable Usage Reporting  (URR)............: No
+2026-12-07T01:31:06.276856086Z [2026-12-07 02:31:06.276] [config ] [info]     + Enable Buffering Action (BAR)............: No
+2026-12-07T01:31:06.276859267Z [2026-12-07 02:31:06.276] [config ] [info]     + Enable Multi Access     (MAR)............: No
+2026-12-07T01:31:06.276863790Z [2026-12-07 02:31:06.276] [config ] [info]     + Enable SNAT..............................: Yes
+2026-12-07T01:31:06.276872587Z [2026-12-07 02:31:06.276] [config ] [info]     + Enable Framed Routing....................: No
+2026-12-07T01:31:06.276876623Z [2026-12-07 02:31:06.276] [config ] [info]     + Enable Ethernet PDU Sessions.............: No
+2026-12-07T01:31:06.276880572Z [2026-12-07 02:31:06.276] [config ] [info]   + upf_info:
+2026-12-07T01:31:06.276884490Z [2026-12-07 02:31:06.276] [config ] [info]     - snssai_upf_info_item:
+2026-12-07T01:31:06.276888202Z [2026-12-07 02:31:06.276] [config ] [info]       + snssai:
+2026-12-07T01:31:06.276891860Z [2026-12-07 02:31:06.276] [config ] [info]         - sst..................................: 1
+2026-12-07T01:31:06.276895796Z [2026-12-07 02:31:06.276] [config ] [info]         - sd...................................: FFFFFF
+2026-12-07T01:31:06.276899499Z [2026-12-07 02:31:06.276] [config ] [info]       + dnns:
+2026-12-07T01:31:06.276902851Z [2026-12-07 02:31:06.276] [config ] [info]         - dnn..................................: oai
+2026-12-07T01:31:06.276906179Z [2026-12-07 02:31:06.276] [config ] [info]     - snssai_upf_info_item:
+2026-12-07T01:31:06.276909617Z [2026-12-07 02:31:06.276] [config ] [info]       + snssai:
+2026-12-07T01:31:06.276913019Z [2026-12-07 02:31:06.276] [config ] [info]         - sst..................................: 1
+2026-12-07T01:31:06.276916611Z [2026-12-07 02:31:06.276] [config ] [info]         - sd...................................: 000001
+2026-12-07T01:31:06.276920170Z [2026-12-07 02:31:06.276] [config ] [info]       + dnns:
+2026-12-07T01:31:06.276923719Z [2026-12-07 02:31:06.276] [config ] [info]         - dnn..................................: oai.ipv4
+2026-12-07T01:31:06.276927258Z [2026-12-07 02:31:06.276] [config ] [info]     - snssai_upf_info_item:
+2026-12-07T01:31:06.276930839Z [2026-12-07 02:31:06.276] [config ] [info]       + snssai:
+2026-12-07T01:31:06.276934290Z [2026-12-07 02:31:06.276] [config ] [info]         - sst..................................: 222
+2026-12-07T01:31:06.276938045Z [2026-12-07 02:31:06.276] [config ] [info]         - sd...................................: 00007b
+2026-12-07T01:31:06.276941566Z [2026-12-07 02:31:06.276] [config ] [info]       + dnns:
+2026-12-07T01:31:06.276945127Z [2026-12-07 02:31:06.276] [config ] [info]         - dnn..................................: default
+2026-12-07T01:31:06.276948658Z [2026-12-07 02:31:06.276] [config ] [info]         - dnn..................................: oai
+2026-12-07T01:31:06.276952182Z [2026-12-07 02:31:06.276] [config ] [info] Peer NF Configuration:
+2026-12-07T01:31:06.276955842Z [2026-12-07 02:31:06.276] [config ] [info]   NRF:
+2026-12-07T01:31:06.276959740Z [2026-12-07 02:31:06.276] [config ] [info]     - host.....................................: nrf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:31:06.276963530Z [2026-12-07 02:31:06.276] [config ] [info]     - SBI
+2026-12-07T01:31:06.276966967Z [2026-12-07 02:31:06.276] [config ] [info]       + URL....................................: nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080
+2026-12-07T01:31:06.276974164Z [2026-12-07 02:31:06.276] [config ] [info]       + API Version............................: v1
+2026-12-07T01:31:06.276977803Z [2026-12-07 02:31:06.276] [config ] [info]   SMF:
+2026-12-07T01:31:06.276981373Z [2026-12-07 02:31:06.276] [config ] [info]     - host.....................................: smf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:31:06.276984917Z [2026-12-07 02:31:06.276] [config ] [info]     - SBI
+2026-12-07T01:31:06.276988463Z [2026-12-07 02:31:06.276] [config ] [info]       + URL....................................: smf.5gc.mnc10.mcc999.3gppnetwork.org:8080
+2026-12-07T01:31:06.276992113Z [2026-12-07 02:31:06.276] [config ] [info]       + API Version............................: v1
+2026-12-07T01:31:06.276995813Z [2026-12-07 02:31:06.276] [config ] [info] DNNs:
+2026-12-07T01:31:06.276999355Z [2026-12-07 02:31:06.276] [config ] [info] - DNN:
+2026-12-07T01:31:06.277002649Z [2026-12-07 02:31:06.276] [config ] [info]     + DNN......................................: oai
+2026-12-07T01:31:06.277006726Z [2026-12-07 02:31:06.276] [config ] [info]     + PDU session type.........................: IPV4
+2026-12-07T01:31:06.277010301Z [2026-12-07 02:31:06.276] [config ] [info]     + IPv4 subnet..............................: 12.2.1.128/25
+2026-12-07T01:31:06.277014041Z [2026-12-07 02:31:06.276] [config ] [info]     + DNS Settings:
+2026-12-07T01:31:06.277017733Z [2026-12-07 02:31:06.276] [config ] [info]       - primary_dns_ipv4.......................: 8.8.8.8
+2026-12-07T01:31:06.277021413Z [2026-12-07 02:31:06.276] [config ] [info]       - secondary_dns_ipv4.....................: 1.1.1.1
+2026-12-07T01:31:06.277025064Z [2026-12-07 02:31:06.276] [config ] [info] - DNN:
+2026-12-07T01:31:06.277028574Z [2026-12-07 02:31:06.276] [config ] [info]     + DNN......................................: oai.ipv4
+2026-12-07T01:31:06.277032202Z [2026-12-07 02:31:06.276] [config ] [info]     + PDU session type.........................: IPV4
+2026-12-07T01:31:06.277035866Z [2026-12-07 02:31:06.276] [config ] [info]     + IPv4 subnet..............................: 12.1.1.64/26
+2026-12-07T01:31:06.277039445Z [2026-12-07 02:31:06.276] [config ] [info]     + DNS Settings:
+2026-12-07T01:31:06.277042952Z [2026-12-07 02:31:06.276] [config ] [info]       - primary_dns_ipv4.......................: 8.8.8.8
+2026-12-07T01:31:06.277047297Z [2026-12-07 02:31:06.276] [config ] [info]       - secondary_dns_ipv4.....................: 1.1.1.1
+2026-12-07T01:31:06.277051007Z [2026-12-07 02:31:06.276] [config ] [info] - DNN:
+2026-12-07T01:31:06.277054497Z [2026-12-07 02:31:06.276] [config ] [info]     + DNN......................................: default
+2026-12-07T01:31:06.277058063Z [2026-12-07 02:31:06.276] [config ] [info]     + PDU session type.........................: IPV4
+2026-12-07T01:31:06.277061565Z [2026-12-07 02:31:06.276] [config ] [info]     + IPv4 subnet..............................: 12.1.1.0/26
+2026-12-07T01:31:06.277065360Z [2026-12-07 02:31:06.276] [config ] [info]     + DNS Settings:
+2026-12-07T01:31:06.277072509Z [2026-12-07 02:31:06.276] [config ] [info]       - primary_dns_ipv4.......................: 8.8.8.8
+2026-12-07T01:31:06.277076205Z [2026-12-07 02:31:06.276] [config ] [info]       - secondary_dns_ipv4.....................: 1.1.1.1
+2026-12-07T01:31:06.277079909Z [2026-12-07 02:31:06.276] [upf_app] [info] HTTP Client successfully initiated on interface eth0 with timeout 3000 ms, HTTP version 2
+2026-12-07T01:31:06.277083516Z [2026-12-07 02:31:06.276] [common] [start] Starting...
+2026-12-07T01:31:06.277087085Z [2026-12-07 02:31:06.276] [common] [start] Started
+2026-12-07T01:31:06.277090462Z [2026-12-07 02:31:06.276] [asc_cmd] [start] Starting...
+2026-12-07T01:31:06.277095360Z [2026-12-07 02:31:06.277] [common] [info] Starting timer_manager_task
+2026-12-07T01:31:06.278164584Z [2026-12-07 02:31:06.278] [asc_cmd] [start] Started
+2026-12-07T01:31:06.278176111Z [2026-12-07 02:31:06.278] [upf_app] [start] UPF initialization started
+2026-12-07T01:31:06.279325385Z [2026-12-07 02:31:06.279] [udp    ] [debug] Creating new listen socket on address 192.168.73.139 and port 8805
+2026-12-07T01:31:06.279338997Z 
+2026-12-07T01:31:06.279341891Z [2026-12-07 02:31:06.279] [udp    ] [debug] udp_server::udp_server(192.168.73.139:8805)
+2026-12-07T01:31:06.279345632Z [2026-12-07 02:31:06.279] [udp    ] [debug] Creating new listen socket on address 192.168.73.139 and port 0
+2026-12-07T01:31:06.279349080Z 
+2026-12-07T01:31:06.279352004Z [2026-12-07 02:31:06.279] [udp    ] [debug] udp_server::udp_server(192.168.73.139:0)
+2026-12-07T01:31:06.279355589Z [2026-12-07 02:31:06.279] [pfcp   ] [info] pfcp_l4_stack created listening to 192.168.73.139:8805
+2026-12-07T01:31:06.279358436Z [2026-12-07 02:31:06.279] [udp    ] [info] udp_server on port 8805: 1 receive thread(s), 1 socket(s)
+2026-12-07T01:31:06.279405224Z [2026-12-07 02:31:06.279] [udp    ] [info] udp_server on port 0: 1 receive thread(s), 1 socket(s)
+2026-12-07T01:31:06.279456222Z [2026-12-07 02:31:06.279] [upf_n4 ] [start] Starting...
+2026-12-07T01:31:06.280648311Z [2026-12-07 02:31:06.280] [upf_n4 ] [start] Started
+2026-12-07T01:31:06.280662761Z [2026-12-07 02:31:06.280] [udp    ] [debug] Creating new listen socket on address 192.168.73.139 and port 2152
+2026-12-07T01:31:06.280667371Z 
+2026-12-07T01:31:06.280670657Z [2026-12-07 02:31:06.280] [udp    ] [debug] udp_server::udp_server(192.168.73.139:2152)
+2026-12-07T01:31:06.280673750Z [2026-12-07 02:31:06.280] [gtpv1_u] [info] gtpu_l4_stack created listening to 192.168.73.139:2152
+2026-12-07T01:31:06.280677789Z [2026-12-07 02:31:06.280] [udp    ] [info] udp_server on port 2152: 1 receive thread(s), 1 socket(s)
+2026-12-07T01:31:06.280785731Z [2026-12-07 02:31:06.280] [upf_n3 ] [start] Starting...
+2026-12-07T01:31:06.281873814Z [2026-12-07 02:31:06.281] [upf_n3 ] [start] Started
+2026-12-07T01:31:06.317774869Z [2026-12-07 02:31:06.317] [pfcp_switch] [info] Source NAT added
+2026-12-07T01:31:06.317956905Z [2026-12-07 02:31:06.317] [pfcp_switch] [info] tun0: 1 receive thread(s), one queue each
+2026-12-07T01:31:06.320390874Z [2026-12-07 02:31:06.319] [pfcp_switch] [info] Route created
+2026-12-07T01:31:06.322351480Z [2026-12-07 02:31:06.322] [pfcp_switch] [info] Source NAT added
+2026-12-07T01:31:06.324234828Z [2026-12-07 02:31:06.324] [pfcp_switch] [info] Route created
+2026-12-07T01:31:06.326318008Z [2026-12-07 02:31:06.326] [pfcp_switch] [info] Source NAT added
+2026-12-07T01:31:06.328020216Z Error: Invalid prefix for given prefix length.
+2026-12-07T01:31:06.328321374Z [2026-12-07 02:31:06.328] [pfcp_switch] [warning] Route information not correct or does exists!
+2026-12-07T01:31:06.330504129Z [2026-12-07 02:31:06.330] [pfcp_switch] [info] Source NAT added
+2026-12-07T01:31:06.330522267Z [2026-12-07 02:31:06.330] [upf_app] [start] Starting...
+2026-12-07T01:31:06.331691009Z [2026-12-07 02:31:06.331] [upf_app] [debug] - NF instance info
+2026-12-07T01:31:06.331722753Z [2026-12-07 02:31:06.331] [upf_app] [debug]     Instance ID: 625763d5-6435-4edf-ad36-01087ab4f3f4
+2026-12-07T01:31:06.331728284Z [2026-12-07 02:31:06.331] [upf_app] [debug]     Instance name: OAI-UPF
+2026-12-07T01:31:06.331731321Z [2026-12-07 02:31:06.331] [upf_app] [debug]     Instance type: UPF
+2026-12-07T01:31:06.331734179Z [2026-12-07 02:31:06.331] [upf_app] [debug]     Instance fqdn: 
+2026-12-07T01:31:06.331737645Z [2026-12-07 02:31:06.331] [upf_app] [debug]     Status: REGISTERED
+2026-12-07T01:31:06.331740942Z [2026-12-07 02:31:06.331] [upf_app] [debug]     HeartBeat timer: 50
+2026-12-07T01:31:06.331744568Z [2026-12-07 02:31:06.331] [upf_app] [debug]     Priority: 1
+2026-12-07T01:31:06.331748244Z [2026-12-07 02:31:06.331] [upf_app] [debug]     Capacity: 100
+2026-12-07T01:31:06.331751225Z [2026-12-07 02:31:06.331] [upf_app] [debug]     SNSSAI:
+2026-12-07T01:31:06.331754174Z [2026-12-07 02:31:06.331] [upf_app] [debug]         SST, SD: 1, FFFFFF
+2026-12-07T01:31:06.331757170Z [2026-12-07 02:31:06.331] [upf_app] [debug]         SST, SD: 1, 000001
+2026-12-07T01:31:06.331760202Z [2026-12-07 02:31:06.331] [upf_app] [debug]         SST, SD: 222, 00007b
+2026-12-07T01:31:06.331763105Z [2026-12-07 02:31:06.331] [upf_app] [debug]     IPv4 Addr:
+2026-12-07T01:31:06.331766540Z [2026-12-07 02:31:06.331] [upf_app] [debug]         192.168.73.139
+2026-12-07T01:31:06.331770092Z [2026-12-07 02:31:06.331] [upf_app] [debug]     UPF Info:
+2026-12-07T01:31:06.331772542Z [2026-12-07 02:31:06.331] [upf_app] [debug]         SNSSAI (SST 1, SD FFFFFF)
+2026-12-07T01:31:06.331775570Z [2026-12-07 02:31:06.331] [upf_app] [debug]             DNN oai
+2026-12-07T01:31:06.331778611Z [2026-12-07 02:31:06.331] [upf_app] [debug]         SNSSAI (SST 1, SD 000001)
+2026-12-07T01:31:06.331781940Z [2026-12-07 02:31:06.331] [upf_app] [debug]             DNN oai.ipv4
+2026-12-07T01:31:06.331784712Z [2026-12-07 02:31:06.331] [upf_app] [debug]         SNSSAI (SST 222, SD 00007b)
+2026-12-07T01:31:06.331815111Z [2026-12-07 02:31:06.331] [upf_app] [debug]             DNN oai
+2026-12-07T01:31:06.331819280Z [2026-12-07 02:31:06.331] [upf_app] [debug]             DNN default
+2026-12-07T01:31:06.331823026Z [2026-12-07 02:31:06.331] [upf_app] [info] Send NF Instance Registration to NRF
+2026-12-07T01:31:06.331934474Z [2026-12-07 02:31:06.331] [upf_app] [debug] UPF profile to JSON:
+2026-12-07T01:31:06.331943438Z  {"capacity":100,"fqdn":"","heartBeatTimer":50,"ipv4Addresses":["192.168.73.139"],"nfInstanceId":"625763d5-6435-4edf-ad36-01087ab4f3f4","nfInstanceName":"OAI-UPF","nfStatus":"REGISTERED","nfType":"UPF","priority":1,"sNssais":[{"sd":"FFFFFF","sst":1},{"sd":"000001","sst":1},{"sd":"00007b","sst":222}],"upfInfo":{"sNssaiUpfInfoList":[{"dnnUpfInfoList":[{"dnn":"oai"}],"sNssai":{"sd":"FFFFFF","sst":1}},{"dnnUpfInfoList":[{"dnn":"oai.ipv4"}],"sNssai":{"sd":"000001","sst":1}},{"dnnUpfInfoList":[{"dnn":"oai"},{"dnn":"default"}],"sNssai":{"sd":"00007b","sst":222}}]}}
+2026-12-07T01:31:06.331953057Z [2026-12-07 02:31:06.331] [upf_app] [debug] Send NF Instance Registration to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:31:06.331956967Z [2026-12-07 02:31:06.331] [upf_app] [debug] Send NF Instance Registration to NRF, msg body: 
+2026-12-07T01:31:06.331960835Z  {"capacity":100,"fqdn":"","heartBeatTimer":50,"ipv4Addresses":["192.168.73.139"],"nfInstanceId":"625763d5-6435-4edf-ad36-01087ab4f3f4","nfInstanceName":"OAI-UPF","nfStatus":"REGISTERED","nfType":"UPF","priority":1,"sNssais":[{"sd":"FFFFFF","sst":1},{"sd":"000001","sst":1},{"sd":"00007b","sst":222}],"upfInfo":{"sNssaiUpfInfoList":[{"dnnUpfInfoList":[{"dnn":"oai"}],"sNssai":{"sd":"FFFFFF","sst":1}},{"dnnUpfInfoList":[{"dnn":"oai.ipv4"}],"sNssai":{"sd":"000001","sst":1}},{"dnnUpfInfoList":[{"dnn":"oai"},{"dnn":"default"}],"sNssai":{"sd":"00007b","sst":222}}]}}
+2026-12-07T01:31:06.331969823Z [2026-12-07 02:31:06.331] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:31:06.342188402Z [2026-12-07 02:31:06.342] [upf_app] [info] Response from NRF, JSON data: 
+2026-12-07T01:31:06.342200810Z  {"capacity":100,"heartBeatTimer":10,"ipv4Addresses":["192.168.73.139"],"json_data":null,"nfInstanceId":"625763d5-6435-4edf-ad36-01087ab4f3f4","nfInstanceName":"OAI-UPF","nfServices":[],"nfStatus":"REGISTERED","nfType":"UPF","priority":1,"sNssais":[{"sd":"FFFFFF","sst":1},{"sd":"000001","sst":1},{"sd":"00007b","sst":222}],"upfInfo":{"sNssaiUpfInfoList":[{"dnnUpfInfoList":[{"dnn":"oai"}],"sNssai":{"sd":"ffffff","sst":1}},{"dnnUpfInfoList":[{"dnn":"oai.ipv4"}],"sNssai":{"sd":"000001","sst":1}},{"dnnUpfInfoList":[{"dnn":"default"},{"dnn":"oai"}],"sNssai":{"sd":"00007b","sst":222}}]}}
+2026-12-07T01:31:06.342237207Z [2026-12-07 02:31:06.342] [upf_app] [debug] - NF instance info
+2026-12-07T01:31:06.342245316Z [2026-12-07 02:31:06.342] [upf_app] [debug]     Instance ID: 625763d5-6435-4edf-ad36-01087ab4f3f4
+2026-12-07T01:31:06.342248916Z [2026-12-07 02:31:06.342] [upf_app] [debug]     Instance name: OAI-UPF
+2026-12-07T01:31:06.342252014Z [2026-12-07 02:31:06.342] [upf_app] [debug]     Instance type: UPF
+2026-12-07T01:31:06.342281822Z [2026-12-07 02:31:06.342] [upf_app] [debug]     Instance fqdn: 
+2026-12-07T01:31:06.342287121Z [2026-12-07 02:31:06.342] [upf_app] [debug]     Status: REGISTERED
+2026-12-07T01:31:06.342291039Z [2026-12-07 02:31:06.342] [upf_app] [debug]     HeartBeat timer: 10
+2026-12-07T01:31:06.342294427Z [2026-12-07 02:31:06.342] [upf_app] [debug]     Priority: 1
+2026-12-07T01:31:06.342297766Z [2026-12-07 02:31:06.342] [upf_app] [debug]     Capacity: 100
+2026-12-07T01:31:06.342301084Z [2026-12-07 02:31:06.342] [upf_app] [debug]     SNSSAI:
+2026-12-07T01:31:06.342304564Z [2026-12-07 02:31:06.342] [upf_app] [debug]         SST, SD: 1, FFFFFF
+2026-12-07T01:31:06.342309777Z [2026-12-07 02:31:06.342] [upf_app] [debug]         SST, SD: 1, 000001
+2026-12-07T01:31:06.342313497Z [2026-12-07 02:31:06.342] [upf_app] [debug]         SST, SD: 222, 00007b
+2026-12-07T01:31:06.342317183Z [2026-12-07 02:31:06.342] [upf_app] [debug]     IPv4 Addr:
+2026-12-07T01:31:06.342334811Z [2026-12-07 02:31:06.342] [upf_app] [debug]         192.168.73.139
+2026-12-07T01:31:06.342338260Z [2026-12-07 02:31:06.342] [upf_app] [debug]         192.168.73.139
+2026-12-07T01:31:06.342341695Z [2026-12-07 02:31:06.342] [upf_app] [debug]     UPF Info:
+2026-12-07T01:31:06.342365807Z [2026-12-07 02:31:06.342] [upf_app] [debug]         SNSSAI (SST 1, SD ffffff)
+2026-12-07T01:31:06.342369598Z [2026-12-07 02:31:06.342] [upf_app] [debug]             DNN oai
+2026-12-07T01:31:06.342373170Z [2026-12-07 02:31:06.342] [upf_app] [debug]         SNSSAI (SST 1, SD 000001)
+2026-12-07T01:31:06.342376484Z [2026-12-07 02:31:06.342] [upf_app] [debug]             DNN oai.ipv4
+2026-12-07T01:31:06.342379800Z [2026-12-07 02:31:06.342] [upf_app] [debug]         SNSSAI (SST 222, SD 00007b)
+2026-12-07T01:31:06.342383308Z [2026-12-07 02:31:06.342] [upf_app] [debug]             DNN oai
+2026-12-07T01:31:06.342386465Z [2026-12-07 02:31:06.342] [upf_app] [debug]             DNN default
+2026-12-07T01:31:06.342389778Z [2026-12-07 02:31:06.342] [upf_app] [debug] Updated UPF profile
+2026-12-07T01:31:06.342393085Z [2026-12-07 02:31:06.342] [upf_app] [debug] - NF instance info
+2026-12-07T01:31:06.342396442Z [2026-12-07 02:31:06.342] [upf_app] [debug]     Instance ID: 625763d5-6435-4edf-ad36-01087ab4f3f4
+2026-12-07T01:31:06.342400001Z [2026-12-07 02:31:06.342] [upf_app] [debug]     Instance name: OAI-UPF
+2026-12-07T01:31:06.342403289Z [2026-12-07 02:31:06.342] [upf_app] [debug]     Instance type: UPF
+2026-12-07T01:31:06.342407437Z [2026-12-07 02:31:06.342] [upf_app] [debug]     Instance fqdn: 
+2026-12-07T01:31:06.342410054Z [2026-12-07 02:31:06.342] [upf_app] [debug]     Status: REGISTERED
+2026-12-07T01:31:06.342413240Z [2026-12-07 02:31:06.342] [upf_app] [debug]     HeartBeat timer: 10
+2026-12-07T01:31:06.342415863Z [2026-12-07 02:31:06.342] [upf_app] [debug]     Priority: 1
+2026-12-07T01:31:06.342418410Z [2026-12-07 02:31:06.342] [upf_app] [debug]     Capacity: 100
+2026-12-07T01:31:06.342425371Z [2026-12-07 02:31:06.342] [upf_app] [debug]     SNSSAI:
+2026-12-07T01:31:06.342431929Z [2026-12-07 02:31:06.342] [upf_app] [debug]         SST, SD: 1, FFFFFF
+2026-12-07T01:31:06.342435450Z [2026-12-07 02:31:06.342] [upf_app] [debug]         SST, SD: 1, 000001
+2026-12-07T01:31:06.342438338Z [2026-12-07 02:31:06.342] [upf_app] [debug]         SST, SD: 222, 00007b
+2026-12-07T01:31:06.342440844Z [2026-12-07 02:31:06.342] [upf_app] [debug]     IPv4 Addr:
+2026-12-07T01:31:06.342443433Z [2026-12-07 02:31:06.342] [upf_app] [debug]         192.168.73.139
+2026-12-07T01:31:06.342446211Z [2026-12-07 02:31:06.342] [upf_app] [debug]         192.168.73.139
+2026-12-07T01:31:06.342449775Z [2026-12-07 02:31:06.342] [upf_app] [debug]     UPF Info:
+2026-12-07T01:31:06.342453436Z [2026-12-07 02:31:06.342] [upf_app] [debug]         SNSSAI (SST 1, SD ffffff)
+2026-12-07T01:31:06.342456610Z [2026-12-07 02:31:06.342] [upf_app] [debug]             DNN oai
+2026-12-07T01:31:06.342460218Z [2026-12-07 02:31:06.342] [upf_app] [debug]         SNSSAI (SST 1, SD 000001)
+2026-12-07T01:31:06.342463795Z [2026-12-07 02:31:06.342] [upf_app] [debug]             DNN oai.ipv4
+2026-12-07T01:31:06.342467023Z [2026-12-07 02:31:06.342] [upf_app] [debug]         SNSSAI (SST 222, SD 00007b)
+2026-12-07T01:31:06.342470189Z [2026-12-07 02:31:06.342] [upf_app] [debug]             DNN oai
+2026-12-07T01:31:06.342473215Z [2026-12-07 02:31:06.342] [upf_app] [debug]             DNN default
+2026-12-07T01:31:06.342476543Z [2026-12-07 02:31:06.342] [upf_app] [start] Started
+2026-12-07T01:31:06.792112106Z [2026-12-07 02:31:06.792] [upf_n4 ] [info] handle_receive(63 bytes)
+2026-12-07T01:31:06.792124741Z [2026-12-07 02:31:06.792] [upf_n4 ] [info] Handle SX ASSOCIATION SETUP REQUEST
+2026-12-07T01:31:06.792128134Z [2026-12-07 02:31:06.792] [upf_n4 ] [info] Associated with CP function smf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:31:08.793492639Z [2026-12-07 02:31:08.793] [upf_n4 ] [info] handle_receive(63 bytes)
+2026-12-07T01:31:08.793506027Z [2026-12-07 02:31:08.793] [upf_n4 ] [info] Handle SX ASSOCIATION SETUP REQUEST
+2026-12-07T01:31:08.793510018Z [2026-12-07 02:31:08.793] [upf_n4 ] [info] Associated with CP function smf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:31:16.342577315Z [2026-12-07 02:31:16.342] [upf_app] [info] TIME-OUT event timer id 1
+2026-12-07T01:31:16.342597412Z [2026-12-07 02:31:16.342] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:31:16.342600441Z [2026-12-07 02:31:16.342] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:31:16.342603044Z [2026-12-07 02:31:16.342] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:31:16.342607294Z [2026-12-07 02:31:16.342] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:31:16.342611259Z [2026-12-07 02:31:16.342] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:31:16.394608307Z [2026-12-07 02:31:16.394] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:31:16.394622242Z [2026-12-07 02:31:16.394] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:31:16.793252958Z [2026-12-07 02:31:16.793] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:31:16.793262086Z [2026-12-07 02:31:16.793] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:31:17.028451402Z [2026-12-07 02:31:17.028] [pfcp_switch] [debug] tun queue balance -- q0: rx 2 tx 0; rcu retired 0, peak 0
+2026-12-07T01:31:26.395133056Z [2026-12-07 02:31:26.394] [upf_app] [info] TIME-OUT event timer id 4
+2026-12-07T01:31:26.395158582Z [2026-12-07 02:31:26.394] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:31:26.395163128Z [2026-12-07 02:31:26.394] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:31:26.395166466Z [2026-12-07 02:31:26.394] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:31:26.395170923Z [2026-12-07 02:31:26.394] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:31:26.395174655Z [2026-12-07 02:31:26.394] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:31:26.396560342Z [2026-12-07 02:31:26.396] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:31:26.396584002Z [2026-12-07 02:31:26.396] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:31:26.793448478Z [2026-12-07 02:31:26.793] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:31:26.793462338Z [2026-12-07 02:31:26.793] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:31:27.732938782Z [2026-12-07 02:31:27.732] [pfcp_switch] [debug] tun queue balance -- q0: rx 3 tx 0; rcu retired 0, peak 0
+2026-12-07T01:31:36.397094823Z [2026-12-07 02:31:36.396] [upf_app] [info] TIME-OUT event timer id 6
+2026-12-07T01:31:36.397126507Z [2026-12-07 02:31:36.396] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:31:36.397130673Z [2026-12-07 02:31:36.396] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:31:36.397134421Z [2026-12-07 02:31:36.396] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:31:36.397138556Z [2026-12-07 02:31:36.396] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:31:36.397141828Z [2026-12-07 02:31:36.396] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:31:36.398454125Z [2026-12-07 02:31:36.398] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:31:36.398465597Z [2026-12-07 02:31:36.398] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:31:36.793756778Z [2026-12-07 02:31:36.793] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:31:36.797409431Z [2026-12-07 02:31:36.793] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:31:38.653475954Z [2026-12-07 02:31:38.653] [pfcp_switch] [debug] tun queue balance -- q0: rx 4 tx 0; rcu retired 0, peak 0
+2026-12-07T01:31:46.399096756Z [2026-12-07 02:31:46.398] [upf_app] [info] TIME-OUT event timer id 8
+2026-12-07T01:31:46.399113297Z [2026-12-07 02:31:46.398] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:31:46.399119247Z [2026-12-07 02:31:46.398] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:31:46.399124027Z [2026-12-07 02:31:46.398] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:31:46.399127690Z [2026-12-07 02:31:46.398] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:31:46.399130354Z [2026-12-07 02:31:46.398] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:31:46.400275006Z [2026-12-07 02:31:46.400] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:31:46.400284439Z [2026-12-07 02:31:46.400] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:31:46.794216753Z [2026-12-07 02:31:46.794] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:31:46.794231258Z [2026-12-07 02:31:46.794] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:31:48.654341324Z [2026-12-07 02:31:48.654] [pfcp_switch] [debug] tun queue balance -- q0: rx 4 tx 0; rcu retired 0, peak 0
+2026-12-07T01:31:56.400539912Z [2026-12-07 02:31:56.400] [upf_app] [info] TIME-OUT event timer id 10
+2026-12-07T01:31:56.400575947Z [2026-12-07 02:31:56.400] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:31:56.400581512Z [2026-12-07 02:31:56.400] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:31:56.400586444Z [2026-12-07 02:31:56.400] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:31:56.400591731Z [2026-12-07 02:31:56.400] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:31:56.400595835Z [2026-12-07 02:31:56.400] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:31:56.401822522Z [2026-12-07 02:31:56.401] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:31:56.401845147Z [2026-12-07 02:31:56.401] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:31:56.794729590Z [2026-12-07 02:31:56.794] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:31:56.794758268Z [2026-12-07 02:31:56.794] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:31:58.656458560Z [2026-12-07 02:31:58.656] [pfcp_switch] [debug] tun queue balance -- q0: rx 4 tx 0; rcu retired 0, peak 0
+2026-12-07T01:32:01.828418704Z [2026-12-07 02:32:01.828] [upf_n4 ] [info] handle_receive(252 bytes)
+2026-12-07T01:32:01.828433665Z [2026-12-07 02:32:01.828] [upf_app] [info] 
+2026-12-07T01:32:01.828448029Z [2026-12-07 02:32:01.828] [upf_app] [info] ╔═════════════════════════════════════════════════════════════════════════════╗
+2026-12-07T01:32:01.828452912Z [2026-12-07 02:32:01.828] [upf_app] [info] │             Received N4_SESSION_ESTABLISHMENT_REQUEST seid 0x1              │
+2026-12-07T01:32:01.828456270Z [2026-12-07 02:32:01.828] [upf_app] [info] ╚═════════════════════════════════════════════════════════════════════════════╝
+2026-12-07T01:32:01.828461673Z [2026-12-07 02:32:01.828] [upf_n4 ] [info] pfcp_session::add(far) seid 0x1 FAR=1
+2026-12-07T01:32:01.828464720Z [2026-12-07 02:32:01.828] [upf_n4 ] [info]   └─ Adding new FAR 1 to session 0x1
+2026-12-07T01:32:01.828467899Z [2026-12-07 02:32:01.828] [upf_n4 ] [debug]      • Apply Action: FORW 
+2026-12-07T01:32:01.828470600Z [2026-12-07 02:32:01.828] [upf_n4 ] [debug]      • Destination Interface: CORE
+2026-12-07T01:32:01.828473999Z [2026-12-07 02:32:01.828] [upf_n4 ] [debug]      • Total FARs in session: 1
+2026-12-07T01:32:01.828514724Z [2026-12-07 02:32:01.828] [upf_n4 ] [info] pfcp_session::set(fteid) seid 0x1 
+2026-12-07T01:32:01.828523691Z [2026-12-07 02:32:01.828] [upf_n4 ] [info] pfcp_session::get(fteid) seid 0x1 
+2026-12-07T01:32:01.828528123Z [2026-12-07 02:32:01.828] [upf_n4 ] [info] pfcp_session::add(pdr) seid 0x1 PDR=1
+2026-12-07T01:32:01.828531963Z [2026-12-07 02:32:01.828] [upf_n4 ] [info]   └─ Adding new PDR 1 to session 0x1
+2026-12-07T01:32:01.828535249Z [2026-12-07 02:32:01.828] [upf_n4 ] [debug]      • Source Interface: ACCESS (Uplink)
+2026-12-07T01:32:01.828538254Z [2026-12-07 02:32:01.828] [upf_n4 ] [debug]      • Local F-TEID: 0x1
+2026-12-07T01:32:01.828541206Z [2026-12-07 02:32:01.828] [upf_n4 ] [debug]      • UE IP Address: 12.2.1.130
+2026-12-07T01:32:01.828544701Z [2026-12-07 02:32:01.828] [upf_n4 ] [debug]      • Precedence: 4294967295
+2026-12-07T01:32:01.828547420Z [2026-12-07 02:32:01.828] [upf_n4 ] [debug]      • Linked FAR: 1
+2026-12-07T01:32:01.828550584Z [2026-12-07 02:32:01.828] [upf_n4 ] [debug]      • Linked QER: 1
+2026-12-07T01:32:01.828554102Z [2026-12-07 02:32:01.828] [upf_n4 ] [debug]      • Total PDRs in session: 1
+2026-12-07T01:32:01.828558662Z [2026-12-07 02:32:01.828] [upf_app] [debug] Session registered with association smf.5gc.mnc10.mcc999.3gppnetwork.org: cp_fseid seid=0x1 v4=1 addr=0x8a49a8c0
+2026-12-07T01:32:01.829441469Z 
+2026-12-07T01:32:01.829454133Z   ┌───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+2026-12-07T01:32:01.829467172Z   │                                                                                PDU SESSION RULES - Session 0x1                                                                                │
+2026-12-07T01:32:01.829471021Z   ├────────┬───────┬───────┬───────┬───────┬───────┬────────────┬───────────┬─────────────────┬────────────┬────────────┬───────┬────────────────────────────────┬────────────────────────────────┤
+2026-12-07T01:32:01.829475899Z   │  PDR   │  FAR  │  QER  │  URR  │  BAR  │  MAR  │ Precedence │ Direction │    UE IPv4      │   Action   │  Dest If   │  QFI  │       Create Outer Hdr         │       Remove Outer Hdr         │
+2026-12-07T01:32:01.829480672Z   ├────────┼───────┼───────┼───────┼───────┼───────┼────────────┼───────────┼─────────────────┼────────────┼────────────┼───────┼────────────────────────────────┼────────────────────────────────┤
+2026-12-07T01:32:01.829486133Z   │ 1      │ 1     │ -     │ -     │ -     │ -     │ 4294967295 │ UL        │ 12.2.1.130      │ FORW       │ CORE       │ -     │ -                              │ GTP TEID:0x1                   │
+2026-12-07T01:32:01.829489692Z   └────────┴───────┴───────┴───────┴───────┴───────┴────────────┴───────────┴─────────────────┴────────────┴────────────┴───────┴────────────────────────────────┴────────────────────────────────┘
+2026-12-07T01:32:01.829496473Z 
+2026-12-07T01:32:01.829499535Z [2026-12-07 02:32:01.829] [upf_n4 ] [info] handle_receive(186 bytes)
+2026-12-07T01:32:01.829681641Z [2026-12-07 02:32:01.829] [upf_app] [info] 
+2026-12-07T01:32:01.829691357Z [2026-12-07 02:32:01.829] [upf_app] [info] ╔═════════════════════════════════════════════════════════════════════════════╗
+2026-12-07T01:32:01.829696826Z [2026-12-07 02:32:01.829] [upf_app] [info] │             Received N4_SESSION_MODIFICATION_REQUEST seid 0x1               │
+2026-12-07T01:32:01.829700611Z [2026-12-07 02:32:01.829] [upf_app] [info] ╚═════════════════════════════════════════════════════════════════════════════╝
+2026-12-07T01:32:01.829728547Z [2026-12-07 02:32:01.829] [upf_n4 ] [info] pfcp_session::add(far) seid 0x1 FAR=2
+2026-12-07T01:32:01.829731496Z [2026-12-07 02:32:01.829] [upf_n4 ] [info]   └─ Adding new FAR 2 to session 0x1
+2026-12-07T01:32:01.829733877Z [2026-12-07 02:32:01.829] [upf_n4 ] [debug]      • Apply Action: FORW 
+2026-12-07T01:32:01.829736327Z [2026-12-07 02:32:01.829] [upf_n4 ] [debug]      • Destination Interface: ACCESS
+2026-12-07T01:32:01.829739698Z [2026-12-07 02:32:01.829] [upf_n4 ] [debug]      • Outer Header TEID: 0x2
+2026-12-07T01:32:01.829743214Z [2026-12-07 02:32:01.829] [upf_n4 ] [debug]      • Remote IP: 192.168.71.139
+2026-12-07T01:32:01.829746973Z [2026-12-07 02:32:01.829] [upf_n4 ] [debug]      • Total FARs in session: 2
+2026-12-07T01:32:01.829749403Z [2026-12-07 02:32:01.829] [upf_n4 ] [info] pfcp_session::add(pdr) seid 0x1 PDR=2
+2026-12-07T01:32:01.829751706Z [2026-12-07 02:32:01.829] [upf_n4 ] [info]   └─ Adding new PDR 2 to session 0x1
+2026-12-07T01:32:01.829754247Z [2026-12-07 02:32:01.829] [upf_n4 ] [debug]      • Source Interface: CORE (Downlink)
+2026-12-07T01:32:01.829756589Z [2026-12-07 02:32:01.829] [upf_n4 ] [debug]      • UE IP Address: 12.2.1.130
+2026-12-07T01:32:01.829758892Z [2026-12-07 02:32:01.829] [upf_n4 ] [debug]      • Precedence: 4294967295
+2026-12-07T01:32:01.829761242Z [2026-12-07 02:32:01.829] [upf_n4 ] [debug]      • Linked FAR: 2
+2026-12-07T01:32:01.829763519Z [2026-12-07 02:32:01.829] [upf_n4 ] [debug]      • Linked QER: 2
+2026-12-07T01:32:01.829765833Z [2026-12-07 02:32:01.829] [upf_n4 ] [debug]      • Total PDRs in session: 2
+2026-12-07T01:32:06.402060751Z 
+2026-12-07T01:32:06.402101644Z   ┌───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+2026-12-07T01:32:06.402106670Z   │                                                                                PDU SESSION RULES - Session 0x1                                                                                │
+2026-12-07T01:32:06.402109451Z   ├────────┬───────┬───────┬───────┬───────┬───────┬────────────┬───────────┬─────────────────┬────────────┬────────────┬───────┬────────────────────────────────┬────────────────────────────────┤
+2026-12-07T01:32:06.402113825Z   │  PDR   │  FAR  │  QER  │  URR  │  BAR  │  MAR  │ Precedence │ Direction │    UE IPv4      │   Action   │  Dest If   │  QFI  │       Create Outer Hdr         │       Remove Outer Hdr         │
+2026-12-07T01:32:06.402133484Z   ├────────┼───────┼───────┼───────┼───────┼───────┼────────────┼───────────┼─────────────────┼────────────┼────────────┼───────┼────────────────────────────────┼────────────────────────────────┤
+2026-12-07T01:32:06.402138056Z   │ 1      │ 1     │ -     │ -     │ -     │ -     │ 4294967295 │ UL        │ 12.2.1.130      │ FORW       │ CORE       │ -     │ -                              │ GTP TEID:0x1                   │
+2026-12-07T01:32:06.402140726Z   │ 2      │ 2     │ -     │ -     │ -     │ -     │ 4294967295 │ DL        │ 12.2.1.130      │ FORW       │ ACCESS     │ -     │ GTP → 192.168.71.139:0x2       │ -                              │
+2026-12-07T01:32:06.402143429Z   └────────┴───────┴───────┴───────┴───────┴───────┴────────────┴───────────┴─────────────────┴────────────┴────────────┴───────┴────────────────────────────────┴────────────────────────────────┘
+2026-12-07T01:32:06.402147314Z 
+2026-12-07T01:32:06.402149473Z [2026-12-07 02:32:06.401] [upf_app] [info] TIME-OUT event timer id 12
+2026-12-07T01:32:06.402151703Z [2026-12-07 02:32:06.401] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:32:06.402153992Z [2026-12-07 02:32:06.401] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:32:06.402156261Z [2026-12-07 02:32:06.401] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:32:06.402159200Z [2026-12-07 02:32:06.401] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:32:06.402161689Z [2026-12-07 02:32:06.401] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:32:06.403675682Z [2026-12-07 02:32:06.403] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:32:06.403687197Z [2026-12-07 02:32:06.403] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:32:06.795236656Z [2026-12-07 02:32:06.795] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:32:06.795243390Z [2026-12-07 02:32:06.795] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:32:08.118813495Z [2026-12-07 02:32:08.118] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:32:08.118822837Z [2026-12-07 02:32:08.118] [upf_app] [info] 
+2026-12-07T01:32:08.118825521Z [2026-12-07 02:32:08.118] [upf_app] [info] ╔═════════════════════════════════════════════════════════════════════════════╗
+2026-12-07T01:32:08.118852671Z [2026-12-07 02:32:08.118] [upf_app] [info] │             Received N4_SESSION_DELETION_REQUEST seid 0x1               │
+2026-12-07T01:32:08.118859396Z [2026-12-07 02:32:08.118] [upf_app] [info] ╚═════════════════════════════════════════════════════════════════════════════╝
+2026-12-07T01:32:09.055492795Z [2026-12-07 02:32:09.055] [pfcp_switch] [debug] tun queue balance -- q0: rx 10 tx 6; rcu retired 0, peak 0
+2026-12-07T01:32:16.403751126Z [2026-12-07 02:32:16.403] [upf_app] [info] TIME-OUT event timer id 16
+2026-12-07T01:32:16.403982331Z [2026-12-07 02:32:16.403] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:32:16.403997680Z [2026-12-07 02:32:16.403] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:32:16.404003513Z [2026-12-07 02:32:16.403] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:32:16.404009261Z [2026-12-07 02:32:16.403] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:32:16.404012615Z [2026-12-07 02:32:16.403] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:32:16.405387542Z [2026-12-07 02:32:16.405] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:32:16.405401753Z [2026-12-07 02:32:16.405] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:32:16.796048361Z [2026-12-07 02:32:16.795] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:32:16.796060105Z [2026-12-07 02:32:16.795] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:32:18.820561197Z [2026-12-07 02:32:18.820] [upf_n4 ] [info] handle_receive(252 bytes)
+2026-12-07T01:32:18.820590833Z [2026-12-07 02:32:18.820] [upf_app] [info] 
+2026-12-07T01:32:18.820596838Z [2026-12-07 02:32:18.820] [upf_app] [info] ╔═════════════════════════════════════════════════════════════════════════════╗
+2026-12-07T01:32:18.820601178Z [2026-12-07 02:32:18.820] [upf_app] [info] │             Received N4_SESSION_ESTABLISHMENT_REQUEST seid 0x2              │
+2026-12-07T01:32:18.820604675Z [2026-12-07 02:32:18.820] [upf_app] [info] ╚═════════════════════════════════════════════════════════════════════════════╝
+2026-12-07T01:32:18.820618481Z [2026-12-07 02:32:18.820] [upf_n4 ] [info] pfcp_session::add(far) seid 0x2 FAR=1
+2026-12-07T01:32:18.820625112Z [2026-12-07 02:32:18.820] [upf_n4 ] [info]   └─ Adding new FAR 1 to session 0x2
+2026-12-07T01:32:18.820628606Z [2026-12-07 02:32:18.820] [upf_n4 ] [debug]      • Apply Action: FORW 
+2026-12-07T01:32:18.820647435Z [2026-12-07 02:32:18.820] [upf_n4 ] [debug]      • Destination Interface: CORE
+2026-12-07T01:32:18.820651892Z [2026-12-07 02:32:18.820] [upf_n4 ] [debug]      • Total FARs in session: 1
+2026-12-07T01:32:18.820657474Z [2026-12-07 02:32:18.820] [upf_n4 ] [info] pfcp_session::set(fteid) seid 0x2 
+2026-12-07T01:32:18.820660597Z [2026-12-07 02:32:18.820] [upf_n4 ] [info] pfcp_session::get(fteid) seid 0x2 
+2026-12-07T01:32:18.820662880Z [2026-12-07 02:32:18.820] [upf_n4 ] [info] pfcp_session::add(pdr) seid 0x2 PDR=1
+2026-12-07T01:32:18.820665163Z [2026-12-07 02:32:18.820] [upf_n4 ] [info]   └─ Adding new PDR 1 to session 0x2
+2026-12-07T01:32:18.820667465Z [2026-12-07 02:32:18.820] [upf_n4 ] [debug]      • Source Interface: ACCESS (Uplink)
+2026-12-07T01:32:18.820669815Z [2026-12-07 02:32:18.820] [upf_n4 ] [debug]      • Local F-TEID: 0x2
+2026-12-07T01:32:18.820672054Z [2026-12-07 02:32:18.820] [upf_n4 ] [debug]      • UE IP Address: 12.2.1.130
+2026-12-07T01:32:18.820674293Z [2026-12-07 02:32:18.820] [upf_n4 ] [debug]      • Precedence: 4294967295
+2026-12-07T01:32:18.820676525Z [2026-12-07 02:32:18.820] [upf_n4 ] [debug]      • Linked FAR: 1
+2026-12-07T01:32:18.820678741Z [2026-12-07 02:32:18.820] [upf_n4 ] [debug]      • Linked QER: 1
+2026-12-07T01:32:18.820680947Z [2026-12-07 02:32:18.820] [upf_n4 ] [debug]      • Total PDRs in session: 1
+2026-12-07T01:32:18.820683737Z [2026-12-07 02:32:18.820] [upf_app] [debug] Session registered with association smf.5gc.mnc10.mcc999.3gppnetwork.org: cp_fseid seid=0x2 v4=1 addr=0x8a49a8c0
+2026-12-07T01:32:18.821822933Z 
+2026-12-07T01:32:18.821850575Z   ┌───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+2026-12-07T01:32:18.821859987Z   │                                                                                PDU SESSION RULES - Session 0x2                                                                                │
+2026-12-07T01:32:18.821863775Z   ├────────┬───────┬───────┬───────┬───────┬───────┬────────────┬───────────┬─────────────────┬────────────┬────────────┬───────┬────────────────────────────────┬────────────────────────────────┤
+2026-12-07T01:32:18.821870095Z   │  PDR   │  FAR  │  QER  │  URR  │  BAR  │  MAR  │ Precedence │ Direction │    UE IPv4      │   Action   │  Dest If   │  QFI  │       Create Outer Hdr         │       Remove Outer Hdr         │
+2026-12-07T01:32:18.821885159Z   ├────────┼───────┼───────┼───────┼───────┼───────┼────────────┼───────────┼─────────────────┼────────────┼────────────┼───────┼────────────────────────────────┼────────────────────────────────┤
+2026-12-07T01:32:18.821892812Z   │ 1      │ 1     │ -     │ -     │ -     │ -     │ 4294967295 │ UL        │ 12.2.1.130      │ FORW       │ CORE       │ -     │ -                              │ GTP TEID:0x2                   │
+2026-12-07T01:32:18.821897665Z   └────────┴───────┴───────┴───────┴───────┴───────┴────────────┴───────────┴─────────────────┴────────────┴────────────┴───────┴────────────────────────────────┴────────────────────────────────┘
+2026-12-07T01:32:18.821904434Z 
+2026-12-07T01:32:18.821906769Z [2026-12-07 02:32:18.821] [upf_n4 ] [info] handle_receive(186 bytes)
+2026-12-07T01:32:18.821909044Z [2026-12-07 02:32:18.821] [upf_app] [info] 
+2026-12-07T01:32:18.821911919Z [2026-12-07 02:32:18.821] [upf_app] [info] ╔═════════════════════════════════════════════════════════════════════════════╗
+2026-12-07T01:32:18.821916749Z [2026-12-07 02:32:18.821] [upf_app] [info] │             Received N4_SESSION_MODIFICATION_REQUEST seid 0x2               │
+2026-12-07T01:32:18.821920960Z [2026-12-07 02:32:18.821] [upf_app] [info] ╚═════════════════════════════════════════════════════════════════════════════╝
+2026-12-07T01:32:18.821926121Z [2026-12-07 02:32:18.821] [upf_n4 ] [info] pfcp_session::add(far) seid 0x2 FAR=2
+2026-12-07T01:32:18.821929773Z [2026-12-07 02:32:18.821] [upf_n4 ] [info]   └─ Adding new FAR 2 to session 0x2
+2026-12-07T01:32:18.821933016Z [2026-12-07 02:32:18.821] [upf_n4 ] [debug]      • Apply Action: FORW 
+2026-12-07T01:32:18.821935797Z [2026-12-07 02:32:18.821] [upf_n4 ] [debug]      • Destination Interface: ACCESS
+2026-12-07T01:32:18.821938169Z [2026-12-07 02:32:18.821] [upf_n4 ] [debug]      • Outer Header TEID: 0x4
+2026-12-07T01:32:18.821940807Z [2026-12-07 02:32:18.821] [upf_n4 ] [debug]      • Remote IP: 192.168.71.139
+2026-12-07T01:32:18.821944160Z [2026-12-07 02:32:18.821] [upf_n4 ] [debug]      • Total FARs in session: 2
+2026-12-07T01:32:18.821947781Z [2026-12-07 02:32:18.821] [upf_n4 ] [info] pfcp_session::add(pdr) seid 0x2 PDR=2
+2026-12-07T01:32:18.821951190Z [2026-12-07 02:32:18.821] [upf_n4 ] [info]   └─ Adding new PDR 2 to session 0x2
+2026-12-07T01:32:18.821958807Z [2026-12-07 02:32:18.821] [upf_n4 ] [debug]      • Source Interface: CORE (Downlink)
+2026-12-07T01:32:18.821961383Z [2026-12-07 02:32:18.821] [upf_n4 ] [debug]      • UE IP Address: 12.2.1.130
+2026-12-07T01:32:18.821963703Z [2026-12-07 02:32:18.821] [upf_n4 ] [debug]      • Precedence: 4294967295
+2026-12-07T01:32:18.821966000Z [2026-12-07 02:32:18.821] [upf_n4 ] [debug]      • Linked FAR: 2
+2026-12-07T01:32:18.821968316Z [2026-12-07 02:32:18.821] [upf_n4 ] [debug]      • Linked QER: 2
+2026-12-07T01:32:18.821970613Z [2026-12-07 02:32:18.821] [upf_n4 ] [debug]      • Total PDRs in session: 2
+2026-12-07T01:32:19.869459609Z 
+2026-12-07T01:32:19.869500430Z   ┌───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+2026-12-07T01:32:19.869506640Z   │                                                                                PDU SESSION RULES - Session 0x2                                                                                │
+2026-12-07T01:32:19.869509246Z   ├────────┬───────┬───────┬───────┬───────┬───────┬────────────┬───────────┬─────────────────┬────────────┬────────────┬───────┬────────────────────────────────┬────────────────────────────────┤
+2026-12-07T01:32:19.869512165Z   │  PDR   │  FAR  │  QER  │  URR  │  BAR  │  MAR  │ Precedence │ Direction │    UE IPv4      │   Action   │  Dest If   │  QFI  │       Create Outer Hdr         │       Remove Outer Hdr         │
+2026-12-07T01:32:19.869516996Z   ├────────┼───────┼───────┼───────┼───────┼───────┼────────────┼───────────┼─────────────────┼────────────┼────────────┼───────┼────────────────────────────────┼────────────────────────────────┤
+2026-12-07T01:32:19.869523805Z   │ 1      │ 1     │ -     │ -     │ -     │ -     │ 4294967295 │ UL        │ 12.2.1.130      │ FORW       │ CORE       │ -     │ -                              │ GTP TEID:0x2                   │
+2026-12-07T01:32:19.869527444Z   │ 2      │ 2     │ -     │ -     │ -     │ -     │ 4294967295 │ DL        │ 12.2.1.130      │ FORW       │ ACCESS     │ -     │ GTP → 192.168.71.139:0x4       │ -                              │
+2026-12-07T01:32:19.869557392Z   └────────┴───────┴───────┴───────┴───────┴───────┴────────────┴───────────┴─────────────────┴────────────┴────────────┴───────┴────────────────────────────────┴────────────────────────────────┘
+2026-12-07T01:32:19.869560520Z 
+2026-12-07T01:32:19.869562189Z [2026-12-07 02:32:19.869] [pfcp_switch] [debug] tun queue balance -- q0: rx 12 tx 8; rcu retired 0, peak 0
+2026-12-07T01:32:26.405532725Z [2026-12-07 02:32:26.405] [upf_app] [info] TIME-OUT event timer id 19
+2026-12-07T01:32:26.405545129Z [2026-12-07 02:32:26.405] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:32:26.405548684Z [2026-12-07 02:32:26.405] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:32:26.405551820Z [2026-12-07 02:32:26.405] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:32:26.405556456Z [2026-12-07 02:32:26.405] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:32:26.405559901Z [2026-12-07 02:32:26.405] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:32:26.406819459Z [2026-12-07 02:32:26.406] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:32:26.406831491Z [2026-12-07 02:32:26.406] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:32:26.796517717Z [2026-12-07 02:32:26.796] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:32:26.796548985Z [2026-12-07 02:32:26.796] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:32:30.411242007Z [2026-12-07 02:32:30.411] [pfcp_switch] [debug] tun queue balance -- q0: rx 17 tx 12; rcu retired 0, peak 0
+2026-12-07T01:32:36.407380248Z [2026-12-07 02:32:36.407] [upf_app] [info] TIME-OUT event timer id 23
+2026-12-07T01:32:36.407399120Z [2026-12-07 02:32:36.407] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:32:36.407403135Z [2026-12-07 02:32:36.407] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:32:36.407406223Z [2026-12-07 02:32:36.407] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:32:36.407409694Z [2026-12-07 02:32:36.407] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:32:36.407412981Z [2026-12-07 02:32:36.407] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:32:36.408743558Z [2026-12-07 02:32:36.408] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:32:36.408751067Z [2026-12-07 02:32:36.408] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:32:36.796767633Z [2026-12-07 02:32:36.796] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:32:36.801195831Z [2026-12-07 02:32:36.796] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:32:40.412432018Z [2026-12-07 02:32:40.412] [pfcp_switch] [debug] tun queue balance -- q0: rx 17 tx 12; rcu retired 0, peak 0
+2026-12-07T01:32:46.408830321Z [2026-12-07 02:32:46.408] [upf_app] [info] TIME-OUT event timer id 25
+2026-12-07T01:32:46.408873266Z [2026-12-07 02:32:46.408] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:32:46.408878286Z [2026-12-07 02:32:46.408] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:32:46.408881387Z [2026-12-07 02:32:46.408] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:32:46.408885810Z [2026-12-07 02:32:46.408] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:32:46.408889568Z [2026-12-07 02:32:46.408] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:32:46.410145812Z [2026-12-07 02:32:46.410] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:32:46.410156258Z [2026-12-07 02:32:46.410] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:32:46.797129299Z [2026-12-07 02:32:46.797] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:32:46.797141332Z [2026-12-07 02:32:46.797] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:32:50.413134071Z [2026-12-07 02:32:50.412] [pfcp_switch] [debug] tun queue balance -- q0: rx 17 tx 12; rcu retired 0, peak 0
+2026-12-07T01:32:56.410371200Z [2026-12-07 02:32:56.410] [upf_app] [info] TIME-OUT event timer id 27
+2026-12-07T01:32:56.410389789Z [2026-12-07 02:32:56.410] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:32:56.410394415Z [2026-12-07 02:32:56.410] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:32:56.410398077Z [2026-12-07 02:32:56.410] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:32:56.410402583Z [2026-12-07 02:32:56.410] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:32:56.410406410Z [2026-12-07 02:32:56.410] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:32:56.411762045Z [2026-12-07 02:32:56.411] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:32:56.411775354Z [2026-12-07 02:32:56.411] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:32:56.797404384Z [2026-12-07 02:32:56.797] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:32:56.797428527Z [2026-12-07 02:32:56.797] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:33:00.414356717Z [2026-12-07 02:33:00.414] [pfcp_switch] [debug] tun queue balance -- q0: rx 17 tx 12; rcu retired 0, peak 0
+2026-12-07T01:33:06.411816122Z [2026-12-07 02:33:06.411] [upf_app] [info] TIME-OUT event timer id 29
+2026-12-07T01:33:06.411887384Z [2026-12-07 02:33:06.411] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:33:06.411892610Z [2026-12-07 02:33:06.411] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:33:06.411896073Z [2026-12-07 02:33:06.411] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:33:06.411899825Z [2026-12-07 02:33:06.411] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:33:06.411905108Z [2026-12-07 02:33:06.411] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:33:06.413228542Z [2026-12-07 02:33:06.413] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:33:06.413254469Z [2026-12-07 02:33:06.413] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:33:06.797665294Z [2026-12-07 02:33:06.797] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:33:06.797677675Z [2026-12-07 02:33:06.797] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:33:10.415440999Z [2026-12-07 02:33:10.415] [pfcp_switch] [debug] tun queue balance -- q0: rx 17 tx 12; rcu retired 0, peak 0
+2026-12-07T01:33:16.413376217Z [2026-12-07 02:33:16.413] [upf_app] [info] TIME-OUT event timer id 31
+2026-12-07T01:33:16.413402480Z [2026-12-07 02:33:16.413] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:33:16.413406101Z [2026-12-07 02:33:16.413] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:33:16.413408732Z [2026-12-07 02:33:16.413] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:33:16.413411748Z [2026-12-07 02:33:16.413] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:33:16.413414254Z [2026-12-07 02:33:16.413] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:33:16.414553499Z [2026-12-07 02:33:16.414] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:33:16.414564774Z [2026-12-07 02:33:16.414] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:33:16.798519368Z [2026-12-07 02:33:16.798] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:33:16.798535766Z [2026-12-07 02:33:16.798] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:33:20.416389212Z [2026-12-07 02:33:20.416] [pfcp_switch] [debug] tun queue balance -- q0: rx 17 tx 12; rcu retired 0, peak 0
+2026-12-07T01:33:26.415082704Z [2026-12-07 02:33:26.414] [upf_app] [info] TIME-OUT event timer id 33
+2026-12-07T01:33:26.415102276Z [2026-12-07 02:33:26.414] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:33:26.415107542Z [2026-12-07 02:33:26.414] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:33:26.415112023Z [2026-12-07 02:33:26.414] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:33:26.415143784Z [2026-12-07 02:33:26.414] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:33:26.415148279Z [2026-12-07 02:33:26.414] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:33:26.416474241Z [2026-12-07 02:33:26.416] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:33:26.416485746Z [2026-12-07 02:33:26.416] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:33:26.799364431Z [2026-12-07 02:33:26.799] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:33:26.799371616Z [2026-12-07 02:33:26.799] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:33:31.102821278Z [2026-12-07 02:33:31.102] [pfcp_switch] [debug] tun queue balance -- q0: rx 18 tx 12; rcu retired 0, peak 0
+2026-12-07T01:33:36.417091734Z [2026-12-07 02:33:36.416] [upf_app] [info] TIME-OUT event timer id 35
+2026-12-07T01:33:36.417102229Z [2026-12-07 02:33:36.416] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:33:36.417105037Z [2026-12-07 02:33:36.416] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:33:36.417106857Z [2026-12-07 02:33:36.416] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:33:36.417109378Z [2026-12-07 02:33:36.416] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:33:36.417111498Z [2026-12-07 02:33:36.416] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:33:36.418580879Z [2026-12-07 02:33:36.418] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:33:36.418591157Z [2026-12-07 02:33:36.418] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:33:36.800151247Z [2026-12-07 02:33:36.800] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:33:36.800159268Z [2026-12-07 02:33:36.800] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:33:41.103543978Z [2026-12-07 02:33:41.103] [pfcp_switch] [debug] tun queue balance -- q0: rx 18 tx 12; rcu retired 0, peak 0
+2026-12-07T01:33:46.419069962Z [2026-12-07 02:33:46.418] [upf_app] [info] TIME-OUT event timer id 37
+2026-12-07T01:33:46.419087054Z [2026-12-07 02:33:46.418] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:33:46.419092390Z [2026-12-07 02:33:46.418] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:33:46.419095779Z [2026-12-07 02:33:46.418] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:33:46.419099730Z [2026-12-07 02:33:46.418] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:33:46.419102711Z [2026-12-07 02:33:46.418] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:33:46.420502328Z [2026-12-07 02:33:46.420] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:33:46.420541835Z [2026-12-07 02:33:46.420] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:33:46.800394219Z [2026-12-07 02:33:46.800] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:33:46.800413067Z [2026-12-07 02:33:46.800] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:33:51.105111798Z [2026-12-07 02:33:51.105] [pfcp_switch] [debug] tun queue balance -- q0: rx 18 tx 12; rcu retired 0, peak 0
+2026-12-07T01:33:56.421238539Z [2026-12-07 02:33:56.421] [upf_app] [info] TIME-OUT event timer id 39
+2026-12-07T01:33:56.421249513Z [2026-12-07 02:33:56.421] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:33:56.421251854Z [2026-12-07 02:33:56.421] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:33:56.421267544Z [2026-12-07 02:33:56.421] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:33:56.421270068Z [2026-12-07 02:33:56.421] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:33:56.421272067Z [2026-12-07 02:33:56.421] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:33:56.422683900Z [2026-12-07 02:33:56.422] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:33:56.422695616Z [2026-12-07 02:33:56.422] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:33:56.800680914Z [2026-12-07 02:33:56.800] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:33:56.800692771Z [2026-12-07 02:33:56.800] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:34:01.106429217Z [2026-12-07 02:34:01.106] [pfcp_switch] [debug] tun queue balance -- q0: rx 18 tx 12; rcu retired 0, peak 0
+2026-12-07T01:34:06.422856297Z [2026-12-07 02:34:06.422] [upf_app] [info] TIME-OUT event timer id 41
+2026-12-07T01:34:06.422868948Z [2026-12-07 02:34:06.422] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:34:06.422873308Z [2026-12-07 02:34:06.422] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:34:06.422877328Z [2026-12-07 02:34:06.422] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:34:06.422882246Z [2026-12-07 02:34:06.422] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:34:06.422887219Z [2026-12-07 02:34:06.422] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:34:06.424081689Z [2026-12-07 02:34:06.423] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:34:06.424093334Z [2026-12-07 02:34:06.423] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:34:06.801097361Z [2026-12-07 02:34:06.801] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:34:06.801105408Z [2026-12-07 02:34:06.801] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:34:11.106552796Z [2026-12-07 02:34:11.106] [pfcp_switch] [debug] tun queue balance -- q0: rx 18 tx 12; rcu retired 0, peak 0
+2026-12-07T01:34:16.424502418Z [2026-12-07 02:34:16.424] [upf_app] [info] TIME-OUT event timer id 43
+2026-12-07T01:34:16.424512702Z [2026-12-07 02:34:16.424] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:34:16.424515094Z [2026-12-07 02:34:16.424] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:34:16.424516970Z [2026-12-07 02:34:16.424] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:34:16.424519330Z [2026-12-07 02:34:16.424] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:34:16.424521311Z [2026-12-07 02:34:16.424] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:34:16.425819109Z [2026-12-07 02:34:16.425] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:34:16.425829019Z [2026-12-07 02:34:16.425] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:34:16.801592599Z [2026-12-07 02:34:16.801] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:34:16.801605902Z [2026-12-07 02:34:16.801] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:34:21.108424358Z [2026-12-07 02:34:21.108] [pfcp_switch] [debug] tun queue balance -- q0: rx 18 tx 12; rcu retired 0, peak 0
+2026-12-07T01:34:26.426277315Z [2026-12-07 02:34:26.426] [upf_app] [info] TIME-OUT event timer id 45
+2026-12-07T01:34:26.426306321Z [2026-12-07 02:34:26.426] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:34:26.426311890Z [2026-12-07 02:34:26.426] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:34:26.426315310Z [2026-12-07 02:34:26.426] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:34:26.426319150Z [2026-12-07 02:34:26.426] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:34:26.426322313Z [2026-12-07 02:34:26.426] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:34:26.427588698Z [2026-12-07 02:34:26.427] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:34:26.427603973Z [2026-12-07 02:34:26.427] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:34:26.802374542Z [2026-12-07 02:34:26.802] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:34:26.802389690Z [2026-12-07 02:34:26.802] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:34:31.108983186Z [2026-12-07 02:34:31.108] [pfcp_switch] [debug] tun queue balance -- q0: rx 18 tx 12; rcu retired 0, peak 0
+2026-12-07T01:34:36.427689035Z [2026-12-07 02:34:36.427] [upf_app] [info] TIME-OUT event timer id 47
+2026-12-07T01:34:36.427717099Z [2026-12-07 02:34:36.427] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:34:36.427722635Z [2026-12-07 02:34:36.427] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:34:36.427765460Z [2026-12-07 02:34:36.427] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:34:36.427770702Z [2026-12-07 02:34:36.427] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:34:36.427774938Z [2026-12-07 02:34:36.427] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:34:36.428944716Z [2026-12-07 02:34:36.428] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:34:36.428958296Z [2026-12-07 02:34:36.428] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:34:36.802607011Z [2026-12-07 02:34:36.802] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:34:36.802612755Z [2026-12-07 02:34:36.802] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:34:41.110451941Z [2026-12-07 02:34:41.110] [pfcp_switch] [debug] tun queue balance -- q0: rx 18 tx 12; rcu retired 0, peak 0
+2026-12-07T01:34:46.429544151Z [2026-12-07 02:34:46.429] [upf_app] [info] TIME-OUT event timer id 49
+2026-12-07T01:34:46.429556233Z [2026-12-07 02:34:46.429] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:34:46.429558601Z [2026-12-07 02:34:46.429] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:34:46.429560538Z [2026-12-07 02:34:46.429] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:34:46.429563188Z [2026-12-07 02:34:46.429] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:34:46.429565266Z [2026-12-07 02:34:46.429] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:34:46.430858113Z [2026-12-07 02:34:46.430] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:34:46.430870002Z [2026-12-07 02:34:46.430] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:34:46.803307259Z [2026-12-07 02:34:46.803] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:34:46.803315692Z [2026-12-07 02:34:46.803] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:34:51.111470936Z [2026-12-07 02:34:51.111] [pfcp_switch] [debug] tun queue balance -- q0: rx 18 tx 12; rcu retired 0, peak 0
+2026-12-07T01:34:56.431314682Z [2026-12-07 02:34:56.431] [upf_app] [info] TIME-OUT event timer id 51
+2026-12-07T01:34:56.431351132Z [2026-12-07 02:34:56.431] [upf_app] [debug] Send Heartbeat to NRF
+2026-12-07T01:34:56.431373638Z [2026-12-07 02:34:56.431] [upf_app] [info] Send NF Update to NRF
+2026-12-07T01:34:56.431376950Z [2026-12-07 02:34:56.431] [upf_app] [debug] Send NF Update to NRF (Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}])
+2026-12-07T01:34:56.431381284Z [2026-12-07 02:34:56.431] [upf_app] [debug] Send NF Update to NRF (NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/625763d5-6435-4edf-ad36-01087ab4f3f4)
+2026-12-07T01:34:56.431385614Z [2026-12-07 02:34:56.431] [upf_app] [debug] Send a simple HTTP request
+2026-12-07T01:34:56.432694313Z [2026-12-07 02:34:56.432] [upf_app] [info] Got successful response from NRF
+2026-12-07T01:34:56.432705484Z [2026-12-07 02:34:56.432] [upf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:34:56.803692145Z [2026-12-07 02:34:56.803] [upf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:34:56.803702891Z [2026-12-07 02:34:56.803] [upf_n4 ] [info] Received SX HEARTBEAT REQUEST
+2026-12-07T01:35:01.113071378Z [2026-12-07 02:35:01.112] [pfcp_switch] [debug] tun queue balance -- q0: rx 18 tx 12; rcu retired 0, peak 0

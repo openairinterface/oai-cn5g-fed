@@ -1,0 +1,522 @@
+2026-12-07T01:26:51.053261259Z Trying to read .yaml configuration file
+2026-12-07T01:26:51.053320504Z LTTNG Tracing disabled at build-time!
+2026-12-07T01:26:51.053327457Z [2026-12-07 02:26:51.050] [amf_app] [start] Options parsed!
+2026-12-07T01:26:51.053331184Z [2026-12-07 02:26:51.053] [system ] [debug] Parsing the configuration file, file type YAML.
+2026-12-07T01:26:51.083501120Z [2026-12-07 02:26:51.083] [config ] [info] Reading NF configuration from /openair-amf/etc/config.yaml
+2026-12-07T01:26:51.113773968Z [2026-12-07 02:26:51.113] [config ] [debug] Unknown NF upf in configuration. Ignored
+2026-12-07T01:26:51.113787197Z [2026-12-07 02:26:51.113] [config ] [debug] Unknown NF udr in configuration. Ignored
+2026-12-07T01:26:51.113791423Z [2026-12-07 02:26:51.113] [config ] [debug] Unknown NF sepp in configuration. Ignored
+2026-12-07T01:26:51.142597984Z [2026-12-07 02:26:51.142] [config ] [debug] Validating configuration of log_level
+2026-12-07T01:26:51.142629835Z [2026-12-07 02:26:51.142] [config ] [debug] Validating configuration of register_nf
+2026-12-07T01:26:51.142633551Z [2026-12-07 02:26:51.142] [config ] [debug] Validating configuration of http_version
+2026-12-07T01:26:51.142636023Z [2026-12-07 02:26:51.142] [config ] [debug] Validating configuration of http_request_timeout
+2026-12-07T01:26:51.142638432Z [2026-12-07 02:26:51.142] [config ] [debug] Validating configuration of PCF
+2026-12-07T01:26:51.142640732Z [2026-12-07 02:26:51.142] [config ] [debug] Validating configuration of NSSF
+2026-12-07T01:26:51.142643057Z [2026-12-07 02:26:51.142] [config ] [debug] Validating configuration of NRF
+2026-12-07T01:26:51.143566277Z [2026-12-07 02:26:51.143] [config ] [debug] Validating configuration of UDM
+2026-12-07T01:26:51.143592425Z [2026-12-07 02:26:51.143] [config ] [debug] Validating configuration of AUSF
+2026-12-07T01:26:51.143596312Z [2026-12-07 02:26:51.143] [config ] [debug] Validating configuration of SMF
+2026-12-07T01:26:51.143599433Z [2026-12-07 02:26:51.143] [config ] [debug] Validating configuration of AMF
+2026-12-07T01:26:51.145399461Z [2026-12-07 02:26:51.145] [config ] [debug] Validating configuration of database
+2026-12-07T01:26:51.145805518Z [2026-12-07 02:26:51.145] [config] [info] ==== OAI-CN5G AMF vBranch: lbo-roaming-support Abrev. Hash: 4e4f2f52 Date: Sun Dec 6 14:35:09 2026 +0100 ====
+2026-12-07T01:26:51.145824323Z [2026-12-07 02:26:51.145] [config] [info] ======================    AMF   =====================
+2026-12-07T01:26:51.145827140Z [2026-12-07 02:26:51.145] [config] [info] Configuration AMF:
+2026-12-07T01:26:51.147787581Z [2026-12-07 02:26:51.147] [config] [info] - Instance ................: 1
+2026-12-07T01:26:51.147806908Z [2026-12-07 02:26:51.147] [config] [info] - PID dir .................: /var/run
+2026-12-07T01:26:51.147812865Z [2026-12-07 02:26:51.147] [config] [info] - AMF NAME.................: OAI-AMF
+2026-12-07T01:26:51.147817828Z [2026-12-07 02:26:51.147] [config] [info] - Roaming Enabled..........: Yes
+2026-12-07T01:26:51.147822762Z [2026-12-07 02:26:51.147] [config] [info]     Roaming Partner........: 999/20
+2026-12-07T01:26:51.147847171Z [2026-12-07 02:26:51.147] [config] [info]     Roaming Partner........: 228/06
+2026-12-07T01:26:51.147855822Z [2026-12-07 02:26:51.147] [config] [info] - GUAMI (MCC, MNC, Region ID, AMF Set ID, AMF pointer): 
+2026-12-07T01:26:51.147861578Z [2026-12-07 02:26:51.147] [config] [info]     (999, 10, 1, 1, 1)
+2026-12-07T01:26:51.147865576Z [2026-12-07 02:26:51.147] [config] [info] - Served Guami List:
+2026-12-07T01:26:51.147868986Z [2026-12-07 02:26:51.147] [config] [info]     (999, 10, 1 , 1, 1)
+2026-12-07T01:26:51.147872418Z [2026-12-07 02:26:51.147] [config] [info] - Relative Capacity .......: 30
+2026-12-07T01:26:51.147876402Z [2026-12-07 02:26:51.147] [config] [info] - PLMN Support: 
+2026-12-07T01:26:51.147879710Z [2026-12-07 02:26:51.147] [config] [info]     MCC, MNC ..............: 999, 10
+2026-12-07T01:26:51.147883279Z [2026-12-07 02:26:51.147] [config] [info]     TAC ...................: 40960
+2026-12-07T01:26:51.147886793Z [2026-12-07 02:26:51.147] [config] [info]     Slice Support .........:
+2026-12-07T01:26:51.147890425Z [2026-12-07 02:26:51.147] [config] [info]         SST ...............: 1
+2026-12-07T01:26:51.147894105Z [2026-12-07 02:26:51.147] [config] [info]         SST, SD ...........: 1, 000001
+2026-12-07T01:26:51.147897738Z [2026-12-07 02:26:51.147] [config] [info]         SST, SD ...........: 222, 00007B
+2026-12-07T01:26:51.147900943Z [2026-12-07 02:26:51.147] [config] [info] - Default DNN..............: default
+2026-12-07T01:26:51.147903670Z [2026-12-07 02:26:51.147] [config] [info] - Emergency Support .......: No
+2026-12-07T01:26:51.147910029Z [2026-12-07 02:26:51.147] [config] [info] - N2 Networking:
+2026-12-07T01:26:51.147913798Z [2026-12-07 02:26:51.147] [config] [info]     Iface .................: eth0
+2026-12-07T01:26:51.147917422Z [2026-12-07 02:26:51.147] [config] [info]     IP Addr ...............: 192.168.73.137
+2026-12-07T01:26:51.147920678Z [2026-12-07 02:26:51.147] [config] [info]     Port ..................: 38412
+2026-12-07T01:26:51.147922658Z [2026-12-07 02:26:51.147] [config] [info] - SBI Networking:
+2026-12-07T01:26:51.147924526Z [2026-12-07 02:26:51.147] [config] [info]     Iface .................: eth0
+2026-12-07T01:26:51.147926417Z [2026-12-07 02:26:51.147] [config] [info]     IP Addr ...............: 192.168.73.137
+2026-12-07T01:26:51.147928305Z [2026-12-07 02:26:51.147] [config] [info]     Port ..................: 8080
+2026-12-07T01:26:51.147930275Z [2026-12-07 02:26:51.147] [config] [info]     API version............: v1
+2026-12-07T01:26:51.147932164Z [2026-12-07 02:26:51.147] [config] [info] - Default NRF:
+2026-12-07T01:26:51.147934141Z [2026-12-07 02:26:51.147] [config] [info]     URI root ..............: http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080
+2026-12-07T01:26:51.147936136Z [2026-12-07 02:26:51.147] [config] [info]     API version ...........: v1
+2026-12-07T01:26:51.147938021Z [2026-12-07 02:26:51.147] [config] [info] - Default AUSF:
+2026-12-07T01:26:51.147943535Z [2026-12-07 02:26:51.147] [config] [info]     URI root ..............: http://ausf.5gc.mnc10.mcc999.3gppnetwork.org:8080
+2026-12-07T01:26:51.147945691Z [2026-12-07 02:26:51.147] [config] [info]     API version ...........: v1
+2026-12-07T01:26:51.147947580Z [2026-12-07 02:26:51.147] [config] [info] - Default UDM:
+2026-12-07T01:26:51.147950469Z [2026-12-07 02:26:51.147] [config] [info]     URI root ..............: http://udm.5gc.mnc10.mcc999.3gppnetwork.org:8080
+2026-12-07T01:26:51.147955470Z [2026-12-07 02:26:51.147] [config] [info]     API version ...........: v1
+2026-12-07T01:26:51.147958517Z [2026-12-07 02:26:51.147] [config] [info] - Supported Features:
+2026-12-07T01:26:51.147961780Z [2026-12-07 02:26:51.147] [config] [info]     Enable Simple Scenario.: No
+2026-12-07T01:26:51.147964959Z [2026-12-07 02:26:51.147] [config] [info]     Enable Advanced Features: No
+2026-12-07T01:26:51.147968950Z [2026-12-07 02:26:51.147] [config] [info]     NF Registration .......: Yes
+2026-12-07T01:26:51.147970904Z [2026-12-07 02:26:51.147] [config] [info]     External NSSF .........: No
+2026-12-07T01:26:51.147972761Z [2026-12-07 02:26:51.147] [config] [info]     External LMF ..........: No
+2026-12-07T01:26:51.147974639Z [2026-12-07 02:26:51.147] [config] [info]     HTTP version...........: 2
+2026-12-07T01:26:51.147976512Z [2026-12-07 02:26:51.147] [config] [info] - Log Level ...............: debug
+2026-12-07T01:26:51.147978451Z [2026-12-07 02:26:51.147] [config] [info] - Supported NAS Algorithm: 
+2026-12-07T01:26:51.153478201Z [2026-12-07 02:26:51.153] [config] [info]     Ordered Integrity Algorithm: 5G_IA1 5G_IA2 
+2026-12-07T01:26:51.153518233Z [2026-12-07 02:26:51.153] [config] [info]     Ordered Ciphering Algorithm: 5G_EA0 5G_EA1 5G_EA2 
+2026-12-07T01:26:51.162754439Z [2026-12-07 02:26:51.162] [itti] [start] Starting...
+2026-12-07T01:26:51.162778709Z [2026-12-07 02:26:51.162] [itti] [start] Started
+2026-12-07T01:26:51.162782359Z [2026-12-07 02:26:51.162] [amf_sbi] [info] HTTP Client successfully initiated on interface eth0 with timeout 3000 ms, HTTP version 2
+2026-12-07T01:26:51.162792334Z [2026-12-07 02:26:51.162] [itti] [info] Starting timer_manager_task
+2026-12-07T01:26:51.163186261Z [2026-12-07 02:26:51.163] [itti] [warning] Could not set schedparam to ITTI task 0, err=1
+2026-12-07T01:26:51.179809507Z [2026-12-07 02:26:51.179] [amf_app] [start] Creating AMF application functionality layer
+2026-12-07T01:26:51.195356567Z [2026-12-07 02:26:51.195] [amf_n1] [start] AMF N1 started
+2026-12-07T01:26:51.195367998Z [2026-12-07 02:26:51.195] [sctp] [debug] Creating socket!
+2026-12-07T01:26:51.195376636Z [2026-12-07 02:26:51.195] [sctp] [debug] Getaddrinfo on 192.168.73.137 was OK
+2026-12-07T01:26:51.195379819Z [2026-12-07 02:26:51.195] [sctp] [info] Created socket (3)
+2026-12-07T01:26:51.200570779Z [2026-12-07 02:26:51.200] [ngap] [info] Set N2 AMF IPv4 Addr 192.168.73.137, port 38412
+2026-12-07T01:26:51.200598644Z [2026-12-07 02:26:51.200] [sctp] [info] Create pthread to receive SCTP message
+2026-12-07T01:26:51.200614904Z [2026-12-07 02:26:51.200] [sctp] [info] SCTP client descriptors are limited to values below 896, reserving 128 descriptors for other AMF services
+2026-12-07T01:26:51.201813017Z [2026-12-07 02:26:51.201] [amf_n2] [start] amf_n2 started
+2026-12-07T01:26:51.211535100Z [2026-12-07 02:26:51.211] [amf_sbi] [start] amf_sbi started
+2026-12-07T01:26:51.212552331Z [2026-12-07 02:26:51.212] [amf_app] [debug] NF instance info
+2026-12-07T01:26:51.212562390Z [2026-12-07 02:26:51.212] [amf_app] [debug] 	Instance ID: 81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:26:51.212566461Z [2026-12-07 02:26:51.212] [amf_app] [debug] 	Instance name: OAI-AMF
+2026-12-07T01:26:51.212569637Z [2026-12-07 02:26:51.212] [amf_app] [debug] 	Instance type: AMF
+2026-12-07T01:26:51.212572688Z [2026-12-07 02:26:51.212] [amf_app] [debug] 	Status: REGISTERED
+2026-12-07T01:26:51.212575503Z [2026-12-07 02:26:51.212] [amf_app] [debug] 	HeartBeat timer: 50
+2026-12-07T01:26:51.212578428Z [2026-12-07 02:26:51.212] [amf_app] [debug] 	Priority: 1
+2026-12-07T01:26:51.212581513Z [2026-12-07 02:26:51.212] [amf_app] [debug] 	Capacity: 100
+2026-12-07T01:26:51.212584666Z [2026-12-07 02:26:51.212] [amf_app] [debug] 	SNSSAI:
+2026-12-07T01:26:51.212587598Z [2026-12-07 02:26:51.212] [amf_app] [debug] 		 SST, SD: 1, FFFFFF
+2026-12-07T01:26:51.212590907Z [2026-12-07 02:26:51.212] [amf_app] [debug] 		 SST, SD: 1, 000001
+2026-12-07T01:26:51.212594077Z [2026-12-07 02:26:51.212] [amf_app] [debug] 		 SST, SD: 222, 00007B
+2026-12-07T01:26:51.212597258Z [2026-12-07 02:26:51.212] [amf_app] [debug] 	IPv4 Addr:
+2026-12-07T01:26:51.212600302Z [2026-12-07 02:26:51.212] [amf_app] [debug] 		 192.168.73.137
+2026-12-07T01:26:51.212603531Z [2026-12-07 02:26:51.212] [amf_app] [debug] 	NF Service
+2026-12-07T01:26:51.212615298Z [2026-12-07 02:26:51.212] [amf_app] [debug] 		Service Instance ID: 81490a1e-cfbb-4e21-97b6-f41158e1ba69, Service name: namf-comm, Version (apiVersionInUri: v1, apiFullVersion: 1.0.0 ), Scheme: http, Service status: REGISTERED,  IpEndPoints: Ipv4 Address: 192.168.73.137, TransportProtocol: TCP, Port: 8080
+2026-12-07T01:26:51.212619713Z [2026-12-07 02:26:51.212] [amf_app] [debug] 		Service Instance ID: namf-evts, Service name: namf-evts, Version (apiVersionInUri: v1, apiFullVersion: 1.0.0 ), Scheme: http, Service status: REGISTERED,  IpEndPoints: Ipv4 Address: 192.168.73.137, TransportProtocol: TCP, Port: 8080
+2026-12-07T01:26:51.212623290Z [2026-12-07 02:26:51.212] [amf_app] [debug] 	NF Service List
+2026-12-07T01:26:51.212626165Z [2026-12-07 02:26:51.212] [amf_app] [debug] 		81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:26:51.212629198Z [2026-12-07 02:26:51.212] [amf_app] [debug] 			Service Instance ID: 81490a1e-cfbb-4e21-97b6-f41158e1ba69, Service name: namf-comm, Version (apiVersionInUri: v1, apiFullVersion: 1.0.0 ), Scheme: http, Service status: REGISTERED,  IpEndPoints: Ipv4 Address: 192.168.73.137, TransportProtocol: TCP, Port: 8080
+2026-12-07T01:26:51.212639660Z [2026-12-07 02:26:51.212] [amf_app] [debug] 	AMF Info
+2026-12-07T01:26:51.212642997Z [2026-12-07 02:26:51.212] [amf_app] [debug] 		AMF Set ID: 001, AMF Region ID: 01
+2026-12-07T01:26:51.212646047Z [2026-12-07 02:26:51.212] [amf_app] [debug] 		AMF GUAMI List, AMF_ID: 010041
+2026-12-07T01:26:51.212649218Z [2026-12-07 02:26:51.212] [amf_app] [debug] 		AMF GUAMI List, PLMN (MCC: 999, MNC: 10)
+2026-12-07T01:26:51.212652336Z [2026-12-07 02:26:51.212] [amf_app] [start] Started timer (1)
+2026-12-07T01:26:51.213697026Z [2026-12-07 02:26:51.213] [amf_app] [debug] Send ITTI msg to SBI task to trigger the registration request towards all appropriate NRFs
+2026-12-07T01:26:51.217153678Z [2026-12-07 02:26:51.216] [amf_app] [debug] Initiating AMF server endpoints
+2026-12-07T01:26:51.217167549Z [2026-12-07 02:26:51.217] [amf_sbi] [info] Receive Register NF Instance Request, handling ...
+2026-12-07T01:26:51.217171591Z [2026-12-07 02:26:51.217] [amf_sbi] [debug] Send NF Instance Registration to NRF
+2026-12-07T01:26:51.237262338Z [2026-12-07 02:26:51.237] [amf_app] [debug] AMF profile to json:
+2026-12-07T01:26:51.237300682Z  {"amfInfo":{"amfRegionId":"01","amfSetId":"001","guamiList":[{"amfId":"010041","plmnId":{"mcc":"999","mnc":"10"}}]},"capacity":100,"custom_info":null,"heartBeatTimer":50,"ipv4Addresses":["192.168.73.137"],"nfInstanceId":"81490a1e-cfbb-4e21-97b6-f41158e1ba69","nfInstanceName":"OAI-AMF","nfServiceList":{"81490a1e-cfbb-4e21-97b6-f41158e1ba69":{"ipEndPoints":[{"ipv4Address":"192.168.73.137","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"81490a1e-cfbb-4e21-97b6-f41158e1ba69","serviceName":"namf-comm","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}},"nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.73.137","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"81490a1e-cfbb-4e21-97b6-f41158e1ba69","serviceName":"namf-comm","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.137","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"namf-evts","serviceName":"namf-evts","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"AMF","priority":1,"sNssais":[{"sd":"FFFFFF","sst":1},{"sd":"000001","sst":1},{"sd":"00007B","sst":222}]}
+2026-12-07T01:26:51.237320376Z [2026-12-07 02:26:51.237] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:26:51.237324401Z [2026-12-07 02:26:51.237] [amf_sbi] [info] HTTP message Body: {"amfInfo":{"amfRegionId":"01","amfSetId":"001","guamiList":[{"amfId":"010041","plmnId":{"mcc":"999","mnc":"10"}}]},"capacity":100,"custom_info":null,"heartBeatTimer":50,"ipv4Addresses":["192.168.73.137"],"nfInstanceId":"81490a1e-cfbb-4e21-97b6-f41158e1ba69","nfInstanceName":"OAI-AMF","nfServiceList":{"81490a1e-cfbb-4e21-97b6-f41158e1ba69":{"ipEndPoints":[{"ipv4Address":"192.168.73.137","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"81490a1e-cfbb-4e21-97b6-f41158e1ba69","serviceName":"namf-comm","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}},"nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.73.137","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"81490a1e-cfbb-4e21-97b6-f41158e1ba69","serviceName":"namf-comm","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.137","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"namf-evts","serviceName":"namf-evts","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"AMF","priority":1,"sNssais":[{"sd":"FFFFFF","sst":1},{"sd":"000001","sst":1},{"sd":"00007B","sst":222}]}
+2026-12-07T01:26:51.237363588Z [2026-12-07 02:26:51.237] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:26:51.300652106Z [2026-12-07 02:26:51.299] [amf_sbi] [info] Get response with HTTP code (201)
+2026-12-07T01:26:51.300671559Z [2026-12-07 02:26:51.299] [amf_sbi] [debug] NFRegistration, got successful response from NRF
+2026-12-07T01:26:51.300676628Z [2026-12-07 02:26:51.299] [amf_sbi] [debug] Registered AMF profile (from NRF)
+2026-12-07T01:26:51.301378977Z [2026-12-07 02:26:51.301] [amf_app] [debug] NF instance info
+2026-12-07T01:26:51.301384360Z [2026-12-07 02:26:51.301] [amf_app] [debug] 	Instance ID: 81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:26:51.301388484Z [2026-12-07 02:26:51.301] [amf_app] [debug] 	Instance name: OAI-AMF
+2026-12-07T01:26:51.301392437Z [2026-12-07 02:26:51.301] [amf_app] [debug] 	Instance type: AMF
+2026-12-07T01:26:51.301396541Z [2026-12-07 02:26:51.301] [amf_app] [debug] 	Status: REGISTERED
+2026-12-07T01:26:51.301400476Z [2026-12-07 02:26:51.301] [amf_app] [debug] 	HeartBeat timer: 10
+2026-12-07T01:26:51.301404354Z [2026-12-07 02:26:51.301] [amf_app] [debug] 	Priority: 1
+2026-12-07T01:26:51.301408149Z [2026-12-07 02:26:51.301] [amf_app] [debug] 	Capacity: 100
+2026-12-07T01:26:51.301412011Z [2026-12-07 02:26:51.301] [amf_app] [debug] 	SNSSAI:
+2026-12-07T01:26:51.301415835Z [2026-12-07 02:26:51.301] [amf_app] [debug] 		 SST, SD: 1, FFFFFF
+2026-12-07T01:26:51.301419849Z [2026-12-07 02:26:51.301] [amf_app] [debug] 		 SST, SD: 1, 000001
+2026-12-07T01:26:51.301423729Z [2026-12-07 02:26:51.301] [amf_app] [debug] 		 SST, SD: 222, 00007B
+2026-12-07T01:26:51.301427614Z [2026-12-07 02:26:51.301] [amf_app] [debug] 	IPv4 Addr:
+2026-12-07T01:26:51.301431436Z [2026-12-07 02:26:51.301] [amf_app] [debug] 		 192.168.73.137
+2026-12-07T01:26:51.301637602Z [2026-12-07 02:26:51.301] [amf_app] [debug] 	AMF Info
+2026-12-07T01:26:51.301646150Z [2026-12-07 02:26:51.301] [amf_app] [debug] 		AMF Set ID: 001, AMF Region ID: 01
+2026-12-07T01:26:51.301651062Z [2026-12-07 02:26:51.301] [amf_app] [debug] 		AMF GUAMI List, AMF_ID: 010041
+2026-12-07T01:26:51.301655584Z [2026-12-07 02:26:51.301] [amf_app] [debug] 		AMF GUAMI List, PLMN (MCC: 999, MNC: 10)
+2026-12-07T01:26:51.301659900Z [2026-12-07 02:26:51.301] [amf_app] [debug] Delete AMF Profile instance...
+2026-12-07T01:26:51.301669682Z [2026-12-07 02:26:51.301] [amf_app] [debug] Received SBI_REGISTER_NF_INSTANCE_RESPONSE
+2026-12-07T01:26:51.301673672Z [2026-12-07 02:26:51.301] [amf_app] [debug] Handle NF Instance Registration response
+2026-12-07T01:26:51.301677287Z [2026-12-07 02:26:51.301] [amf_app] [debug] AMF has successfully registered to NRF.
+2026-12-07T01:26:51.301684063Z [2026-12-07 02:26:51.301] [amf_app] [debug] Set value of NRF Heartbeat timer to 10
+2026-12-07T01:26:51.301688773Z [2026-12-07 02:26:51.301] [amf_app] [debug] Delete AMF Profile instance...
+2026-12-07T01:26:51.443581257Z [2026-12-07 02:26:51.443] [amf_server] [info] HTTP2 server being started
+2026-12-07T01:27:01.301662795Z [2026-12-07 02:27:01.301] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:27:01.301676158Z [2026-12-07 02:27:01.301] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:27:01.301680146Z [2026-12-07 02:27:01.301] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:27:01.301684971Z [2026-12-07 02:27:01.301] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:27:01.301690965Z [2026-12-07 02:27:01.301] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:27:01.353646504Z [2026-12-07 02:27:01.353] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:27:01.361410963Z [2026-12-07 02:27:01.361] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:27:01.361430595Z [2026-12-07 02:27:01.361] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:27:01.361436902Z [2026-12-07 02:27:01.361] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:27:01.361442132Z [2026-12-07 02:27:01.361] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:27:11.213380363Z [2026-12-07 02:27:11.213] [amf_app] [info] 
+2026-12-07T01:27:11.213406614Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:27:11.213410333Z    |----------------------------------------------------------------------gNBs' Information---------------------------------------------------------------------|
+2026-12-07T01:27:11.213427378Z    |  Index |               Status               |              Global Id             |              gNB Name              |                PLMN                |
+2026-12-07T01:27:11.213430442Z    |    -   |                  -                 |                  -                 |                  -                 |                  -                 |
+2026-12-07T01:27:11.213436048Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:27:11.213440312Z 
+2026-12-07T01:27:11.213444552Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:27:11.213456583Z    |---------------------------------------------------------------------UEs' Information----------------------------------------------------------------------|
+2026-12-07T01:27:11.213459237Z    |  Index |     5GMM State     |                IMSI/SUPI               |        GUTI        |   RAN UE NGAP ID   |   AMF UE NGAP ID   |        PLMN        |       Cell Id      |
+2026-12-07T01:27:11.213461484Z    |    -   |          -         |                    -                   |          -         |          -         |          -         |          -         |          -         |
+2026-12-07T01:27:11.213463748Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:27:11.213465994Z 
+2026-12-07T01:27:11.362203407Z [2026-12-07 02:27:11.361] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:27:11.362222343Z [2026-12-07 02:27:11.361] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:27:11.362225259Z [2026-12-07 02:27:11.362] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:27:11.362227414Z [2026-12-07 02:27:11.362] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:27:11.362229829Z [2026-12-07 02:27:11.362] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:27:11.363597190Z [2026-12-07 02:27:11.363] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:27:11.363609419Z [2026-12-07 02:27:11.363] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:27:11.363612009Z [2026-12-07 02:27:11.363] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:27:11.363614293Z [2026-12-07 02:27:11.363] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:27:11.363616658Z [2026-12-07 02:27:11.363] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:27:21.363826676Z [2026-12-07 02:27:21.363] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:27:21.363905649Z [2026-12-07 02:27:21.363] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:27:21.363913313Z [2026-12-07 02:27:21.363] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:27:21.363917001Z [2026-12-07 02:27:21.363] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:27:21.363920867Z [2026-12-07 02:27:21.363] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:27:21.365167657Z [2026-12-07 02:27:21.365] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:27:21.365181966Z [2026-12-07 02:27:21.365] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:27:21.365185605Z [2026-12-07 02:27:21.365] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:27:21.365199756Z [2026-12-07 02:27:21.365] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:27:21.365203116Z [2026-12-07 02:27:21.365] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:27:31.213579168Z [2026-12-07 02:27:31.213] [amf_app] [info] 
+2026-12-07T01:27:31.213609756Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:27:31.213614016Z    |----------------------------------------------------------------------gNBs' Information---------------------------------------------------------------------|
+2026-12-07T01:27:31.213631163Z    |  Index |               Status               |              Global Id             |              gNB Name              |                PLMN                |
+2026-12-07T01:27:31.213635007Z    |    -   |                  -                 |                  -                 |                  -                 |                  -                 |
+2026-12-07T01:27:31.213637981Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:27:31.213641289Z 
+2026-12-07T01:27:31.213644036Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:27:31.213647266Z    |---------------------------------------------------------------------UEs' Information----------------------------------------------------------------------|
+2026-12-07T01:27:31.213650326Z    |  Index |     5GMM State     |                IMSI/SUPI               |        GUTI        |   RAN UE NGAP ID   |   AMF UE NGAP ID   |        PLMN        |       Cell Id      |
+2026-12-07T01:27:31.213653411Z    |    -   |          -         |                    -                   |          -         |          -         |          -         |          -         |          -         |
+2026-12-07T01:27:31.213656461Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:27:31.213659683Z 
+2026-12-07T01:27:31.365522902Z [2026-12-07 02:27:31.365] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:27:31.365545569Z [2026-12-07 02:27:31.365] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:27:31.365547848Z [2026-12-07 02:27:31.365] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:27:31.365549799Z [2026-12-07 02:27:31.365] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:27:31.365552259Z [2026-12-07 02:27:31.365] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:27:31.367114707Z [2026-12-07 02:27:31.366] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:27:31.367142376Z [2026-12-07 02:27:31.367] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:27:31.367163307Z [2026-12-07 02:27:31.367] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:27:31.367166911Z [2026-12-07 02:27:31.367] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:27:31.367169275Z [2026-12-07 02:27:31.367] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:27:41.367406757Z [2026-12-07 02:27:41.367] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:27:41.367434783Z [2026-12-07 02:27:41.367] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:27:41.367438617Z [2026-12-07 02:27:41.367] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:27:41.367441610Z [2026-12-07 02:27:41.367] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:27:41.367445011Z [2026-12-07 02:27:41.367] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:27:41.368890279Z [2026-12-07 02:27:41.368] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:27:41.368936268Z [2026-12-07 02:27:41.368] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:27:41.368947087Z [2026-12-07 02:27:41.368] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:27:41.368950989Z [2026-12-07 02:27:41.368] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:27:41.368954065Z [2026-12-07 02:27:41.368] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:27:51.213671355Z [2026-12-07 02:27:51.213] [amf_app] [info] 
+2026-12-07T01:27:51.213697685Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:27:51.213702858Z    |----------------------------------------------------------------------gNBs' Information---------------------------------------------------------------------|
+2026-12-07T01:27:51.213707433Z    |  Index |               Status               |              Global Id             |              gNB Name              |                PLMN                |
+2026-12-07T01:27:51.213712412Z    |    -   |                  -                 |                  -                 |                  -                 |                  -                 |
+2026-12-07T01:27:51.213717036Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:27:51.213721560Z 
+2026-12-07T01:27:51.213725470Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:27:51.213729944Z    |---------------------------------------------------------------------UEs' Information----------------------------------------------------------------------|
+2026-12-07T01:27:51.213734660Z    |  Index |     5GMM State     |                IMSI/SUPI               |        GUTI        |   RAN UE NGAP ID   |   AMF UE NGAP ID   |        PLMN        |       Cell Id      |
+2026-12-07T01:27:51.213750851Z    |    -   |          -         |                    -                   |          -         |          -         |          -         |          -         |          -         |
+2026-12-07T01:27:51.213754870Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:27:51.213758101Z 
+2026-12-07T01:27:51.369607050Z [2026-12-07 02:27:51.369] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:27:51.369621865Z [2026-12-07 02:27:51.369] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:27:51.369625192Z [2026-12-07 02:27:51.369] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:27:51.369627811Z [2026-12-07 02:27:51.369] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:27:51.369630964Z [2026-12-07 02:27:51.369] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:27:51.370928097Z [2026-12-07 02:27:51.370] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:27:51.370946123Z [2026-12-07 02:27:51.370] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:27:51.371008199Z [2026-12-07 02:27:51.370] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:27:51.371015211Z [2026-12-07 02:27:51.370] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:27:51.371017293Z [2026-12-07 02:27:51.370] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:28:01.371559975Z [2026-12-07 02:28:01.371] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:28:01.371572512Z [2026-12-07 02:28:01.371] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:28:01.371575422Z [2026-12-07 02:28:01.371] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:28:01.371577932Z [2026-12-07 02:28:01.371] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:28:01.371580891Z [2026-12-07 02:28:01.371] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:28:01.372749958Z [2026-12-07 02:28:01.372] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:28:01.372791369Z [2026-12-07 02:28:01.372] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:28:01.372799996Z [2026-12-07 02:28:01.372] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:28:01.372803108Z [2026-12-07 02:28:01.372] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:28:01.372806220Z [2026-12-07 02:28:01.372] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:28:11.213808382Z [2026-12-07 02:28:11.213] [amf_app] [info] 
+2026-12-07T01:28:11.213823335Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:28:11.213841583Z    |----------------------------------------------------------------------gNBs' Information---------------------------------------------------------------------|
+2026-12-07T01:28:11.213848145Z    |  Index |               Status               |              Global Id             |              gNB Name              |                PLMN                |
+2026-12-07T01:28:11.213851929Z    |    -   |                  -                 |                  -                 |                  -                 |                  -                 |
+2026-12-07T01:28:11.213855408Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:28:11.213859025Z 
+2026-12-07T01:28:11.213861989Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:28:11.213865367Z    |---------------------------------------------------------------------UEs' Information----------------------------------------------------------------------|
+2026-12-07T01:28:11.213868571Z    |  Index |     5GMM State     |                IMSI/SUPI               |        GUTI        |   RAN UE NGAP ID   |   AMF UE NGAP ID   |        PLMN        |       Cell Id      |
+2026-12-07T01:28:11.213872242Z    |    -   |          -         |                    -                   |          -         |          -         |          -         |          -         |          -         |
+2026-12-07T01:28:11.213875638Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:28:11.213879137Z 
+2026-12-07T01:28:11.373231386Z [2026-12-07 02:28:11.373] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:28:11.373256295Z [2026-12-07 02:28:11.373] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:28:11.373261978Z [2026-12-07 02:28:11.373] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:28:11.373265597Z [2026-12-07 02:28:11.373] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:28:11.373268985Z [2026-12-07 02:28:11.373] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:28:11.374617691Z [2026-12-07 02:28:11.374] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:28:11.374643423Z [2026-12-07 02:28:11.374] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:28:11.374660377Z [2026-12-07 02:28:11.374] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:28:11.374663496Z [2026-12-07 02:28:11.374] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:28:11.374665763Z [2026-12-07 02:28:11.374] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:28:21.374892793Z [2026-12-07 02:28:21.374] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:28:21.374917730Z [2026-12-07 02:28:21.374] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:28:21.374923404Z [2026-12-07 02:28:21.374] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:28:21.374927795Z [2026-12-07 02:28:21.374] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:28:21.374932609Z [2026-12-07 02:28:21.374] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:28:21.376479002Z [2026-12-07 02:28:21.376] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:28:21.376494733Z [2026-12-07 02:28:21.376] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:28:21.376507932Z [2026-12-07 02:28:21.376] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:28:21.376513626Z [2026-12-07 02:28:21.376] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:28:21.376518439Z [2026-12-07 02:28:21.376] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:28:31.213865360Z [2026-12-07 02:28:31.213] [amf_app] [info] 
+2026-12-07T01:28:31.213887750Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:28:31.213891443Z    |----------------------------------------------------------------------gNBs' Information---------------------------------------------------------------------|
+2026-12-07T01:28:31.213894177Z    |  Index |               Status               |              Global Id             |              gNB Name              |                PLMN                |
+2026-12-07T01:28:31.213896732Z    |    -   |                  -                 |                  -                 |                  -                 |                  -                 |
+2026-12-07T01:28:31.213899299Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:28:31.213901883Z 
+2026-12-07T01:28:31.213904243Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:28:31.213906882Z    |---------------------------------------------------------------------UEs' Information----------------------------------------------------------------------|
+2026-12-07T01:28:31.213909463Z    |  Index |     5GMM State     |                IMSI/SUPI               |        GUTI        |   RAN UE NGAP ID   |   AMF UE NGAP ID   |        PLMN        |       Cell Id      |
+2026-12-07T01:28:31.213912072Z    |    -   |          -         |                    -                   |          -         |          -         |          -         |          -         |          -         |
+2026-12-07T01:28:31.213914742Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:28:31.213925617Z 
+2026-12-07T01:28:31.376934617Z [2026-12-07 02:28:31.376] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:28:31.376946162Z [2026-12-07 02:28:31.376] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:28:31.376949971Z [2026-12-07 02:28:31.376] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:28:31.376953406Z [2026-12-07 02:28:31.376] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:28:31.376957181Z [2026-12-07 02:28:31.376] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:28:31.378694177Z [2026-12-07 02:28:31.378] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:28:31.379032421Z [2026-12-07 02:28:31.378] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:28:31.379047300Z [2026-12-07 02:28:31.378] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:28:31.379052102Z [2026-12-07 02:28:31.378] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:28:31.379055748Z [2026-12-07 02:28:31.378] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:28:41.379261067Z [2026-12-07 02:28:41.379] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:28:41.379303111Z [2026-12-07 02:28:41.379] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:28:41.379307134Z [2026-12-07 02:28:41.379] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:28:41.379310061Z [2026-12-07 02:28:41.379] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:28:41.379313460Z [2026-12-07 02:28:41.379] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:28:41.380728338Z [2026-12-07 02:28:41.380] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:28:41.380740053Z [2026-12-07 02:28:41.380] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:28:41.380744148Z [2026-12-07 02:28:41.380] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:28:41.380746544Z [2026-12-07 02:28:41.380] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:28:41.380749222Z [2026-12-07 02:28:41.380] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:28:51.213948931Z [2026-12-07 02:28:51.213] [amf_app] [info] 
+2026-12-07T01:28:51.213986144Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:28:51.213991754Z    |----------------------------------------------------------------------gNBs' Information---------------------------------------------------------------------|
+2026-12-07T01:28:51.213995709Z    |  Index |               Status               |              Global Id             |              gNB Name              |                PLMN                |
+2026-12-07T01:28:51.214010667Z    |    -   |                  -                 |                  -                 |                  -                 |                  -                 |
+2026-12-07T01:28:51.214013266Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:28:51.214015233Z 
+2026-12-07T01:28:51.214016930Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:28:51.214018962Z    |---------------------------------------------------------------------UEs' Information----------------------------------------------------------------------|
+2026-12-07T01:28:51.214021006Z    |  Index |     5GMM State     |                IMSI/SUPI               |        GUTI        |   RAN UE NGAP ID   |   AMF UE NGAP ID   |        PLMN        |       Cell Id      |
+2026-12-07T01:28:51.214023004Z    |    -   |          -         |                    -                   |          -         |          -         |          -         |          -         |          -         |
+2026-12-07T01:28:51.214025033Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:28:51.214027002Z 
+2026-12-07T01:28:51.381020817Z [2026-12-07 02:28:51.380] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:28:51.381042394Z [2026-12-07 02:28:51.380] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:28:51.381044966Z [2026-12-07 02:28:51.380] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:28:51.381047282Z [2026-12-07 02:28:51.380] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:28:51.381049749Z [2026-12-07 02:28:51.380] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:28:51.382462242Z [2026-12-07 02:28:51.382] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:28:51.382477948Z [2026-12-07 02:28:51.382] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:28:51.382528517Z [2026-12-07 02:28:51.382] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:28:51.382533124Z [2026-12-07 02:28:51.382] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:28:51.382535595Z [2026-12-07 02:28:51.382] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:29:01.383013628Z [2026-12-07 02:29:01.382] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:29:01.383041623Z [2026-12-07 02:29:01.382] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:29:01.383046796Z [2026-12-07 02:29:01.382] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:29:01.383061717Z [2026-12-07 02:29:01.382] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:29:01.383078953Z [2026-12-07 02:29:01.382] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:29:01.384303655Z [2026-12-07 02:29:01.384] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:29:01.384319768Z [2026-12-07 02:29:01.384] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:29:01.384344663Z [2026-12-07 02:29:01.384] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:29:01.384351410Z [2026-12-07 02:29:01.384] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:29:01.384355926Z [2026-12-07 02:29:01.384] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:29:11.214578893Z [2026-12-07 02:29:11.214] [amf_app] [info] 
+2026-12-07T01:29:11.214590189Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:29:11.214606685Z    |----------------------------------------------------------------------gNBs' Information---------------------------------------------------------------------|
+2026-12-07T01:29:11.214608719Z    |  Index |               Status               |              Global Id             |              gNB Name              |                PLMN                |
+2026-12-07T01:29:11.214610624Z    |    -   |                  -                 |                  -                 |                  -                 |                  -                 |
+2026-12-07T01:29:11.214612429Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:29:11.214614260Z 
+2026-12-07T01:29:11.214634950Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:29:11.214636913Z    |---------------------------------------------------------------------UEs' Information----------------------------------------------------------------------|
+2026-12-07T01:29:11.214638934Z    |  Index |     5GMM State     |                IMSI/SUPI               |        GUTI        |   RAN UE NGAP ID   |   AMF UE NGAP ID   |        PLMN        |       Cell Id      |
+2026-12-07T01:29:11.214640920Z    |    -   |          -         |                    -                   |          -         |          -         |          -         |          -         |          -         |
+2026-12-07T01:29:11.214642902Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:29:11.214644832Z 
+2026-12-07T01:29:11.384582364Z [2026-12-07 02:29:11.384] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:29:11.384595284Z [2026-12-07 02:29:11.384] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:29:11.384598363Z [2026-12-07 02:29:11.384] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:29:11.384615038Z [2026-12-07 02:29:11.384] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:29:11.384620225Z [2026-12-07 02:29:11.384] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:29:11.385802941Z [2026-12-07 02:29:11.385] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:29:11.385816543Z [2026-12-07 02:29:11.385] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:29:11.385821898Z [2026-12-07 02:29:11.385] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:29:11.385825497Z [2026-12-07 02:29:11.385] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:29:11.385829368Z [2026-12-07 02:29:11.385] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:29:21.386046885Z [2026-12-07 02:29:21.385] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:29:21.386076086Z [2026-12-07 02:29:21.385] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:29:21.386079788Z [2026-12-07 02:29:21.385] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:29:21.386082371Z [2026-12-07 02:29:21.385] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:29:21.386085326Z [2026-12-07 02:29:21.385] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:29:21.387503049Z [2026-12-07 02:29:21.387] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:29:21.387562450Z [2026-12-07 02:29:21.387] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:29:21.387823435Z [2026-12-07 02:29:21.387] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:29:21.387829760Z [2026-12-07 02:29:21.387] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:29:21.387832244Z [2026-12-07 02:29:21.387] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:29:31.214623223Z [2026-12-07 02:29:31.214] [amf_app] [info] 
+2026-12-07T01:29:31.214636498Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:29:31.214639664Z    |----------------------------------------------------------------------gNBs' Information---------------------------------------------------------------------|
+2026-12-07T01:29:31.214661663Z    |  Index |               Status               |              Global Id             |              gNB Name              |                PLMN                |
+2026-12-07T01:29:31.214664344Z    |    -   |                  -                 |                  -                 |                  -                 |                  -                 |
+2026-12-07T01:29:31.214666733Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:29:31.214691907Z 
+2026-12-07T01:29:31.214694262Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:29:31.214696526Z    |---------------------------------------------------------------------UEs' Information----------------------------------------------------------------------|
+2026-12-07T01:29:31.214698834Z    |  Index |     5GMM State     |                IMSI/SUPI               |        GUTI        |   RAN UE NGAP ID   |   AMF UE NGAP ID   |        PLMN        |       Cell Id      |
+2026-12-07T01:29:31.214701114Z    |    -   |          -         |                    -                   |          -         |          -         |          -         |          -         |          -         |
+2026-12-07T01:29:31.214703402Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:29:31.214705674Z 
+2026-12-07T01:29:31.388326760Z [2026-12-07 02:29:31.388] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:29:31.388350956Z [2026-12-07 02:29:31.388] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:29:31.388354960Z [2026-12-07 02:29:31.388] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:29:31.388358351Z [2026-12-07 02:29:31.388] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:29:31.388362226Z [2026-12-07 02:29:31.388] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:29:31.390112064Z [2026-12-07 02:29:31.390] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:29:31.390127944Z [2026-12-07 02:29:31.390] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:29:31.390155812Z [2026-12-07 02:29:31.390] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:29:31.390158897Z [2026-12-07 02:29:31.390] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:29:31.390160910Z [2026-12-07 02:29:31.390] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:29:41.390513611Z [2026-12-07 02:29:41.390] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:29:41.390545675Z [2026-12-07 02:29:41.390] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:29:41.390551082Z [2026-12-07 02:29:41.390] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:29:41.390555315Z [2026-12-07 02:29:41.390] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:29:41.390560413Z [2026-12-07 02:29:41.390] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:29:41.391783823Z [2026-12-07 02:29:41.391] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:29:41.391823638Z [2026-12-07 02:29:41.391] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:29:41.391947786Z [2026-12-07 02:29:41.391] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:29:41.391960199Z [2026-12-07 02:29:41.391] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:29:41.391971786Z [2026-12-07 02:29:41.391] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:29:51.214924968Z [2026-12-07 02:29:51.214] [amf_app] [info] 
+2026-12-07T01:29:51.214985155Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:29:51.214988410Z    |----------------------------------------------------------------------gNBs' Information---------------------------------------------------------------------|
+2026-12-07T01:29:51.214990421Z    |  Index |               Status               |              Global Id             |              gNB Name              |                PLMN                |
+2026-12-07T01:29:51.214992347Z    |    -   |                  -                 |                  -                 |                  -                 |                  -                 |
+2026-12-07T01:29:51.214994185Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:29:51.214996056Z 
+2026-12-07T01:29:51.214997648Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:29:51.214999760Z    |---------------------------------------------------------------------UEs' Information----------------------------------------------------------------------|
+2026-12-07T01:29:51.215001693Z    |  Index |     5GMM State     |                IMSI/SUPI               |        GUTI        |   RAN UE NGAP ID   |   AMF UE NGAP ID   |        PLMN        |       Cell Id      |
+2026-12-07T01:29:51.215024531Z    |    -   |          -         |                    -                   |          -         |          -         |          -         |          -         |          -         |
+2026-12-07T01:29:51.215026635Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:29:51.215028849Z 
+2026-12-07T01:29:51.392515243Z [2026-12-07 02:29:51.392] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:29:51.392540263Z [2026-12-07 02:29:51.392] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:29:51.392545193Z [2026-12-07 02:29:51.392] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:29:51.392552786Z [2026-12-07 02:29:51.392] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:29:51.392557548Z [2026-12-07 02:29:51.392] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:29:51.394119250Z [2026-12-07 02:29:51.393] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:29:51.394143520Z [2026-12-07 02:29:51.393] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:29:51.394145923Z [2026-12-07 02:29:51.394] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:29:51.394147774Z [2026-12-07 02:29:51.394] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:29:51.394168811Z [2026-12-07 02:29:51.394] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:30:01.394346359Z [2026-12-07 02:30:01.394] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:30:01.394365372Z [2026-12-07 02:30:01.394] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:30:01.394369615Z [2026-12-07 02:30:01.394] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:30:01.394373150Z [2026-12-07 02:30:01.394] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:30:01.394377927Z [2026-12-07 02:30:01.394] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:30:01.395594425Z [2026-12-07 02:30:01.395] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:30:01.395611593Z [2026-12-07 02:30:01.395] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:30:01.395623525Z [2026-12-07 02:30:01.395] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:30:01.395628470Z [2026-12-07 02:30:01.395] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:30:01.395632462Z [2026-12-07 02:30:01.395] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:30:11.215165055Z [2026-12-07 02:30:11.214] [amf_app] [info] 
+2026-12-07T01:30:11.215189356Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:30:11.215192292Z    |----------------------------------------------------------------------gNBs' Information---------------------------------------------------------------------|
+2026-12-07T01:30:11.215194405Z    |  Index |               Status               |              Global Id             |              gNB Name              |                PLMN                |
+2026-12-07T01:30:11.215196371Z    |    -   |                  -                 |                  -                 |                  -                 |                  -                 |
+2026-12-07T01:30:11.215198262Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:30:11.215200162Z 
+2026-12-07T01:30:11.215201843Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:30:11.215203742Z    |---------------------------------------------------------------------UEs' Information----------------------------------------------------------------------|
+2026-12-07T01:30:11.215229088Z    |  Index |     5GMM State     |                IMSI/SUPI               |        GUTI        |   RAN UE NGAP ID   |   AMF UE NGAP ID   |        PLMN        |       Cell Id      |
+2026-12-07T01:30:11.215231209Z    |    -   |          -         |                    -                   |          -         |          -         |          -         |          -         |          -         |
+2026-12-07T01:30:11.215233046Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:30:11.215234904Z 
+2026-12-07T01:30:11.395881479Z [2026-12-07 02:30:11.395] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:30:11.395904068Z [2026-12-07 02:30:11.395] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:30:11.395908205Z [2026-12-07 02:30:11.395] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:30:11.395929246Z [2026-12-07 02:30:11.395] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:30:11.395933424Z [2026-12-07 02:30:11.395] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:30:11.397357364Z [2026-12-07 02:30:11.397] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:30:11.397433585Z [2026-12-07 02:30:11.397] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:30:11.397439041Z [2026-12-07 02:30:11.397] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:30:11.397442515Z [2026-12-07 02:30:11.397] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:30:11.397445571Z [2026-12-07 02:30:11.397] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:30:21.397831416Z [2026-12-07 02:30:21.397] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:30:21.397878905Z [2026-12-07 02:30:21.397] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:30:21.397885366Z [2026-12-07 02:30:21.397] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:30:21.397888871Z [2026-12-07 02:30:21.397] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:30:21.397891808Z [2026-12-07 02:30:21.397] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:30:21.399486457Z [2026-12-07 02:30:21.399] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:30:21.399498287Z [2026-12-07 02:30:21.399] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:30:21.399515430Z [2026-12-07 02:30:21.399] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:30:21.399518517Z [2026-12-07 02:30:21.399] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:30:21.399521366Z [2026-12-07 02:30:21.399] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:30:31.215507646Z [2026-12-07 02:30:31.215] [amf_app] [info] 
+2026-12-07T01:30:31.215540304Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:30:31.215542841Z    |----------------------------------------------------------------------gNBs' Information---------------------------------------------------------------------|
+2026-12-07T01:30:31.215544803Z    |  Index |               Status               |              Global Id             |              gNB Name              |                PLMN                |
+2026-12-07T01:30:31.215546641Z    |    -   |                  -                 |                  -                 |                  -                 |                  -                 |
+2026-12-07T01:30:31.215548441Z    |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:30:31.215550214Z 
+2026-12-07T01:30:31.215551756Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:30:31.215553721Z    |---------------------------------------------------------------------UEs' Information----------------------------------------------------------------------|
+2026-12-07T01:30:31.215555471Z    |  Index |     5GMM State     |                IMSI/SUPI               |        GUTI        |   RAN UE NGAP ID   |   AMF UE NGAP ID   |        PLMN        |       Cell Id      |
+2026-12-07T01:30:31.215557278Z    |    -   |          -         |                    -                   |          -         |          -         |          -         |          -         |          -         |
+2026-12-07T01:30:31.215559084Z    |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+2026-12-07T01:30:31.215560846Z 
+2026-12-07T01:30:31.399813203Z [2026-12-07 02:30:31.399] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:30:31.399827009Z [2026-12-07 02:30:31.399] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:30:31.399830848Z [2026-12-07 02:30:31.399] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:30:31.399848177Z [2026-12-07 02:30:31.399] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:30:31.399855589Z [2026-12-07 02:30:31.399] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:30:31.401396701Z [2026-12-07 02:30:31.401] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:30:31.401407192Z [2026-12-07 02:30:31.401] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:30:31.401446085Z [2026-12-07 02:30:31.401] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:30:31.401464446Z [2026-12-07 02:30:31.401] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:30:31.401467554Z [2026-12-07 02:30:31.401] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+2026-12-07T01:30:41.402078962Z [2026-12-07 02:30:41.401] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+2026-12-07T01:30:41.402105979Z [2026-12-07 02:30:41.401] [amf_sbi] [debug] Send NF Update to NRF
+2026-12-07T01:30:41.402109693Z [2026-12-07 02:30:41.401] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/81490a1e-cfbb-4e21-97b6-f41158e1ba69
+2026-12-07T01:30:41.402112958Z [2026-12-07 02:30:41.401] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:30:41.402116674Z [2026-12-07 02:30:41.401] [amf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:30:41.403343649Z [2026-12-07 02:30:41.403] [amf_sbi] [info] Get response with HTTP code (204)
+2026-12-07T01:30:41.403357439Z [2026-12-07 02:30:41.403] [amf_sbi] [info] Could not get JSON content from the response
+2026-12-07T01:30:41.403445709Z [2026-12-07 02:30:41.403] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+2026-12-07T01:30:41.403465100Z [2026-12-07 02:30:41.403] [amf_app] [debug] Handle NF Update response
+2026-12-07T01:30:41.403468097Z [2026-12-07 02:30:41.403] [amf_app] [debug] Set a timer to the next Heart-beat (10)

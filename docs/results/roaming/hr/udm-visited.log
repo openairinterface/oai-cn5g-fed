@@ -1,0 +1,116 @@
+2026-12-07T01:31:03.214975471Z Trying to read .yaml configuration file: /openair-udm/etc/config.yaml
+2026-12-07T01:31:03.215014384Z LTTNG Tracing disabled at build-time!
+2026-12-07T01:31:03.215017140Z [2026-12-07 02:31:03.214] [system ] [start] Options parsed
+2026-12-07T01:31:03.215018920Z [2026-12-07 02:31:03.214] [system ] [debug] Parsing the configuration file (YAML).
+2026-12-07T01:31:03.215020656Z [2026-12-07 02:31:03.214] [config ] [info] Reading NF configuration from /openair-udm/etc/config.yaml
+2026-12-07T01:31:03.224038848Z [2026-12-07 02:31:03.223] [config ] [debug] Unknown NF amf in configuration. Ignored
+2026-12-07T01:31:03.224069949Z [2026-12-07 02:31:03.223] [config ] [debug] Unknown NF smf in configuration. Ignored
+2026-12-07T01:31:03.224073562Z [2026-12-07 02:31:03.223] [config ] [debug] Unknown NF upf in configuration. Ignored
+2026-12-07T01:31:03.224076813Z [2026-12-07 02:31:03.223] [config ] [debug] Unknown NF ausf in configuration. Ignored
+2026-12-07T01:31:03.224098598Z [2026-12-07 02:31:03.223] [config ] [debug] Unknown NF sepp in configuration. Ignored
+2026-12-07T01:31:03.224309843Z [2026-12-07 02:31:03.224] [config ] [debug] Validating configuration of log_level
+2026-12-07T01:31:03.224390852Z [2026-12-07 02:31:03.224] [config ] [debug] Validating configuration of register_nf
+2026-12-07T01:31:03.224395946Z [2026-12-07 02:31:03.224] [config ] [debug] Validating configuration of http_version
+2026-12-07T01:31:03.224399006Z [2026-12-07 02:31:03.224] [config ] [debug] Validating configuration of http_request_timeout
+2026-12-07T01:31:03.224402156Z [2026-12-07 02:31:03.224] [config ] [debug] Validating configuration of NRF
+2026-12-07T01:31:03.226356694Z [2026-12-07 02:31:03.226] [config ] [debug] Validating configuration of UDR
+2026-12-07T01:31:03.226371653Z [2026-12-07 02:31:03.226] [config ] [debug] Validating configuration of UDM
+2026-12-07T01:31:03.228135115Z [2026-12-07 02:31:03.228] [config ] [debug] Validating configuration of database
+2026-12-07T01:31:03.228147450Z [2026-12-07 02:31:03.228] [config ] [info] ==== OPENAIRINTERFACE udm vBranch: lbo-roaming-support Abrev. Hash: 8ec8508 Date: Sun Dec 6 14:35:09 2026 +0100 ====
+2026-12-07T01:31:03.228152232Z [2026-12-07 02:31:03.228] [config ] [info] Basic Configuration:
+2026-12-07T01:31:03.228155449Z [2026-12-07 02:31:03.228] [config ] [info]   - log_level..................................: debug
+2026-12-07T01:31:03.228172358Z [2026-12-07 02:31:03.228] [config ] [info]   - register_nf................................: Yes
+2026-12-07T01:31:03.228175966Z [2026-12-07 02:31:03.228] [config ] [info]   - http_version...............................: 2
+2026-12-07T01:31:03.228178985Z [2026-12-07 02:31:03.228] [config ] [info]   TLS:
+2026-12-07T01:31:03.228181914Z [2026-12-07 02:31:03.228] [config ] [info]     - Enable TLS.................................: No
+2026-12-07T01:31:03.228185202Z [2026-12-07 02:31:03.228] [config ] [info]   - HTTP Request Timeout.......................: 3000 (ms)
+2026-12-07T01:31:03.228187866Z [2026-12-07 02:31:03.228] [config ] [info]     UDM:
+2026-12-07T01:31:03.228201468Z [2026-12-07 02:31:03.228] [config ] [info]     - host.....................................: udm.5gc.mnc20.mcc999.3gppnetwork.org
+2026-12-07T01:31:03.228204876Z [2026-12-07 02:31:03.228] [config ] [info]     - SBI
+2026-12-07T01:31:03.228207586Z [2026-12-07 02:31:03.228] [config ] [info]       + URL....................................: udm.5gc.mnc20.mcc999.3gppnetwork.org:8080
+2026-12-07T01:31:03.228210616Z [2026-12-07 02:31:03.228] [config ] [info]       + API Version............................: v1
+2026-12-07T01:31:03.228213494Z [2026-12-07 02:31:03.228] [config ] [info]       + IPv4 Address ..........................: 192.168.71.135
+2026-12-07T01:31:03.228216323Z [2026-12-07 02:31:03.228] [config ] [info]     - Instance ID..............................: 0
+2026-12-07T01:31:03.228219167Z [2026-12-07 02:31:03.228] [config ] [info]     - PID Directory............................: 
+2026-12-07T01:31:03.228221984Z [2026-12-07 02:31:03.228] [config ] [info]     - UDM Name.................................: 
+2026-12-07T01:31:03.228224898Z [2026-12-07 02:31:03.228] [config ] [info] Peer NF Configuration:
+2026-12-07T01:31:03.228227809Z [2026-12-07 02:31:03.228] [config ] [info]   NRF:
+2026-12-07T01:31:03.228230593Z [2026-12-07 02:31:03.228] [config ] [info]     - host.....................................: nrf.5gc.mnc20.mcc999.3gppnetwork.org
+2026-12-07T01:31:03.228233566Z [2026-12-07 02:31:03.228] [config ] [info]     - SBI
+2026-12-07T01:31:03.228237131Z [2026-12-07 02:31:03.228] [config ] [info]       + URL....................................: nrf.5gc.mnc20.mcc999.3gppnetwork.org:8080
+2026-12-07T01:31:03.228240176Z [2026-12-07 02:31:03.228] [config ] [info]       + API Version............................: v1
+2026-12-07T01:31:03.228242671Z [2026-12-07 02:31:03.228] [config ] [info]   UDR:
+2026-12-07T01:31:03.228245034Z [2026-12-07 02:31:03.228] [config ] [info]     - host.....................................: udr.5gc.mnc20.mcc999.3gppnetwork.org
+2026-12-07T01:31:03.228248220Z [2026-12-07 02:31:03.228] [config ] [info]     - SBI
+2026-12-07T01:31:03.228251222Z [2026-12-07 02:31:03.228] [config ] [info]       + URL....................................: udr.5gc.mnc20.mcc999.3gppnetwork.org:8080
+2026-12-07T01:31:03.228254496Z [2026-12-07 02:31:03.228] [config ] [info]       + API Version............................: v1
+2026-12-07T01:31:03.228257340Z [2026-12-07 02:31:03.228] [udm_client] [info] HTTP Client successfully initiated on interface eth0 with timeout 3000 ms, HTTP version 2
+2026-12-07T01:31:03.228260338Z [2026-12-07 02:31:03.228] [udm_app] [start] Starting...
+2026-12-07T01:31:03.228263123Z [2026-12-07 02:31:03.228] [udm_app] [debug] - NF instance info
+2026-12-07T01:31:03.228265934Z [2026-12-07 02:31:03.228] [udm_app] [debug]     Instance ID: 5d273ed6-5385-447c-b91c-ec8c01f059a9
+2026-12-07T01:31:03.228283834Z [2026-12-07 02:31:03.228] [udm_app] [debug]     Instance name: OAI-UDM
+2026-12-07T01:31:03.228286368Z [2026-12-07 02:31:03.228] [udm_app] [debug]     Instance type: UDM
+2026-12-07T01:31:03.228289296Z [2026-12-07 02:31:03.228] [udm_app] [debug]     Instance fqdn: udm.5gc.mnc20.mcc999.3gppnetwork.org
+2026-12-07T01:31:03.228313933Z [2026-12-07 02:31:03.228] [udm_app] [debug]     Status: REGISTERED
+2026-12-07T01:31:03.228316976Z [2026-12-07 02:31:03.228] [udm_app] [debug]     HeartBeat timer: 50
+2026-12-07T01:31:03.228319854Z [2026-12-07 02:31:03.228] [udm_app] [debug]     Priority: 1
+2026-12-07T01:31:03.228322658Z [2026-12-07 02:31:03.228] [udm_app] [debug]     Capacity: 100
+2026-12-07T01:31:03.228325542Z [2026-12-07 02:31:03.228] [udm_app] [debug]     IPv4 Addr:
+2026-12-07T01:31:03.228328380Z [2026-12-07 02:31:03.228] [udm_app] [debug]         192.168.71.135
+2026-12-07T01:31:03.228331148Z [2026-12-07 02:31:03.228] [udm_app] [debug] 	UDM Info
+2026-12-07T01:31:03.228337181Z [2026-12-07 02:31:03.228] [udm_app] [debug] 		GroupId: 
+2026-12-07T01:31:03.228422707Z [2026-12-07 02:31:03.228] [udm_app] [debug] udm profile to JSON:
+2026-12-07T01:31:03.228430497Z  {"capacity":100,"fqdn":"udm.5gc.mnc20.mcc999.3gppnetwork.org","heartBeatTimer":50,"ipv4Addresses":["192.168.71.135"],"nfInstanceId":"5d273ed6-5385-447c-b91c-ec8c01f059a9","nfInstanceName":"OAI-UDM","nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.71.135","port":8080}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-sdm-1","serviceName":"nudm-sdm","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.71.135","port":8080}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-uecm-1","serviceName":"nudm-uecm","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.71.135","port":8080}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-ueau-1","serviceName":"nudm-ueau","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.71.135","port":8080}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-ee-1","serviceName":"nudm-ee","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"UDM","priority":1,"sNssais":[],"udmInfo":{"externalGroupIdentifiersRanges":[],"gpsiRanges":[],"groupId":"","internalGroupIdentifiersRanges":[],"routingIndicators":[],"supiRanges":[]}}
+2026-12-07T01:31:03.228478604Z [2026-12-07 02:31:03.228] [udm_nrf] [info] Sending NF registration request to NRF, NRF's URI: http://nrf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/5d273ed6-5385-447c-b91c-ec8c01f059a9
+2026-12-07T01:31:03.228530782Z [2026-12-07 02:31:03.228] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:31:03.231025970Z [2026-12-07 02:31:03.230] [udm_app] [info] NRF TASK Created 
+2026-12-07T01:31:03.231037914Z [2026-12-07 02:31:03.230] [udm_app] [start] Started
+2026-12-07T01:31:03.231365493Z [2026-12-07 02:31:03.231] [udm_server] [info] HTTP2 server being started
+2026-12-07T01:31:13.256979339Z [2026-12-07 02:31:13.256] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:31:13.257173806Z [2026-12-07 02:31:13.257] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:31:23.309480780Z [2026-12-07 02:31:23.309] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:31:23.309517944Z [2026-12-07 02:31:23.309] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:31:33.310295001Z [2026-12-07 02:31:33.309] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:31:33.310333648Z [2026-12-07 02:31:33.310] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:31:43.315054270Z [2026-12-07 02:31:43.314] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:31:43.315081601Z [2026-12-07 02:31:43.315] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:31:53.324098431Z [2026-12-07 02:31:53.323] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:31:53.324268569Z [2026-12-07 02:31:53.324] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:03.329402828Z [2026-12-07 02:32:03.329] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:32:03.329431754Z [2026-12-07 02:32:03.329] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:13.338196066Z [2026-12-07 02:32:13.337] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:32:13.338267360Z [2026-12-07 02:32:13.338] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:23.350089876Z [2026-12-07 02:32:23.349] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:32:23.350137118Z [2026-12-07 02:32:23.350] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:33.354369443Z [2026-12-07 02:32:33.354] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:32:33.354396689Z [2026-12-07 02:32:33.354] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:43.354438482Z [2026-12-07 02:32:43.354] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:32:43.354469018Z [2026-12-07 02:32:43.354] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:53.370146169Z [2026-12-07 02:32:53.369] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:32:53.370187043Z [2026-12-07 02:32:53.370] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:03.375969290Z [2026-12-07 02:33:03.375] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:33:03.376002207Z [2026-12-07 02:33:03.375] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:13.381048485Z [2026-12-07 02:33:13.380] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:33:13.381343797Z [2026-12-07 02:33:13.381] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:23.388996616Z [2026-12-07 02:33:23.388] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:33:23.389155183Z [2026-12-07 02:33:23.389] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:33.390134296Z [2026-12-07 02:33:33.389] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:33:33.390158358Z [2026-12-07 02:33:33.390] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:43.391379551Z [2026-12-07 02:33:43.391] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:33:43.391411044Z [2026-12-07 02:33:43.391] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:53.391486909Z [2026-12-07 02:33:53.391] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:33:53.391533277Z [2026-12-07 02:33:53.391] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:03.395129986Z [2026-12-07 02:34:03.394] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:34:03.395186386Z [2026-12-07 02:34:03.395] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:13.399382231Z [2026-12-07 02:34:13.399] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:34:13.399494886Z [2026-12-07 02:34:13.399] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:23.403202387Z [2026-12-07 02:34:23.403] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:34:23.403474373Z [2026-12-07 02:34:23.403] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:33.403334355Z [2026-12-07 02:34:33.403] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:34:33.403377038Z [2026-12-07 02:34:33.403] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:43.412081006Z [2026-12-07 02:34:43.411] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:34:43.412111477Z [2026-12-07 02:34:43.412] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:53.418113050Z [2026-12-07 02:34:53.417] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:34:53.418151878Z [2026-12-07 02:34:53.418] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:35:03.428054990Z [2026-12-07 02:35:03.427] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:35:03.428092591Z [2026-12-07 02:35:03.427] [udm_client] [debug] Send a simple HTTP request

@@ -1,0 +1,54 @@
+2026-12-07T01:26:53.052945706Z Waiting 50s for OAI AMF-A...
+2026-12-07T01:27:43.055906916Z Starting gNB (PLMN A 999/20)...
+2026-12-07T01:27:43.096480134Z UERANSIM v3.3.0
+2026-12-07T01:27:43.101152191Z [2026-12-07 01:27:43.100] [sctp] [info] Trying to establish SCTP connection... (192.168.71.137:38412)
+2026-12-07T01:27:43.104385419Z [2026-12-07 01:27:43.104] [sctp] [info] SCTP connection established (192.168.71.137:38412)
+2026-12-07T01:27:43.104591907Z [2026-12-07 01:27:43.104] [sctp] [debug] SCTP association setup ascId[1775]
+2026-12-07T01:27:43.104603720Z [2026-12-07 01:27:43.104] [ngap] [debug] Sending NG Setup Request
+2026-12-07T01:27:43.112933533Z [2026-12-07 01:27:43.112] [ngap] [debug] NG Setup Response received
+2026-12-07T01:27:43.112945206Z [2026-12-07 01:27:43.112] [ngap] [info] NG Setup procedure is successful
+2026-12-07T01:27:48.057183132Z Starting UE (PLMN B 999/10 Roaming into PLMN A)...
+2026-12-07T01:27:48.082443559Z UERANSIM v3.3.0
+2026-12-07T01:27:48.089739826Z [2026-12-07 01:27:48.089] [rrc] [debug] UE[1] new signal detected
+2026-12-07T01:27:48.089766128Z [2026-12-07 01:27:48.089] [nas] [info] UE switches to state [MM-DEREGISTERED/PLMN-SEARCH]
+2026-12-07T01:27:48.090087957Z [2026-12-07 01:27:48.089] [rrc] [debug] New signal detected for cell[1], total [1] cells in coverage
+2026-12-07T01:27:48.091542828Z [2026-12-07 01:27:48.091] [nas] [info] Selected plmn[999/20] (home plmn[999/10])
+2026-12-07T01:27:48.092216891Z [2026-12-07 01:27:48.092] [rrc] [info] Selected cell plmn[999/20] tac[40960] category[SUITABLE]
+2026-12-07T01:27:48.092318912Z [2026-12-07 01:27:48.092] [nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+2026-12-07T01:27:48.092519874Z [2026-12-07 01:27:48.092] [nas] [info] UE switches to state [MM-DEREGISTERED/NORMAL-SERVICE]
+2026-12-07T01:27:48.092548172Z [2026-12-07 01:27:48.092] [nas] [debug] Initial registration required due to [MM-DEREG-NORMAL-SERVICE]
+2026-12-07T01:27:48.092655951Z [2026-12-07 01:27:48.092] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+2026-12-07T01:27:48.092737288Z [2026-12-07 01:27:48.092] [nas] [debug] Sending Initial Registration
+2026-12-07T01:27:48.093642275Z [2026-12-07 01:27:48.093] [nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+2026-12-07T01:27:48.094013896Z [2026-12-07 01:27:48.093] [rrc] [debug] Sending RRC Setup Request
+2026-12-07T01:27:48.094502128Z [2026-12-07 01:27:48.094] [rrc] [info] RRC Setup for UE[1]
+2026-12-07T01:27:48.094729310Z [2026-12-07 01:27:48.094] [rrc] [info] RRC connection established
+2026-12-07T01:27:48.094870616Z [2026-12-07 01:27:48.094] [rrc] [info] UE switches to state [RRC-CONNECTED]
+2026-12-07T01:27:48.095025905Z [2026-12-07 01:27:48.094] [nas] [info] UE switches to state [CM-CONNECTED]
+2026-12-07T01:27:48.097075514Z [2026-12-07 01:27:48.096] [ngap] [debug] Initial NAS message received from UE[1]
+2026-12-07T01:27:48.148206048Z [2026-12-07 01:27:48.147] [nas] [debug] Authentication Request received
+2026-12-07T01:27:48.148266222Z [2026-12-07 01:27:48.147] [nas] [debug] Received SQN [000000000040]
+2026-12-07T01:27:48.148436661Z [2026-12-07 01:27:48.147] [nas] [debug] SQN-MS [000000000000]
+2026-12-07T01:27:48.163305952Z [2026-12-07 01:27:48.163] [nas] [debug] Security Mode Command received
+2026-12-07T01:27:48.163441437Z [2026-12-07 01:27:48.163] [nas] [debug] Selected integrity[1] ciphering[1]
+2026-12-07T01:27:48.182106008Z [2026-12-07 01:27:48.181] [ngap] [debug] Initial Context Setup Request received
+2026-12-07T01:27:48.182490007Z [2026-12-07 01:27:48.182] [nas] [debug] Registration accept received
+2026-12-07T01:27:48.182636360Z [2026-12-07 01:27:48.182] [nas] [info] UE switches to state [MM-REGISTERED/NORMAL-SERVICE]
+2026-12-07T01:27:48.182752401Z [2026-12-07 01:27:48.182] [nas] [debug] Sending Registration Complete
+2026-12-07T01:27:48.182899003Z [2026-12-07 01:27:48.182] [nas] [info] Initial Registration is successful
+2026-12-07T01:27:48.183013856Z [2026-12-07 01:27:48.182] [nas] [debug] Sending PDU Session Establishment Request
+2026-12-07T01:27:48.183124799Z [2026-12-07 01:27:48.182] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+2026-12-07T01:27:48.453283299Z [2026-12-07 01:27:48.453] [ngap] [info] PDU session resource(s) setup for UE[1] count[1]
+2026-12-07T01:27:48.453898703Z [2026-12-07 01:27:48.453] [nas] [debug] PDU Session Establishment Accept received
+2026-12-07T01:27:48.454064677Z [2026-12-07 01:27:48.453] [nas] [info] PDU Session establishment is successful PSI[1]
+2026-12-07T01:27:48.471797471Z [2026-12-07 01:27:48.471] [app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun0, 12.1.1.130] is up.
+2026-12-07T01:27:48.472369872Z [traffic] PDU session ready: ping google.com, count=3, interface=uesimtun0
+2026-12-07T01:27:48.496177860Z PING google.com (192.178.173.101) from 12.1.1.130 uesimtun0: 56(84) bytes of data.
+2026-12-07T01:27:48.496229070Z 64 bytes from 192.178.173.101: icmp_seq=1 ttl=111 time=10.9 ms
+2026-12-07T01:27:49.494858837Z 64 bytes from 192.178.173.101: icmp_seq=2 ttl=111 time=8.54 ms
+2026-12-07T01:27:50.494914687Z 64 bytes from 192.178.173.101: icmp_seq=3 ttl=111 time=7.52 ms
+2026-12-07T01:27:50.494947719Z 
+2026-12-07T01:27:50.494965817Z --- google.com ping statistics ---
+2026-12-07T01:27:50.494967616Z 3 packets transmitted, 3 received, 0% packet loss, time 2002ms
+2026-12-07T01:27:50.494969283Z rtt min/avg/max/mdev = 7.518/8.979/10.875/1.404 ms
+2026-12-07T01:27:50.495653056Z [traffic] Google ping finished: interface=uesimtun0, exit_status=0

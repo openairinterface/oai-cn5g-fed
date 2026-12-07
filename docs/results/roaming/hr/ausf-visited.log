@@ -1,0 +1,115 @@
+2026-12-07T01:31:04.131398051Z Trying to read .yaml configuration file: /openair-ausf/etc/config.yaml
+2026-12-07T01:31:04.132387725Z LTTNG Tracing disabled at build-time!
+2026-12-07T01:31:04.132399076Z [2026-12-07 02:31:04.131] [ausf_server] [start] Options parsed
+2026-12-07T01:31:04.132404607Z [2026-12-07 02:31:04.131] [ausf_server] [debug] Parsing the configuration file, file type YAML.
+2026-12-07T01:31:04.132409432Z [2026-12-07 02:31:04.131] [config ] [info] Reading NF configuration from /openair-ausf/etc/config.yaml
+2026-12-07T01:31:04.141669424Z [2026-12-07 02:31:04.141] [config ] [debug] Unknown NF amf in configuration. Ignored
+2026-12-07T01:31:04.141692643Z [2026-12-07 02:31:04.141] [config ] [debug] Unknown NF smf in configuration. Ignored
+2026-12-07T01:31:04.141708291Z [2026-12-07 02:31:04.141] [config ] [debug] Unknown NF upf in configuration. Ignored
+2026-12-07T01:31:04.141710285Z [2026-12-07 02:31:04.141] [config ] [debug] Unknown NF udr in configuration. Ignored
+2026-12-07T01:31:04.141712189Z [2026-12-07 02:31:04.141] [config ] [debug] Unknown NF sepp in configuration. Ignored
+2026-12-07T01:31:04.142027129Z [2026-12-07 02:31:04.141] [config ] [debug] Validating configuration of log_level
+2026-12-07T01:31:04.142053870Z [2026-12-07 02:31:04.141] [config ] [debug] Validating configuration of register_nf
+2026-12-07T01:31:04.142056569Z [2026-12-07 02:31:04.141] [config ] [debug] Validating configuration of http_version
+2026-12-07T01:31:04.142058568Z [2026-12-07 02:31:04.141] [config ] [debug] Validating configuration of http_request_timeout
+2026-12-07T01:31:04.142060503Z [2026-12-07 02:31:04.141] [config ] [debug] Validating configuration of NRF
+2026-12-07T01:31:04.143060755Z [2026-12-07 02:31:04.142] [config ] [debug] Validating configuration of UDM
+2026-12-07T01:31:04.143081822Z [2026-12-07 02:31:04.142] [config ] [debug] Validating configuration of AUSF
+2026-12-07T01:31:04.143825866Z [2026-12-07 02:31:04.143] [config ] [debug] Validating configuration of database
+2026-12-07T01:31:04.143832471Z [2026-12-07 02:31:04.143] [config ] [info] ==== OPENAIRINTERFACE ausf vBranch: HEAD Abrev. Hash: a30327f Date: Tue Nov 3 11:57:47 2026 +0100 ====
+2026-12-07T01:31:04.143846715Z [2026-12-07 02:31:04.143] [config ] [info] Basic Configuration:
+2026-12-07T01:31:04.143853729Z [2026-12-07 02:31:04.143] [config ] [info]   - log_level..................................: debug
+2026-12-07T01:31:04.143857401Z [2026-12-07 02:31:04.143] [config ] [info]   - register_nf................................: Yes
+2026-12-07T01:31:04.143860821Z [2026-12-07 02:31:04.143] [config ] [info]   - http_version...............................: 2
+2026-12-07T01:31:04.143864468Z [2026-12-07 02:31:04.143] [config ] [info]   TLS:
+2026-12-07T01:31:04.143867944Z [2026-12-07 02:31:04.143] [config ] [info]     - Enable TLS.................................: No
+2026-12-07T01:31:04.143871186Z [2026-12-07 02:31:04.143] [config ] [info]   - HTTP Request Timeout.......................: 3000 (ms)
+2026-12-07T01:31:04.143879965Z [2026-12-07 02:31:04.143] [config ] [info]     AUSF:
+2026-12-07T01:31:04.143895435Z [2026-12-07 02:31:04.143] [config ] [info]     - host.....................................: ausf.5gc.mnc20.mcc999.3gppnetwork.org
+2026-12-07T01:31:04.143899801Z [2026-12-07 02:31:04.143] [config ] [info]     - SBI
+2026-12-07T01:31:04.143902584Z [2026-12-07 02:31:04.143] [config ] [info]       + URL....................................: ausf.5gc.mnc20.mcc999.3gppnetwork.org:8080
+2026-12-07T01:31:04.143904606Z [2026-12-07 02:31:04.143] [config ] [info]       + API Version............................: v1
+2026-12-07T01:31:04.143906524Z [2026-12-07 02:31:04.143] [config ] [info]       + IPv4 Address ..........................: 192.168.71.133
+2026-12-07T01:31:04.143908458Z [2026-12-07 02:31:04.143] [config ] [info]     - Instance ID..............................: 0
+2026-12-07T01:31:04.143910366Z [2026-12-07 02:31:04.143] [config ] [info]     - PID Directory............................: 
+2026-12-07T01:31:04.143912312Z [2026-12-07 02:31:04.143] [config ] [info]     - AUSF Name................................: 
+2026-12-07T01:31:04.143914200Z [2026-12-07 02:31:04.143] [config ] [info] Peer NF Configuration:
+2026-12-07T01:31:04.143916144Z [2026-12-07 02:31:04.143] [config ] [info]   NRF:
+2026-12-07T01:31:04.143918013Z [2026-12-07 02:31:04.143] [config ] [info]     - host.....................................: nrf.5gc.mnc20.mcc999.3gppnetwork.org
+2026-12-07T01:31:04.143919966Z [2026-12-07 02:31:04.143] [config ] [info]     - SBI
+2026-12-07T01:31:04.143921781Z [2026-12-07 02:31:04.143] [config ] [info]       + URL....................................: nrf.5gc.mnc20.mcc999.3gppnetwork.org:8080
+2026-12-07T01:31:04.143923710Z [2026-12-07 02:31:04.143] [config ] [info]       + API Version............................: v1
+2026-12-07T01:31:04.143926702Z [2026-12-07 02:31:04.143] [ausf_client] [info] HTTP Client successfully initiated on interface eth0 with timeout 3000 ms, HTTP version 2
+2026-12-07T01:31:04.143928689Z [2026-12-07 02:31:04.143] [ausf_app] [start] Starting...
+2026-12-07T01:31:04.143930520Z [2026-12-07 02:31:04.143] [ausf_nrf] [info] Create NRF TASK
+2026-12-07T01:31:04.143932360Z [2026-12-07 02:31:04.143] [ausf_app] [debug] - NF instance info
+2026-12-07T01:31:04.143934205Z [2026-12-07 02:31:04.143] [ausf_app] [debug]     Instance ID: a851fa80-6573-42c8-abfa-497ce9437250
+2026-12-07T01:31:04.143936069Z [2026-12-07 02:31:04.143] [ausf_app] [debug]     Instance name: OAI-AUSF
+2026-12-07T01:31:04.143937941Z [2026-12-07 02:31:04.143] [ausf_app] [debug]     Instance type: AUSF
+2026-12-07T01:31:04.143939786Z [2026-12-07 02:31:04.143] [ausf_app] [debug]     Instance fqdn: ausf.5gc.mnc20.mcc999.3gppnetwork.org
+2026-12-07T01:31:04.143941680Z [2026-12-07 02:31:04.143] [ausf_app] [debug]     Status: REGISTERED
+2026-12-07T01:31:04.143943544Z [2026-12-07 02:31:04.143] [ausf_app] [debug]     HeartBeat timer: 50
+2026-12-07T01:31:04.143945409Z [2026-12-07 02:31:04.143] [ausf_app] [debug]     Priority: 1
+2026-12-07T01:31:04.143947233Z [2026-12-07 02:31:04.143] [ausf_app] [debug]     Capacity: 100
+2026-12-07T01:31:04.143951698Z [2026-12-07 02:31:04.143] [ausf_app] [debug]     IPv4 Addr:
+2026-12-07T01:31:04.143953645Z [2026-12-07 02:31:04.143] [ausf_app] [debug]         192.168.71.133
+2026-12-07T01:31:04.143955478Z [2026-12-07 02:31:04.143] [ausf_app] [debug] 	AUSF Info
+2026-12-07T01:31:04.143957793Z [2026-12-07 02:31:04.143] [ausf_app] [debug] 		GroupId: oai-ausf-testgroupid
+2026-12-07T01:31:04.143972858Z [2026-12-07 02:31:04.143] [ausf_app] [debug] 		 SupiRanges: Start - q0930j0c80283ncjf, End - , Pattern - 209238210938
+2026-12-07T01:31:04.143974750Z [2026-12-07 02:31:04.143] [ausf_app] [debug] 		 Routing Indicators: 0210
+2026-12-07T01:31:04.143976500Z [2026-12-07 02:31:04.143] [ausf_app] [debug] 		 Routing Indicators: 9876
+2026-12-07T01:31:04.143978260Z [2026-12-07 02:31:04.143] [ausf_nrf] [info] NRF TASK created
+2026-12-07T01:31:04.144172659Z [2026-12-07 02:31:04.144] [ausf_app] [debug] AUSF profile to JSON:
+2026-12-07T01:31:04.144196925Z  {"ausfInfo":{"groupId":"oai-ausf-testgroupid","routingIndicators":["0210","9876"],"supiRanges":[{"end":"","pattern":"209238210938","start":"q0930j0c80283ncjf"}]},"capacity":100,"fqdn":"ausf.5gc.mnc20.mcc999.3gppnetwork.org","heartBeatTimer":50,"ipv4Addresses":["192.168.71.133"],"nfInstanceId":"a851fa80-6573-42c8-abfa-497ce9437250","nfInstanceName":"OAI-AUSF","nfStatus":"REGISTERED","nfType":"AUSF","priority":1,"sNssais":[]}
+2026-12-07T01:31:04.144201560Z [2026-12-07 02:31:04.144] [ausf_nrf] [info] Sending NF registration request
+2026-12-07T01:31:04.144216581Z [2026-12-07 02:31:04.144] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:31:04.146442585Z [2026-12-07 02:31:04.146] [ausf_app] [start] Started
+2026-12-07T01:31:04.146886523Z [2026-12-07 02:31:04.146] [ausf_server] [info] HTTP2 server being started
+2026-12-07T01:31:14.178995582Z [2026-12-07 02:31:14.178] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:31:14.179118840Z [2026-12-07 02:31:14.179] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:31:24.235337705Z [2026-12-07 02:31:24.235] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:31:24.235503954Z [2026-12-07 02:31:24.235] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:31:34.238114513Z [2026-12-07 02:31:34.237] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:31:34.238146723Z [2026-12-07 02:31:34.238] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:31:44.241020823Z [2026-12-07 02:31:44.240] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:31:44.241044819Z [2026-12-07 02:31:44.241] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:31:54.251373941Z [2026-12-07 02:31:54.251] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:31:54.251415324Z [2026-12-07 02:31:54.251] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:04.253338412Z [2026-12-07 02:32:04.253] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:32:04.253412993Z [2026-12-07 02:32:04.253] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:14.261090079Z [2026-12-07 02:32:14.260] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:32:14.261181107Z [2026-12-07 02:32:14.261] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:24.268054820Z [2026-12-07 02:32:24.267] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:32:24.268257538Z [2026-12-07 02:32:24.268] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:34.273348195Z [2026-12-07 02:32:34.273] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:32:34.273444992Z [2026-12-07 02:32:34.273] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:44.278281474Z [2026-12-07 02:32:44.278] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:32:44.278472795Z [2026-12-07 02:32:44.278] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:54.288417572Z [2026-12-07 02:32:54.288] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:32:54.288563075Z [2026-12-07 02:32:54.288] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:04.289376602Z [2026-12-07 02:33:04.289] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:33:04.289532340Z [2026-12-07 02:33:04.289] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:14.297440793Z [2026-12-07 02:33:14.297] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:33:14.297476922Z [2026-12-07 02:33:14.297] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:24.302134185Z [2026-12-07 02:33:24.301] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:33:24.302165332Z [2026-12-07 02:33:24.302] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:34.306229823Z [2026-12-07 02:33:34.306] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:33:34.306270117Z [2026-12-07 02:33:34.306] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:44.307341765Z [2026-12-07 02:33:44.307] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:33:44.307429496Z [2026-12-07 02:33:44.307] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:54.315362414Z [2026-12-07 02:33:54.315] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:33:54.315543687Z [2026-12-07 02:33:54.315] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:04.317097176Z [2026-12-07 02:34:04.316] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:34:04.317136283Z [2026-12-07 02:34:04.317] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:14.319042382Z [2026-12-07 02:34:14.318] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:34:14.319086605Z [2026-12-07 02:34:14.319] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:24.322282827Z [2026-12-07 02:34:24.322] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:34:24.322360798Z [2026-12-07 02:34:24.322] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:34.325421187Z [2026-12-07 02:34:34.325] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:34:34.325468215Z [2026-12-07 02:34:34.325] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:44.329000486Z [2026-12-07 02:34:44.328] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:34:44.329117821Z [2026-12-07 02:34:44.329] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:54.331365004Z [2026-12-07 02:34:54.331] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:34:54.331444193Z [2026-12-07 02:34:54.331] [ausf_client] [debug] Send a simple HTTP request
+2026-12-07T01:35:04.340359615Z [2026-12-07 02:35:04.340] [ausf_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:35:04.340404412Z [2026-12-07 02:35:04.340] [ausf_client] [debug] Send a simple HTTP request

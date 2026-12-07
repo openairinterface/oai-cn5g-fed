@@ -1,0 +1,244 @@
+2026-12-07T01:31:02.777197607Z [+] Detecting network interfaces...
+2026-12-07T01:31:02.782693953Z [+] Target NBI Interface: eth1
+2026-12-07T01:31:02.782733708Z [+] Target SBI Interface: eth0
+2026-12-07T01:31:02.824936857Z [+] Configuration updated successfully: /openair-sepp/etc/config.runtime.yaml
+2026-12-07T01:31:02.832929996Z [2026-12-07 02:31:02.832] [sepp_app] [debug] Reading SEPP configuration from file: /openair-sepp/etc/config.runtime.yaml
+2026-12-07T01:31:02.851069381Z [2026-12-07 02:31:02.850] [config ] [debug] Unknown NF amf in configuration. Ignored
+2026-12-07T01:31:02.851097223Z [2026-12-07 02:31:02.851] [config ] [debug] Unknown NF smf in configuration. Ignored
+2026-12-07T01:31:02.851102474Z [2026-12-07 02:31:02.851] [config ] [debug] Unknown NF upf in configuration. Ignored
+2026-12-07T01:31:02.851106727Z [2026-12-07 02:31:02.851] [config ] [debug] Unknown NF udm in configuration. Ignored
+2026-12-07T01:31:02.851110768Z [2026-12-07 02:31:02.851] [config ] [debug] Unknown NF udr in configuration. Ignored
+2026-12-07T01:31:02.851114694Z [2026-12-07 02:31:02.851] [config ] [debug] Unknown NF ausf in configuration. Ignored
+2026-12-07T01:31:02.874204154Z [2026-12-07 02:31:02.874] [config ] [info] Reading NF configuration from /openair-sepp/etc/config.runtime.yaml
+2026-12-07T01:31:02.893185931Z [2026-12-07 02:31:02.893] [config ] [debug] Unknown NF amf in configuration. Ignored
+2026-12-07T01:31:02.893202266Z [2026-12-07 02:31:02.893] [config ] [debug] Unknown NF smf in configuration. Ignored
+2026-12-07T01:31:02.893207431Z [2026-12-07 02:31:02.893] [config ] [debug] Unknown NF upf in configuration. Ignored
+2026-12-07T01:31:02.893211695Z [2026-12-07 02:31:02.893] [config ] [debug] Unknown NF udm in configuration. Ignored
+2026-12-07T01:31:02.893215768Z [2026-12-07 02:31:02.893] [config ] [debug] Unknown NF udr in configuration. Ignored
+2026-12-07T01:31:02.893220402Z [2026-12-07 02:31:02.893] [config ] [debug] Unknown NF ausf in configuration. Ignored
+2026-12-07T01:31:02.893443618Z [2026-12-07 02:31:02.893] [config ] [debug] Validating configuration of log_level
+2026-12-07T01:31:02.893565068Z [2026-12-07 02:31:02.893] [config ] [debug] Validating configuration of register_nf
+2026-12-07T01:31:02.893571529Z [2026-12-07 02:31:02.893] [config ] [debug] Validating configuration of http_version
+2026-12-07T01:31:02.893575691Z [2026-12-07 02:31:02.893] [config ] [debug] Validating configuration of http_request_timeout
+2026-12-07T01:31:02.893579681Z [2026-12-07 02:31:02.893] [config ] [debug] Validating configuration of nrf
+2026-12-07T01:31:02.894550294Z [2026-12-07 02:31:02.894] [config ] [debug] Validating configuration of sepp
+2026-12-07T01:31:02.896315139Z [2026-12-07 02:31:02.896] [config ] [debug] Validating configuration of database
+2026-12-07T01:31:02.896350670Z [2026-12-07 02:31:02.896] [config ] [debug] Validating configuration of enable_roaming
+2026-12-07T01:31:02.896361001Z [2026-12-07 02:31:02.896] [config ] [info] ==== OPENAIRINTERFACE sepp vBranch: entrypoint-runtime-config Abrev. Hash: f7c49a4 Date: Sat Oct 3 15:28:43 2026 +0200 ====
+2026-12-07T01:31:02.896379408Z [2026-12-07 02:31:02.896] [config ] [info] Basic Configuration:
+2026-12-07T01:31:02.896383411Z [2026-12-07 02:31:02.896] [config ] [info]   - log_level..................................: debug
+2026-12-07T01:31:02.896386199Z [2026-12-07 02:31:02.896] [config ] [info]   - register_nf................................: Yes
+2026-12-07T01:31:02.896389539Z [2026-12-07 02:31:02.896] [config ] [info]   - http_version...............................: 2
+2026-12-07T01:31:02.896393001Z [2026-12-07 02:31:02.896] [config ] [info]   TLS:
+2026-12-07T01:31:02.896396076Z [2026-12-07 02:31:02.896] [config ] [info]     - Enable TLS.................................: No
+2026-12-07T01:31:02.896399781Z [2026-12-07 02:31:02.896] [config ] [info]   - HTTP Request Timeout.......................: 3000 (ms)
+2026-12-07T01:31:02.896402830Z [2026-12-07 02:31:02.896] [config ] [info]   Roaming:
+2026-12-07T01:31:02.896406223Z [2026-12-07 02:31:02.896] [config ] [info]     - Enable Roaming.............................: Yes
+2026-12-07T01:31:02.896409548Z [2026-12-07 02:31:02.896] [config ] [info]     - Roaming Partners:
+2026-12-07T01:31:02.896413473Z [2026-12-07 02:31:02.896] [config ] [info]       MCC: 999, MNC: 20
+2026-12-07T01:31:02.896416880Z [2026-12-07 02:31:02.896] [config ] [info]       MCC: 228, MNC: 06
+2026-12-07T01:31:02.896420302Z [2026-12-07 02:31:02.896] [config ] [info]   sepp:
+2026-12-07T01:31:02.896423992Z [2026-12-07 02:31:02.896] [config ] [info]     - host.....................................: sepp.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:31:02.896430570Z [2026-12-07 02:31:02.896] [config ] [info]     - SBI
+2026-12-07T01:31:02.896433972Z [2026-12-07 02:31:02.896] [config ] [info]       + URL....................................: sepp.5gc.mnc10.mcc999.3gppnetwork.org:8080
+2026-12-07T01:31:02.896437550Z [2026-12-07 02:31:02.896] [config ] [info]       + API Version............................: v1
+2026-12-07T01:31:02.896440833Z [2026-12-07 02:31:02.896] [config ] [info]       + IPv4 Address ..........................: 192.168.73.136
+2026-12-07T01:31:02.896443408Z [2026-12-07 02:31:02.896] [config ] [info]     - NBI
+2026-12-07T01:31:02.896446821Z [2026-12-07 02:31:02.896] [config ] [info]       + URL....................................: sepp.5gc.mnc10.mcc999.3gppnetwork.org:8080
+2026-12-07T01:31:02.896450741Z [2026-12-07 02:31:02.896] [config ] [info]       + API Version............................: v1
+2026-12-07T01:31:02.896455393Z [2026-12-07 02:31:02.896] [config ] [info]       + IPv4 Address ..........................: 192.168.72.222
+2026-12-07T01:31:02.896459322Z [2026-12-07 02:31:02.896] [config ] [info] Peer NF Configuration:
+2026-12-07T01:31:02.896462890Z [2026-12-07 02:31:02.896] [config ] [info]   nrf:
+2026-12-07T01:31:02.896465504Z [2026-12-07 02:31:02.896] [config ] [info]     - host.....................................: nrf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:31:02.896469654Z [2026-12-07 02:31:02.896] [config ] [info]     - SBI
+2026-12-07T01:31:02.896473228Z [2026-12-07 02:31:02.896] [config ] [info]       + URL....................................: nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080
+2026-12-07T01:31:02.896481601Z [2026-12-07 02:31:02.896] [config ] [info]       + API Version............................: v1
+2026-12-07T01:31:02.896484736Z [2026-12-07 02:31:02.896] [config ] [info]       + IPv4 Address ..........................: 192.168.73.136
+2026-12-07T01:31:02.896487950Z [2026-12-07 02:31:02.896] [sepp_client] [info] HTTP Client successfully initiated on interface eth0 with timeout 1000 ms, HTTP version 2
+2026-12-07T01:31:02.896491146Z [2026-12-07 02:31:02.896] [sepp_client] [info] HTTP Client successfully initiated on interface eth1 with timeout 1000 ms, HTTP version 2
+2026-12-07T01:31:02.896494345Z [2026-12-07 02:31:02.896] [sepp_app] [start] Starting SEPP Application...
+2026-12-07T01:31:02.896497317Z [2026-12-07 02:31:02.896] [sepp_app] [debug] - NF instance info
+2026-12-07T01:31:02.896501633Z [2026-12-07 02:31:02.896] [sepp_app] [debug]     Instance ID: f795a320-67e5-4671-9849-4b29cfdd5d02
+2026-12-07T01:31:02.896505035Z [2026-12-07 02:31:02.896] [sepp_app] [debug]     Instance name: OAI-SEPP
+2026-12-07T01:31:02.896508118Z [2026-12-07 02:31:02.896] [sepp_app] [debug]     Instance type: SEPP
+2026-12-07T01:31:02.896511099Z [2026-12-07 02:31:02.896] [sepp_app] [debug]     Instance fqdn: sepp.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:31:02.896514165Z [2026-12-07 02:31:02.896] [sepp_app] [debug]     Status: REGISTERED
+2026-12-07T01:31:02.896517088Z [2026-12-07 02:31:02.896] [sepp_app] [debug]     HeartBeat timer: 50
+2026-12-07T01:31:02.896520148Z [2026-12-07 02:31:02.896] [sepp_app] [debug]     Priority: 1
+2026-12-07T01:31:02.896523140Z [2026-12-07 02:31:02.896] [sepp_app] [debug]     Capacity: 100
+2026-12-07T01:31:02.896526108Z [2026-12-07 02:31:02.896] [sepp_app] [debug]     IPv4 Addr:
+2026-12-07T01:31:02.896529095Z [2026-12-07 02:31:02.896] [sepp_app] [debug]         192.168.73.136
+2026-12-07T01:31:02.896532185Z [2026-12-07 02:31:02.896] [sepp_app] [debug] 	SEPP Info
+2026-12-07T01:31:02.896535463Z [2026-12-07 02:31:02.896] [sepp_app] [debug] 		 SeppPrefix: oai-sepp-prefix
+2026-12-07T01:31:02.896538512Z [2026-12-07 02:31:02.896] [sepp_app] [debug] 		 SeppPorts:
+2026-12-07T01:31:02.896541586Z [2026-12-07 02:31:02.896] [sepp_app] [debug] 			 Interface: http - Port: 8080
+2026-12-07T01:31:02.896544746Z [2026-12-07 02:31:02.896] [sepp_app] [debug] 		 SeppPorts:
+2026-12-07T01:31:02.896702665Z [2026-12-07 02:31:02.896] [sepp_app] [debug] sepp profile to json:
+2026-12-07T01:31:02.896710601Z  {"capacity":100,"custom_info":null,"fqdn":"sepp.5gc.mnc10.mcc999.3gppnetwork.org","heartBeatTimer":50,"ipv4Addresses":["192.168.73.136"],"nfInstanceId":"f795a320-67e5-4671-9849-4b29cfdd5d02","nfInstanceName":"OAI-SEPP","nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.73.136","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nsepp-telescopic","serviceName":"nsepp-telescopic","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"SEPP","priority":1,"sNssais":[],"seppInfo":{"n32Purposes":["ROAMING"],"remotePlmnList":[{"mcc":"999","mnc":"20"},{"mcc":"228","mnc":"06"}],"seppPorts":{"http":8080},"seppPrefix":"oai-sepp-prefix"}}
+2026-12-07T01:31:02.896780092Z [2026-12-07 02:31:02.896] [sepp_sbi] [info] Sending NF registration request to NRF: http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/f795a320-67e5-4671-9849-4b29cfdd5d02
+2026-12-07T01:31:02.897329447Z [2026-12-07 02:31:02.896] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:31:02.900021479Z [2026-12-07 02:31:02.899] [sepp_sbi] [debug] NF registration successful
+2026-12-07T01:31:02.900029505Z [2026-12-07 02:31:02.899] [sepp_app] [info] NRF Task Created
+2026-12-07T01:31:02.900169432Z [2026-12-07 02:31:02.900] [sepp_sbi] [info] +++++++ SBI HTTP2 TLS server being started +++++++
+2026-12-07T01:31:02.900445971Z [2026-12-07 02:31:02.900] [sepp_nbi] [info] NBI TLS disabled (disable_tls: yes). Starting plain NBI HTTP2 server on 192.168.72.222:8080...
+2026-12-07T01:31:03.453070910Z [2026-12-07 02:31:03.453] [sepp_app] [info] Processing N32-c capability exchange request
+2026-12-07T01:31:03.453091405Z [2026-12-07 02:31:03.453] [sepp_app] [info] Peer indicated 3GppSbiTargetApiRootSupported: true
+2026-12-07T01:31:03.453096524Z [2026-12-07 02:31:03.453] [sepp_app] [info] Received capability exchange request from peer SEPP: sepp.5gc.mnc20.mcc999.3gppnetwork.org
+2026-12-07T01:31:03.453100713Z [2026-12-07 02:31:03.453] [sepp_app] [info] Successfully processed N32-c capability exchange (Selected Security: PRINS, Purpose: ROAMING, TargetApiRoot: true)
+2026-12-07T01:31:03.453969255Z [2026-12-07 02:31:03.453] [sepp_app] [info] Handling N32-c parameter exchange request using model
+2026-12-07T01:31:03.453984074Z [2026-12-07 02:31:03.453] [sepp_app] [info] Processed N32-c parameter exchange. N32F Context ID: 2a4386e9-61b9-4bbe-a6d2-17db05fa7850, JWE: A128GCM, JWS: ES256
+2026-12-07T01:31:12.957176592Z [2026-12-07 02:31:12.956] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:31:12.957198450Z [2026-12-07 02:31:12.956] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:31:13.008727191Z [2026-12-07 02:31:13.008] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:31:23.013411279Z [2026-12-07 02:31:23.013] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:31:23.013437036Z [2026-12-07 02:31:23.013] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:31:23.014918752Z [2026-12-07 02:31:23.014] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:31:33.015369358Z [2026-12-07 02:31:33.015] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:31:33.015388583Z [2026-12-07 02:31:33.015] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:31:33.016634611Z [2026-12-07 02:31:33.016] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:31:43.017377938Z [2026-12-07 02:31:43.017] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:31:43.017400161Z [2026-12-07 02:31:43.017] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:31:43.018647230Z [2026-12-07 02:31:43.018] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:31:53.031996648Z [2026-12-07 02:31:53.031] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:31:53.032025288Z [2026-12-07 02:31:53.031] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:31:53.033160877Z [2026-12-07 02:31:53.033] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:32:01.529466899Z [2026-12-07 02:32:01.529] [sepp_app] [info] Sending local HTTP request to target NF: http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-disc/v1/nf-instances?target-nf-type=AUSF&requester-nf-type=AMF&service-names=nausf-auth&target-plmn-list=[{"mcc":"999","mnc":"10"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}]
+2026-12-07T01:32:01.529481408Z [2026-12-07 02:32:01.529] [sepp_app] [info] Prepared local NF HTTP request: HTTP Request to URI: http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-disc/v1/nf-instances?target-nf-type=AUSF&requester-nf-type=AMF&service-names=nausf-auth&target-plmn-list=[{"mcc":"999","mnc":"10"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}]
+2026-12-07T01:32:01.529485857Z [2026-12-07 02:32:01.529] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:01.530785396Z [2026-12-07 02:32:01.530] [sepp_app] [info] Received local NF HTTP response with status code: 200
+2026-12-07T01:32:01.533752141Z [2026-12-07 02:32:01.533] [sepp_app] [info] Decrypted JOSE incoming payload: {"servingNetworkName":"5G:mnc020.mcc999.3gppnetwork.org","supiOrSuci":"imsi-999100000000031"}
+2026-12-07T01:32:01.533778895Z [2026-12-07 02:32:01.533] [sepp_app] [info] Sending local HTTP request to target NF: http://ausf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nausf-auth/v1/ue-authentications
+2026-12-07T01:32:01.533782435Z [2026-12-07 02:32:01.533] [sepp_app] [info] Prepared local NF HTTP request: HTTP Request to URI: http://ausf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nausf-auth/v1/ue-authentications
+2026-12-07T01:32:01.533785558Z [2026-12-07 02:32:01.533] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:01.553437892Z [2026-12-07 02:32:01.553] [sepp_app] [info] Received local NF HTTP response with status code: 201
+2026-12-07T01:32:01.557040468Z [2026-12-07 02:32:01.556] [sepp_app] [info] Decrypted JOSE incoming payload: {"resStar":"0E54C20562A232008986B9BAB3CB2120"}
+2026-12-07T01:32:01.557074703Z [2026-12-07 02:32:01.556] [sepp_app] [info] Sending local HTTP request to target NF: http://ausf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nausf-auth/v1/ue-authentications/71c3e603a6548000a0fb5d6df4af8496/5g-aka-confirmation
+2026-12-07T01:32:01.557079120Z [2026-12-07 02:32:01.556] [sepp_app] [info] Prepared local NF HTTP request: HTTP Request to URI: http://ausf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nausf-auth/v1/ue-authentications/71c3e603a6548000a0fb5d6df4af8496/5g-aka-confirmation
+2026-12-07T01:32:01.557082491Z [2026-12-07 02:32:01.556] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:01.566118435Z [2026-12-07 02:32:01.565] [sepp_app] [info] Received local NF HTTP response with status code: 200
+2026-12-07T01:32:01.571561743Z [2026-12-07 02:32:01.571] [sepp_app] [info] Sending local HTTP request to target NF: http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-disc/v1/nf-instances?target-nf-type=UDM&requester-nf-type=AMF&service-names=nudm-sdm&target-plmn-list=[{"mcc":"999","mnc":"10"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}]
+2026-12-07T01:32:01.571581453Z [2026-12-07 02:32:01.571] [sepp_app] [info] Prepared local NF HTTP request: HTTP Request to URI: http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-disc/v1/nf-instances?target-nf-type=UDM&requester-nf-type=AMF&service-names=nudm-sdm&target-plmn-list=[{"mcc":"999","mnc":"10"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}]
+2026-12-07T01:32:01.571585689Z [2026-12-07 02:32:01.571] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:01.572823869Z [2026-12-07 02:32:01.572] [sepp_app] [info] Received local NF HTTP response with status code: 200
+2026-12-07T01:32:01.575906295Z [2026-12-07 02:32:01.575] [sepp_app] [info] Sending local HTTP request to target NF: http://udm.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudm-sdm/v1/imsi-999100000000031/nssai?plmn-id={"mcc":"999","mnc":"20"}
+2026-12-07T01:32:01.575922349Z [2026-12-07 02:32:01.575] [sepp_app] [info] Prepared local NF HTTP request: HTTP Request to URI: http://udm.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudm-sdm/v1/imsi-999100000000031/nssai?plmn-id={"mcc":"999","mnc":"20"}
+2026-12-07T01:32:01.575926264Z [2026-12-07 02:32:01.575] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:01.582242147Z [2026-12-07 02:32:01.582] [sepp_app] [info] Received local NF HTTP response with status code: 200
+2026-12-07T01:32:01.793076546Z [2026-12-07 02:32:01.792] [sepp_app] [info] Sending local HTTP request to target NF: http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-disc/v1/nf-instances?target-nf-type=UDM&requester-nf-type=AMF&service-names=nudm-sdm&target-plmn-list=[{"mcc":"999","mnc":"10"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}]
+2026-12-07T01:32:01.793127437Z [2026-12-07 02:32:01.792] [sepp_app] [info] Prepared local NF HTTP request: HTTP Request to URI: http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-disc/v1/nf-instances?target-nf-type=UDM&requester-nf-type=AMF&service-names=nudm-sdm&target-plmn-list=[{"mcc":"999","mnc":"10"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}]
+2026-12-07T01:32:01.793144630Z [2026-12-07 02:32:01.792] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:01.794669683Z [2026-12-07 02:32:01.794] [sepp_app] [info] Received local NF HTTP response with status code: 200
+2026-12-07T01:32:01.797571118Z [2026-12-07 02:32:01.797] [sepp_app] [info] Sending local HTTP request to target NF: http://udm.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudm-sdm/v1/imsi-999100000000031/smf-select-data?plmn-id={"mcc":"999","mnc":"20"}
+2026-12-07T01:32:01.797586666Z [2026-12-07 02:32:01.797] [sepp_app] [info] Prepared local NF HTTP request: HTTP Request to URI: http://udm.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudm-sdm/v1/imsi-999100000000031/smf-select-data?plmn-id={"mcc":"999","mnc":"20"}
+2026-12-07T01:32:01.797591251Z [2026-12-07 02:32:01.797] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:01.801627701Z [2026-12-07 02:32:01.801] [sepp_app] [info] Received local NF HTTP response with status code: 200
+2026-12-07T01:32:01.804773294Z [2026-12-07 02:32:01.804] [sepp_app] [info] Sending local HTTP request to target NF: http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-disc/v1/nf-instances?target-nf-type=SMF&requester-nf-type=AMF&service-names=nsmf-pdusession&target-plmn-list=[{"mcc":"999","mnc":"10"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}]
+2026-12-07T01:32:01.804799060Z [2026-12-07 02:32:01.804] [sepp_app] [info] Prepared local NF HTTP request: HTTP Request to URI: http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-disc/v1/nf-instances?target-nf-type=SMF&requester-nf-type=AMF&service-names=nsmf-pdusession&target-plmn-list=[{"mcc":"999","mnc":"10"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}]
+2026-12-07T01:32:01.804803938Z [2026-12-07 02:32:01.804] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:01.806513675Z [2026-12-07 02:32:01.806] [sepp_app] [info] Received local NF HTTP response with status code: 200
+2026-12-07T01:32:01.815654203Z [2026-12-07 02:32:01.815] [sepp_app] [info] Decrypted JOSE incoming payload: {"anType":"3GPP_ACCESS","dnn":"oai","pduSessionId":1,"ratType":"NR","requestType":"INITIAL_REQUEST","sNssai":{"sd":"00007b","sst":222},"servingNetwork":{"mcc":"999","mnc":"20"},"supi":"imsi-999100000000031","vcnTunnelInfo":{"gtpTeid":"00000002","ipv4Addr":"192.168.71.139"},"vsmfId":"374c2680-6e01-478e-a82f-18799aef55b4","vsmfPduSessionUri":"http://smf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nsmf-pdusession/v1/vsmf-pdu-sessions/518567420"}
+2026-12-07T01:32:01.815669137Z [2026-12-07 02:32:01.815] [sepp_app] [info] Sending local HTTP request to target NF: http://smf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nsmf-pdusession/v1/pdu-sessions
+2026-12-07T01:32:01.815672080Z [2026-12-07 02:32:01.815] [sepp_app] [info] Prepared local NF HTTP request: HTTP Request to URI: http://smf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nsmf-pdusession/v1/pdu-sessions
+2026-12-07T01:32:01.815674673Z [2026-12-07 02:32:01.815] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:01.829446182Z [2026-12-07 02:32:01.829] [sepp_app] [info] Received local NF HTTP response with status code: 201
+2026-12-07T01:32:03.037159812Z [2026-12-07 02:32:03.036] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:32:03.037208023Z [2026-12-07 02:32:03.036] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:03.038281748Z [2026-12-07 02:32:03.038] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:32:08.118033504Z [2026-12-07 02:32:08.117] [sepp_app] [info] Decrypted JOSE incoming payload: {}
+2026-12-07T01:32:08.118046054Z [2026-12-07 02:32:08.117] [sepp_app] [info] Sending local HTTP request to target NF: http://smf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nsmf-pdusession/v1/pdu-sessions/446721571/release
+2026-12-07T01:32:08.118048951Z [2026-12-07 02:32:08.117] [sepp_app] [info] Prepared local NF HTTP request: HTTP Request to URI: http://smf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nsmf-pdusession/v1/pdu-sessions/446721571/release
+2026-12-07T01:32:08.118051519Z [2026-12-07 02:32:08.117] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:08.119332665Z [2026-12-07 02:32:08.119] [sepp_app] [info] Received local NF HTTP response with status code: 204
+2026-12-07T01:32:13.042275202Z [2026-12-07 02:32:13.042] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:32:13.042304363Z [2026-12-07 02:32:13.042] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:13.043465690Z [2026-12-07 02:32:13.043] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:32:18.538906798Z [2026-12-07 02:32:18.538] [sepp_app] [info] Sending local HTTP request to target NF: http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-disc/v1/nf-instances?target-nf-type=AUSF&requester-nf-type=AMF&service-names=nausf-auth&target-plmn-list=[{"mcc":"999","mnc":"10"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}]
+2026-12-07T01:32:18.538937720Z [2026-12-07 02:32:18.538] [sepp_app] [info] Prepared local NF HTTP request: HTTP Request to URI: http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-disc/v1/nf-instances?target-nf-type=AUSF&requester-nf-type=AMF&service-names=nausf-auth&target-plmn-list=[{"mcc":"999","mnc":"10"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}]
+2026-12-07T01:32:18.538941633Z [2026-12-07 02:32:18.538] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:18.540391988Z [2026-12-07 02:32:18.540] [sepp_app] [info] Received local NF HTTP response with status code: 200
+2026-12-07T01:32:18.543130752Z [2026-12-07 02:32:18.543] [sepp_app] [info] Decrypted JOSE incoming payload: {"servingNetworkName":"5G:mnc020.mcc999.3gppnetwork.org","supiOrSuci":"imsi-999100000000031"}
+2026-12-07T01:32:18.543141354Z [2026-12-07 02:32:18.543] [sepp_app] [info] Sending local HTTP request to target NF: http://ausf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nausf-auth/v1/ue-authentications
+2026-12-07T01:32:18.543143677Z [2026-12-07 02:32:18.543] [sepp_app] [info] Prepared local NF HTTP request: HTTP Request to URI: http://ausf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nausf-auth/v1/ue-authentications
+2026-12-07T01:32:18.543145877Z [2026-12-07 02:32:18.543] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:18.558322669Z [2026-12-07 02:32:18.558] [sepp_app] [info] Received local NF HTTP response with status code: 201
+2026-12-07T01:32:18.561698133Z [2026-12-07 02:32:18.561] [sepp_app] [info] Decrypted JOSE incoming payload: {"resStar":"23114EB159BBAF90D4F6B5EA91D8F42F"}
+2026-12-07T01:32:18.561708768Z [2026-12-07 02:32:18.561] [sepp_app] [info] Sending local HTTP request to target NF: http://ausf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nausf-auth/v1/ue-authentications/bd584bb276338000bf0c1f1ce80dbc92/5g-aka-confirmation
+2026-12-07T01:32:18.561711792Z [2026-12-07 02:32:18.561] [sepp_app] [info] Prepared local NF HTTP request: HTTP Request to URI: http://ausf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nausf-auth/v1/ue-authentications/bd584bb276338000bf0c1f1ce80dbc92/5g-aka-confirmation
+2026-12-07T01:32:18.561714417Z [2026-12-07 02:32:18.561] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:18.569707884Z [2026-12-07 02:32:18.569] [sepp_app] [info] Received local NF HTTP response with status code: 200
+2026-12-07T01:32:18.574759159Z [2026-12-07 02:32:18.574] [sepp_app] [info] Sending local HTTP request to target NF: http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-disc/v1/nf-instances?target-nf-type=UDM&requester-nf-type=AMF&service-names=nudm-sdm&target-plmn-list=[{"mcc":"999","mnc":"10"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}]
+2026-12-07T01:32:18.574772068Z [2026-12-07 02:32:18.574] [sepp_app] [info] Prepared local NF HTTP request: HTTP Request to URI: http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-disc/v1/nf-instances?target-nf-type=UDM&requester-nf-type=AMF&service-names=nudm-sdm&target-plmn-list=[{"mcc":"999","mnc":"10"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}]
+2026-12-07T01:32:18.574784468Z [2026-12-07 02:32:18.574] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:18.576488381Z [2026-12-07 02:32:18.576] [sepp_app] [info] Received local NF HTTP response with status code: 200
+2026-12-07T01:32:18.579622295Z [2026-12-07 02:32:18.579] [sepp_app] [info] Sending local HTTP request to target NF: http://udm.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudm-sdm/v1/imsi-999100000000031/nssai?plmn-id={"mcc":"999","mnc":"20"}
+2026-12-07T01:32:18.579634368Z [2026-12-07 02:32:18.579] [sepp_app] [info] Prepared local NF HTTP request: HTTP Request to URI: http://udm.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudm-sdm/v1/imsi-999100000000031/nssai?plmn-id={"mcc":"999","mnc":"20"}
+2026-12-07T01:32:18.579637313Z [2026-12-07 02:32:18.579] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:18.582069054Z [2026-12-07 02:32:18.581] [sepp_app] [info] Received local NF HTTP response with status code: 200
+2026-12-07T01:32:18.793900875Z [2026-12-07 02:32:18.793] [sepp_app] [info] Sending local HTTP request to target NF: http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-disc/v1/nf-instances?target-nf-type=UDM&requester-nf-type=AMF&service-names=nudm-sdm&target-plmn-list=[{"mcc":"999","mnc":"10"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}]
+2026-12-07T01:32:18.793916476Z [2026-12-07 02:32:18.793] [sepp_app] [info] Prepared local NF HTTP request: HTTP Request to URI: http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-disc/v1/nf-instances?target-nf-type=UDM&requester-nf-type=AMF&service-names=nudm-sdm&target-plmn-list=[{"mcc":"999","mnc":"10"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}]
+2026-12-07T01:32:18.793920010Z [2026-12-07 02:32:18.793] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:18.795660672Z [2026-12-07 02:32:18.795] [sepp_app] [info] Received local NF HTTP response with status code: 200
+2026-12-07T01:32:18.798783074Z [2026-12-07 02:32:18.798] [sepp_app] [info] Sending local HTTP request to target NF: http://udm.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudm-sdm/v1/imsi-999100000000031/smf-select-data?plmn-id={"mcc":"999","mnc":"20"}
+2026-12-07T01:32:18.798797901Z [2026-12-07 02:32:18.798] [sepp_app] [info] Prepared local NF HTTP request: HTTP Request to URI: http://udm.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudm-sdm/v1/imsi-999100000000031/smf-select-data?plmn-id={"mcc":"999","mnc":"20"}
+2026-12-07T01:32:18.798802252Z [2026-12-07 02:32:18.798] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:18.801805376Z [2026-12-07 02:32:18.801] [sepp_app] [info] Received local NF HTTP response with status code: 200
+2026-12-07T01:32:18.805134192Z [2026-12-07 02:32:18.804] [sepp_app] [info] Sending local HTTP request to target NF: http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-disc/v1/nf-instances?target-nf-type=SMF&requester-nf-type=AMF&service-names=nsmf-pdusession&target-plmn-list=[{"mcc":"999","mnc":"10"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}]
+2026-12-07T01:32:18.805162276Z [2026-12-07 02:32:18.804] [sepp_app] [info] Prepared local NF HTTP request: HTTP Request to URI: http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-disc/v1/nf-instances?target-nf-type=SMF&requester-nf-type=AMF&service-names=nsmf-pdusession&target-plmn-list=[{"mcc":"999","mnc":"10"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}]
+2026-12-07T01:32:18.805186797Z [2026-12-07 02:32:18.804] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:18.806813436Z [2026-12-07 02:32:18.806] [sepp_app] [info] Received local NF HTTP response with status code: 200
+2026-12-07T01:32:18.814536050Z [2026-12-07 02:32:18.814] [sepp_app] [info] Decrypted JOSE incoming payload: {"anType":"3GPP_ACCESS","dnn":"oai","pduSessionId":1,"ratType":"NR","requestType":"INITIAL_REQUEST","sNssai":{"sd":"00007b","sst":222},"servingNetwork":{"mcc":"999","mnc":"20"},"supi":"imsi-999100000000031","vcnTunnelInfo":{"gtpTeid":"00000004","ipv4Addr":"192.168.71.139"},"vsmfId":"374c2680-6e01-478e-a82f-18799aef55b4","vsmfPduSessionUri":"http://smf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nsmf-pdusession/v1/vsmf-pdu-sessions/518567421"}
+2026-12-07T01:32:18.814551160Z [2026-12-07 02:32:18.814] [sepp_app] [info] Sending local HTTP request to target NF: http://smf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nsmf-pdusession/v1/pdu-sessions
+2026-12-07T01:32:18.814554263Z [2026-12-07 02:32:18.814] [sepp_app] [info] Prepared local NF HTTP request: HTTP Request to URI: http://smf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nsmf-pdusession/v1/pdu-sessions
+2026-12-07T01:32:18.814556836Z [2026-12-07 02:32:18.814] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:18.821747701Z [2026-12-07 02:32:18.821] [sepp_app] [info] Received local NF HTTP response with status code: 201
+2026-12-07T01:32:23.044076682Z [2026-12-07 02:32:23.043] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:32:23.044089588Z [2026-12-07 02:32:23.044] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:23.045316747Z [2026-12-07 02:32:23.045] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:32:33.049948375Z [2026-12-07 02:32:33.049] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:32:33.049966738Z [2026-12-07 02:32:33.049] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:33.051125195Z [2026-12-07 02:32:33.051] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:32:43.053072882Z [2026-12-07 02:32:43.052] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:32:43.053098227Z [2026-12-07 02:32:43.052] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:43.054443209Z [2026-12-07 02:32:43.054] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:32:53.067303022Z [2026-12-07 02:32:53.067] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:32:53.067333736Z [2026-12-07 02:32:53.067] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:53.068577822Z [2026-12-07 02:32:53.068] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:33:03.071186750Z [2026-12-07 02:33:03.070] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:33:03.071216533Z [2026-12-07 02:33:03.070] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:03.072311227Z [2026-12-07 02:33:03.072] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:33:13.073282601Z [2026-12-07 02:33:13.073] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:33:13.073299514Z [2026-12-07 02:33:13.073] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:13.074538734Z [2026-12-07 02:33:13.074] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:33:23.078292038Z [2026-12-07 02:33:23.078] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:33:23.078305270Z [2026-12-07 02:33:23.078] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:23.079556610Z [2026-12-07 02:33:23.079] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:33:33.083227785Z [2026-12-07 02:33:33.083] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:33:33.083266459Z [2026-12-07 02:33:33.083] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:33.084523582Z [2026-12-07 02:33:33.084] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:33:43.086972435Z [2026-12-07 02:33:43.086] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:33:43.087001257Z [2026-12-07 02:33:43.086] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:43.088231344Z [2026-12-07 02:33:43.088] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:33:53.086943690Z [2026-12-07 02:33:53.086] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:33:53.086966336Z [2026-12-07 02:33:53.086] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:53.088112532Z [2026-12-07 02:33:53.088] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:34:03.098111508Z [2026-12-07 02:34:03.097] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:34:03.098148902Z [2026-12-07 02:34:03.097] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:03.099578016Z [2026-12-07 02:34:03.099] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:34:13.102350930Z [2026-12-07 02:34:13.102] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:34:13.102368901Z [2026-12-07 02:34:13.102] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:13.103716839Z [2026-12-07 02:34:13.103] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:34:23.107406051Z [2026-12-07 02:34:23.107] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:34:23.107423456Z [2026-12-07 02:34:23.107] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:23.108626050Z [2026-12-07 02:34:23.108] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:34:33.110460367Z [2026-12-07 02:34:33.110] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:34:33.110485003Z [2026-12-07 02:34:33.110] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:33.111766456Z [2026-12-07 02:34:33.111] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:34:43.115045081Z [2026-12-07 02:34:43.114] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:34:43.115069606Z [2026-12-07 02:34:43.114] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:43.116297811Z [2026-12-07 02:34:43.116] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:34:53.119290160Z [2026-12-07 02:34:53.119] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:34:53.119322222Z [2026-12-07 02:34:53.119] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:53.120804181Z [2026-12-07 02:34:53.120] [sepp_sbi] [debug] NF heartbeat request successful
+2026-12-07T01:35:03.127113375Z [2026-12-07 02:35:03.126] [sepp_sbi] [info] Sending NF heartbeat request
+2026-12-07T01:35:03.127145127Z [2026-12-07 02:35:03.126] [sepp_client] [debug] Send a simple HTTP request
+2026-12-07T01:35:03.128574643Z [2026-12-07 02:35:03.128] [sepp_sbi] [debug] NF heartbeat request successful

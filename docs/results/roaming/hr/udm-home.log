@@ -1,0 +1,248 @@
+2026-12-07T01:31:03.037720124Z Trying to read .yaml configuration file: /openair-udm/etc/config.yaml
+2026-12-07T01:31:03.037757814Z LTTNG Tracing disabled at build-time!
+2026-12-07T01:31:03.037762941Z [2026-12-07 02:31:03.036] [system ] [start] Options parsed
+2026-12-07T01:31:03.037766133Z [2026-12-07 02:31:03.036] [system ] [debug] Parsing the configuration file (YAML).
+2026-12-07T01:31:03.037769218Z [2026-12-07 02:31:03.036] [config ] [info] Reading NF configuration from /openair-udm/etc/config.yaml
+2026-12-07T01:31:03.057769685Z [2026-12-07 02:31:03.057] [config ] [debug] Unknown NF amf in configuration. Ignored
+2026-12-07T01:31:03.057790266Z [2026-12-07 02:31:03.057] [config ] [debug] Unknown NF smf in configuration. Ignored
+2026-12-07T01:31:03.057793452Z [2026-12-07 02:31:03.057] [config ] [debug] Unknown NF upf in configuration. Ignored
+2026-12-07T01:31:03.057795872Z [2026-12-07 02:31:03.057] [config ] [debug] Unknown NF ausf in configuration. Ignored
+2026-12-07T01:31:03.057809656Z [2026-12-07 02:31:03.057] [config ] [debug] Unknown NF sepp in configuration. Ignored
+2026-12-07T01:31:03.058116948Z [2026-12-07 02:31:03.058] [config ] [debug] Validating configuration of log_level
+2026-12-07T01:31:03.058177005Z [2026-12-07 02:31:03.058] [config ] [debug] Validating configuration of register_nf
+2026-12-07T01:31:03.058186104Z [2026-12-07 02:31:03.058] [config ] [debug] Validating configuration of http_version
+2026-12-07T01:31:03.058195810Z [2026-12-07 02:31:03.058] [config ] [debug] Validating configuration of http_request_timeout
+2026-12-07T01:31:03.058234106Z [2026-12-07 02:31:03.058] [config ] [debug] Validating configuration of NRF
+2026-12-07T01:31:03.063148540Z [2026-12-07 02:31:03.059] [config ] [debug] Validating configuration of UDR
+2026-12-07T01:31:03.063169120Z [2026-12-07 02:31:03.059] [config ] [debug] Validating configuration of UDM
+2026-12-07T01:31:03.064376332Z [2026-12-07 02:31:03.063] [config ] [debug] Validating configuration of database
+2026-12-07T01:31:03.064393853Z [2026-12-07 02:31:03.063] [config ] [info] ==== OPENAIRINTERFACE udm vBranch: lbo-roaming-support Abrev. Hash: 8ec8508 Date: Sun Dec 6 14:35:09 2026 +0100 ====
+2026-12-07T01:31:03.064398597Z [2026-12-07 02:31:03.063] [config ] [info] Basic Configuration:
+2026-12-07T01:31:03.064402050Z [2026-12-07 02:31:03.063] [config ] [info]   - log_level..................................: debug
+2026-12-07T01:31:03.064405640Z [2026-12-07 02:31:03.063] [config ] [info]   - register_nf................................: Yes
+2026-12-07T01:31:03.064409201Z [2026-12-07 02:31:03.063] [config ] [info]   - http_version...............................: 2
+2026-12-07T01:31:03.064412690Z [2026-12-07 02:31:03.063] [config ] [info]   TLS:
+2026-12-07T01:31:03.064416212Z [2026-12-07 02:31:03.063] [config ] [info]     - Enable TLS.................................: No
+2026-12-07T01:31:03.064419998Z [2026-12-07 02:31:03.063] [config ] [info]   - HTTP Request Timeout.......................: 3000 (ms)
+2026-12-07T01:31:03.064422968Z [2026-12-07 02:31:03.063] [config ] [info]     UDM:
+2026-12-07T01:31:03.064445653Z [2026-12-07 02:31:03.063] [config ] [info]     - host.....................................: udm.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:31:03.064450032Z [2026-12-07 02:31:03.063] [config ] [info]     - SBI
+2026-12-07T01:31:03.064453522Z [2026-12-07 02:31:03.063] [config ] [info]       + URL....................................: udm.5gc.mnc10.mcc999.3gppnetwork.org:8080
+2026-12-07T01:31:03.064457031Z [2026-12-07 02:31:03.063] [config ] [info]       + API Version............................: v1
+2026-12-07T01:31:03.064460076Z [2026-12-07 02:31:03.063] [config ] [info]       + IPv4 Address ..........................: 192.168.73.135
+2026-12-07T01:31:03.064463136Z [2026-12-07 02:31:03.063] [config ] [info]     - Instance ID..............................: 0
+2026-12-07T01:31:03.064466498Z [2026-12-07 02:31:03.063] [config ] [info]     - PID Directory............................: 
+2026-12-07T01:31:03.064471822Z [2026-12-07 02:31:03.063] [config ] [info]     - UDM Name.................................: 
+2026-12-07T01:31:03.064475566Z [2026-12-07 02:31:03.063] [config ] [info] Peer NF Configuration:
+2026-12-07T01:31:03.064479154Z [2026-12-07 02:31:03.063] [config ] [info]   NRF:
+2026-12-07T01:31:03.064482617Z [2026-12-07 02:31:03.063] [config ] [info]     - host.....................................: nrf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:31:03.064486096Z [2026-12-07 02:31:03.063] [config ] [info]     - SBI
+2026-12-07T01:31:03.064490066Z [2026-12-07 02:31:03.063] [config ] [info]       + URL....................................: nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080
+2026-12-07T01:31:03.064493883Z [2026-12-07 02:31:03.063] [config ] [info]       + API Version............................: v1
+2026-12-07T01:31:03.064497060Z [2026-12-07 02:31:03.063] [config ] [info]   UDR:
+2026-12-07T01:31:03.064500528Z [2026-12-07 02:31:03.063] [config ] [info]     - host.....................................: udr.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:31:03.064504265Z [2026-12-07 02:31:03.063] [config ] [info]     - SBI
+2026-12-07T01:31:03.064507690Z [2026-12-07 02:31:03.063] [config ] [info]       + URL....................................: udr.5gc.mnc10.mcc999.3gppnetwork.org:8080
+2026-12-07T01:31:03.064511425Z [2026-12-07 02:31:03.063] [config ] [info]       + API Version............................: v1
+2026-12-07T01:31:03.064514559Z [2026-12-07 02:31:03.063] [udm_client] [info] HTTP Client successfully initiated on interface eth0 with timeout 3000 ms, HTTP version 2
+2026-12-07T01:31:03.064518052Z [2026-12-07 02:31:03.063] [udm_app] [start] Starting...
+2026-12-07T01:31:03.064521690Z [2026-12-07 02:31:03.063] [udm_app] [debug] - NF instance info
+2026-12-07T01:31:03.064525173Z [2026-12-07 02:31:03.063] [udm_app] [debug]     Instance ID: 32d8cfcf-7ad0-416b-a4fb-55fea2471254
+2026-12-07T01:31:03.064528839Z [2026-12-07 02:31:03.063] [udm_app] [debug]     Instance name: OAI-UDM
+2026-12-07T01:31:03.064532526Z [2026-12-07 02:31:03.063] [udm_app] [debug]     Instance type: UDM
+2026-12-07T01:31:03.064535971Z [2026-12-07 02:31:03.063] [udm_app] [debug]     Instance fqdn: udm.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:31:03.064543247Z [2026-12-07 02:31:03.063] [udm_app] [debug]     Status: REGISTERED
+2026-12-07T01:31:03.064546863Z [2026-12-07 02:31:03.063] [udm_app] [debug]     HeartBeat timer: 50
+2026-12-07T01:31:03.064550099Z [2026-12-07 02:31:03.063] [udm_app] [debug]     Priority: 1
+2026-12-07T01:31:03.064553592Z [2026-12-07 02:31:03.063] [udm_app] [debug]     Capacity: 100
+2026-12-07T01:31:03.064557012Z [2026-12-07 02:31:03.063] [udm_app] [debug]     IPv4 Addr:
+2026-12-07T01:31:03.064560446Z [2026-12-07 02:31:03.063] [udm_app] [debug]         192.168.73.135
+2026-12-07T01:31:03.064563992Z [2026-12-07 02:31:03.063] [udm_app] [debug] 	UDM Info
+2026-12-07T01:31:03.064567817Z [2026-12-07 02:31:03.063] [udm_app] [debug] 		GroupId: 
+2026-12-07T01:31:03.064571401Z [2026-12-07 02:31:03.064] [udm_app] [debug] udm profile to JSON:
+2026-12-07T01:31:03.064575349Z  {"capacity":100,"fqdn":"udm.5gc.mnc10.mcc999.3gppnetwork.org","heartBeatTimer":50,"ipv4Addresses":["192.168.73.135"],"nfInstanceId":"32d8cfcf-7ad0-416b-a4fb-55fea2471254","nfInstanceName":"OAI-UDM","nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-sdm-1","serviceName":"nudm-sdm","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-uecm-1","serviceName":"nudm-uecm","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-ueau-1","serviceName":"nudm-ueau","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-ee-1","serviceName":"nudm-ee","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"UDM","priority":1,"sNssais":[],"udmInfo":{"externalGroupIdentifiersRanges":[],"gpsiRanges":[],"groupId":"","internalGroupIdentifiersRanges":[],"routingIndicators":[],"supiRanges":[]}}
+2026-12-07T01:31:03.064588180Z [2026-12-07 02:31:03.064] [udm_nrf] [info] Sending NF registration request to NRF, NRF's URI: http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/32d8cfcf-7ad0-416b-a4fb-55fea2471254
+2026-12-07T01:31:03.064743596Z [2026-12-07 02:31:03.064] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:31:03.068082343Z [2026-12-07 02:31:03.067] [udm_app] [info] NRF TASK Created 
+2026-12-07T01:31:03.068099431Z [2026-12-07 02:31:03.068] [udm_app] [start] Started
+2026-12-07T01:31:03.069907984Z [2026-12-07 02:31:03.069] [udm_server] [info] HTTP2 server being started
+2026-12-07T01:31:13.108012926Z [2026-12-07 02:31:13.107] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:31:13.108117441Z [2026-12-07 02:31:13.108] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:31:23.166232200Z [2026-12-07 02:31:23.165] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:31:23.166274743Z [2026-12-07 02:31:23.166] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:31:33.168133860Z [2026-12-07 02:31:33.167] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:31:33.168207706Z [2026-12-07 02:31:33.168] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:31:43.177407216Z [2026-12-07 02:31:43.177] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:31:43.177436726Z [2026-12-07 02:31:43.177] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:31:53.190053577Z [2026-12-07 02:31:53.189] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:31:53.190121231Z [2026-12-07 02:31:53.190] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:01.536098211Z [2026-12-07 02:32:01.535] [udm_ueau] [info] Handle generate_auth_data()
+2026-12-07T01:32:01.536115527Z [2026-12-07 02:32:01.535] [udm_ueau] [info] Handle Generate Auth Data Request
+2026-12-07T01:32:01.536118512Z [2026-12-07 02:32:01.535] [udm_ueau] [debug] 5GS mobile identity type: SUPI
+2026-12-07T01:32:01.536314830Z [2026-12-07 02:32:01.536] [udm_ueau] [debug] SUPI imsi-999100000000031, SNN 5G:mnc020.mcc999.3gppnetwork.org, PLMN Id (MCC 999, MNC 020)
+2026-12-07T01:32:01.536343640Z [2026-12-07 02:32:01.536] [udm_ueau] [debug] Remote URI: http://udr.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudr-dr/v1/subscription-data/imsi-999100000000031/authentication-data/authentication-subscription
+2026-12-07T01:32:01.536347978Z [2026-12-07 02:32:01.536] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:01.546570263Z [2026-12-07 02:32:01.546] [common] [debug] [udm_ueau]Result For F1-Alg Key
+2026-12-07T01:32:01.546599863Z 0c 0a 34 60 1d 4f 07 67 73 03 65 2c 04 62 53 5b 
+2026-12-07T01:32:01.546603635Z [2026-12-07 02:32:01.546] [common] [debug] [udm_ueau]Result For F1-Alg OPC
+2026-12-07T01:32:01.546606802Z 63 bf a5 0e e6 52 33 65 ff 14 c1 f4 5f 88 73 7d 
+2026-12-07T01:32:01.546609730Z [2026-12-07 02:32:01.546] [common] [debug] [udm_ueau]Result For F1-Alg AMF
+2026-12-07T01:32:01.546612713Z 80 00 
+2026-12-07T01:32:01.546615788Z [2026-12-07 02:32:01.546] [common] [debug] [udm_ueau]Result For F1-Alg SQN: 
+2026-12-07T01:32:01.546624150Z 00 00 00 00 00 20 
+2026-12-07T01:32:01.546627153Z [2026-12-07 02:32:01.546] [udm_ueau] [info] Current SQN 000000000040
+2026-12-07T01:32:01.547065912Z 19 e6 bc 55 10 ba 75 d4 e5 9d 6a f5 1e 6f 3d cc 
+2026-12-07T01:32:01.547093015Z c6 bf 25 1a b9 f0 7a 49 c7 b0 13 d5 ff 38 ed 8 
+2026-12-07T01:32:01.547096153Z 19 e6 bc 55 10 ba 75 d4 e5 9d 6a f5 1e 6f 3d cc 
+2026-12-07T01:32:01.547098666Z 5a 14 41 e0 0 6a ba 51 5b 1b 77 2f 46 a2 2d 11 
+2026-12-07T01:32:01.547101070Z 11 2f 89 56 35 57 15 64 31 c3 1b 67 52 7c 26 d9 
+2026-12-07T01:32:01.547103513Z 24 12 26 63 5f 8f 79 2c 25 1d 10 ac 19 47 ee 69 
+2026-12-07T01:32:01.547105915Z [2026-12-07 02:32:01.547] [common] [debug] [udm_ueau]XRES*(new)
+2026-12-07T01:32:01.547115207Z 64 95 34 e1 ca 8f fa 72 88 2d 5e 75 ba b1 d1 0b 0e 54 c2 05 62 a2 32 00 89 86 b9 ba b3 cb 21 20 
+2026-12-07T01:32:01.547117398Z [2026-12-07 02:32:01.547] [udm_ueau] [debug] derive_kausf ...
+2026-12-07T01:32:01.547119303Z [2026-12-07 02:32:01.547] [common] [debug] [udm_ueau]derive_kausf key
+2026-12-07T01:32:01.547121188Z 5a f2 96 df b4 89 d7 f3 c0 ba 4e cb e7 86 7c da d0 f9 1a 7f 37 57 e6 c1 f3 f4 69 f7 11 69 e2 c4 
+2026-12-07T01:32:01.547123078Z [2026-12-07 02:32:01.547] [common] [debug] [udm_ueau]derive_kausf kausf
+2026-12-07T01:32:01.547126114Z dd 10 f0 a7 dc d5 74 99 34 b9 ec 74 fe 05 93 8c 77 ae 77 1e 84 71 60 ce 33 e8 f8 61 fd 5a 89 9e 
+2026-12-07T01:32:01.547128089Z [2026-12-07 02:32:01.547] [udm_ueau] [info] New SQN (for next round) = 000000000060
+2026-12-07T01:32:01.547256225Z [2026-12-07 02:32:01.547] [udm_ueau] [debug] Remote URI: http://udr.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudr-dr/v1/subscription-data/imsi-999100000000031/authentication-data/authentication-subscription
+2026-12-07T01:32:01.547263078Z [2026-12-07 02:32:01.547] [udm_ueau] [info] Update UDR with PATCH message, body:  [{"from":"","op":"replace","path":"","value":"{\"lastIndexes\":{\"ausf\":0},\"sqn\":\"000000000060\",\"sqnScheme\":\"NON_TIME_BASED\"}"}]
+2026-12-07T01:32:01.547266875Z [2026-12-07 02:32:01.547] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:01.552566998Z [2026-12-07 02:32:01.552] [udm_ueau] [info] Send 200 OK response to AUSF
+2026-12-07T01:32:01.552576141Z [2026-12-07 02:32:01.552] [udm_ueau] [info] AuthInfoResult {"authType":"5G_AKA","authenticationVector":{"autn":"71c3e603a6548000a0fb5d6df4af8496","avType":"5G_HE_AKA","kausf":"dd10f0a7dcd5749934b9ec74fe05938c77ae771e847160ce33e8f861fd5a899e","rand":"76532d3beba741d6698ace2d45851dea","xresStar":"0e54c20562a232008986b9bab3cb2120"},"supi":"imsi-999100000000031"}
+2026-12-07T01:32:01.552593320Z [2026-12-07 02:32:01.552] [udm_ueau] [info] Send response to AUSF
+2026-12-07T01:32:01.552645650Z [2026-12-07 02:32:01.552] [udm_ueau] [info] Update sqn in Database
+2026-12-07T01:32:01.558786078Z [2026-12-07 02:32:01.558] [udm_ueau] [info] Handle Authentication Confirmation
+2026-12-07T01:32:01.558827863Z [2026-12-07 02:32:01.558] [udm_ueau] [debug] Remote URI: http://udr.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudr-dr/v1/subscription-data/imsi-999100000000031/authentication-data/authentication-subscription
+2026-12-07T01:32:01.558831819Z [2026-12-07 02:32:01.558] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:01.560545943Z [2026-12-07 02:32:01.560] [udm_ueau] [debug] Remote URI:http://udr.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudr-dr/v1/subscription-data/imsi-999100000000031/authentication-data/authentication-status
+2026-12-07T01:32:01.560569849Z [2026-12-07 02:32:01.560] [udm_ueau] [debug] Request body = {"authRemovalInd":false,"authType":"5G_AKA","nfInstanceId":"f164d631-263d-4eb6-83a9-edf67225f126","servingNetworkName":"5G:mnc020.mcc999.3gppnetwork.org","success":true,"timeStamp":"2026-12-07T01:32:01Z"}
+2026-12-07T01:32:01.560573924Z [2026-12-07 02:32:01.560] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:01.565575304Z [2026-12-07 02:32:01.565] [udm_ueau] [debug] authEventId=7
+2026-12-07T01:32:01.565594341Z [2026-12-07 02:32:01.565] [udm_ueau] [info] Send 201 Created response to AUSF
+2026-12-07T01:32:01.565597235Z [2026-12-07 02:32:01.565] [udm_ueau] [info] Send response to AUSF
+2026-12-07T01:32:01.576692031Z [2026-12-07 02:32:01.576] [udm_server] [debug] QueryString: plmn-id={"mcc":"999","mnc":"20"}
+2026-12-07T01:32:01.577018233Z [2026-12-07 02:32:01.576] [udm_sdm] [debug] Handle Slice Selection Subscription Data Retrieval request
+2026-12-07T01:32:01.577142739Z [2026-12-07 02:32:01.577] [udm_sdm] [debug] Remote URI: http://udr.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudr-dr/v1/subscription-data/imsi-999100000000031/99920/provisioned-data/am-data
+2026-12-07T01:32:01.577149948Z [2026-12-07 02:32:01.577] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:01.581873545Z [2026-12-07 02:32:01.581] [udm_sdm] [debug] HTTP response code 200
+2026-12-07T01:32:01.581884479Z [2026-12-07 02:32:01.581] [udm_sdm] [debug] Response from UDR: {"nssai":{"defaultSingleNssais":[{"sd":"000001","sst":1},{"sd":"00007b","sst":222}]}}
+2026-12-07T01:32:01.581890801Z [2026-12-07 02:32:01.581] [udm_sdm] [debug] Slice Selection Subscription Data from UDR: {"defaultSingleNssais":[{"sd":"000001","sst":1},{"sd":"00007b","sst":222}]}
+2026-12-07T01:32:01.798215776Z [2026-12-07 02:32:01.798] [udm_server] [debug] QueryString: plmn-id={"mcc":"999","mnc":"20"}
+2026-12-07T01:32:01.798729383Z [2026-12-07 02:32:01.798] [udm_sdm] [debug] Remote URI: http://udr.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudr-dr/v1/subscription-data/imsi-999100000000031/99920/provisioned-data/smf-selection-subscription-data
+2026-12-07T01:32:01.798738301Z [2026-12-07 02:32:01.798] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:01.801218651Z [2026-12-07 02:32:01.801] [udm_sdm] [debug] subscription-data: GET Response: {"subscribedSnssaiInfos":{"222-00007B":{"dnnInfos":[{"defaultDnnIndicator":true,"dnn":"oai","lboRoamingAllowed":false}]}}}
+2026-12-07T01:32:01.801270952Z [2026-12-07 02:32:01.801] [udm_sdm] [debug] HTTP response code 200
+2026-12-07T01:32:01.817424049Z [2026-12-07 02:32:01.817] [udm_server] [debug] QueryString: single-nssai={"sst":222,"sd":"00007b"}&dnn=oai&plmn-id={"mcc":"999","mnc":"20"}
+2026-12-07T01:32:01.817743872Z [2026-12-07 02:32:01.817] [udm_sdm] [debug] Remote URI: http://udr.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudr-dr/v1/subscription-data/imsi-999100000000031/99920/provisioned-data/sm-data?single-nssai={"sst":222,"sd":"00007b"}&dnn=oai
+2026-12-07T01:32:01.817750714Z [2026-12-07 02:32:01.817] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:01.820617654Z [2026-12-07 02:32:01.820] [udm_sdm] [debug] HTTP response code 200
+2026-12-07T01:32:01.820628971Z [2026-12-07 02:32:01.820] [udm_sdm] [debug] Response: [{"dnnConfigurations":{"oai":{"5gQosProfile":{"5qi":6,"arp":{"preemptCap":"NOT_PREEMPT","preemptVuln":"NOT_PREEMPTABLE","priorityLevel":1},"priorityLevel":1},"pduSessionTypes":{"defaultSessionType":"IPV4"},"sessionAmbr":{"downlink":"100Mbps","uplink":"100Mbps"},"sscModes":{"defaultSscMode":"SSC_MODE_1"}}},"singleNssai":{"sd":"00007b","sst":222}}]
+2026-12-07T01:32:01.827395410Z [2026-12-07 02:32:01.827] [udm_uecm] [debug] Remote URI:http://udr.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudr-dr/v1/subscription-data/imsi-999100000000031/context-data/sdm-subscriptions
+2026-12-07T01:32:01.827413462Z [2026-12-07 02:32:01.827] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:01.833050857Z [2026-12-07 02:32:01.832] [udm_uecm] [debug] HTTP Response:{"callbackReference":"192.168.73.138:8080/nsmf-callback/v1imsi-999100000000031/sdm-notification","dnn":"oai","monitoredResourceUris":["http://udm.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudm-sdm/v1/imsi-999100000000031/sm-data"],"nfInstanceId":"f6ad2ef2-cb0b-45d5-b783-f4019f4de2eb","plmnId":{"mcc":"999","mnc":"20"},"singleNssai":{"sd":"00007b","sst":222},"subscriptionId":"1"}
+2026-12-07T01:32:01.833065697Z [2026-12-07 02:32:01.833] [udm_uecm] [debug] HTTP response code 201
+2026-12-07T01:32:03.191412797Z [2026-12-07 02:32:03.191] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:32:03.191472287Z [2026-12-07 02:32:03.191] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:13.201402217Z [2026-12-07 02:32:13.201] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:32:13.201426539Z [2026-12-07 02:32:13.201] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:18.544713075Z [2026-12-07 02:32:18.544] [udm_ueau] [info] Handle generate_auth_data()
+2026-12-07T01:32:18.544728029Z [2026-12-07 02:32:18.544] [udm_ueau] [info] Handle Generate Auth Data Request
+2026-12-07T01:32:18.544730462Z [2026-12-07 02:32:18.544] [udm_ueau] [debug] 5GS mobile identity type: SUPI
+2026-12-07T01:32:18.545019546Z [2026-12-07 02:32:18.544] [udm_ueau] [debug] SUPI imsi-999100000000031, SNN 5G:mnc020.mcc999.3gppnetwork.org, PLMN Id (MCC 999, MNC 020)
+2026-12-07T01:32:18.545158033Z [2026-12-07 02:32:18.545] [udm_ueau] [debug] Remote URI: http://udr.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudr-dr/v1/subscription-data/imsi-999100000000031/authentication-data/authentication-subscription
+2026-12-07T01:32:18.545164417Z [2026-12-07 02:32:18.545] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:18.546685589Z [2026-12-07 02:32:18.546] [common] [debug] [udm_ueau]Result For F1-Alg Key
+2026-12-07T01:32:18.546696023Z 0c 0a 34 60 1d 4f 07 67 73 03 65 2c 04 62 53 5b 
+2026-12-07T01:32:18.546698689Z [2026-12-07 02:32:18.546] [common] [debug] [udm_ueau]Result For F1-Alg OPC
+2026-12-07T01:32:18.546701038Z 63 bf a5 0e e6 52 33 65 ff 14 c1 f4 5f 88 73 7d 
+2026-12-07T01:32:18.546703316Z [2026-12-07 02:32:18.546] [common] [debug] [udm_ueau]Result For F1-Alg AMF
+2026-12-07T01:32:18.546705713Z 80 00 
+2026-12-07T01:32:18.546707910Z [2026-12-07 02:32:18.546] [common] [debug] [udm_ueau]Result For F1-Alg SQN: 
+2026-12-07T01:32:18.546710212Z 00 00 00 00 00 60 
+2026-12-07T01:32:18.546712396Z [2026-12-07 02:32:18.546] [udm_ueau] [info] Current SQN 000000000080
+2026-12-07T01:32:18.547176813Z 6c c 1b e9 41 c7 f4 c6 54 8d 90 3d 79 f3 da 93 
+2026-12-07T01:32:18.547187226Z cb e2 83 db 1a d5 c7 1b 86 81 a8 aa fb 3b e3 27 
+2026-12-07T01:32:18.547189669Z 6c c 1b e9 41 c7 f4 c6 54 8d 90 3d 79 f3 da 93 
+2026-12-07T01:32:18.547212236Z 57 49 e7 21 a3 8f 7 3 1a 2a cc 50 42 61 23 3e 
+2026-12-07T01:32:18.547214151Z b2 ca 34 4 74 66 ae 1b 35 0 15 48 5f 21 80 18 
+2026-12-07T01:32:18.547215766Z 65 23 9d 1c 5b 4c 77 3 28 40 b6 6d ba a2 53 3b 
+2026-12-07T01:32:18.547236424Z [2026-12-07 02:32:18.547] [common] [debug] [udm_ueau]XRES*(new)
+2026-12-07T01:32:18.547238293Z 14 8b 4c 8e 79 8e cc 61 cb ed c0 1a fd 36 f4 0d 23 11 4e b1 59 bb af 90 d4 f6 b5 ea 91 d8 f4 2f 
+2026-12-07T01:32:18.547240174Z [2026-12-07 02:32:18.547] [udm_ueau] [debug] derive_kausf ...
+2026-12-07T01:32:18.547242010Z [2026-12-07 02:32:18.547] [common] [debug] [udm_ueau]derive_kausf key
+2026-12-07T01:32:18.547243856Z f3 50 94 cc a0 cd 7f 51 d8 96 d6 d4 e9 1d 46 23 40 f9 f5 43 fe ad 43 18 00 b9 97 d1 82 37 56 83 
+2026-12-07T01:32:18.547245738Z [2026-12-07 02:32:18.547] [common] [debug] [udm_ueau]derive_kausf kausf
+2026-12-07T01:32:18.547247534Z d9 18 19 d2 e3 a7 93 e7 4a b9 62 d9 a6 b2 1c 99 ec d7 0c 53 8d 75 5f de c0 7f 30 97 7b 25 53 e3 
+2026-12-07T01:32:18.547249439Z [2026-12-07 02:32:18.547] [udm_ueau] [info] New SQN (for next round) = 0000000000a0
+2026-12-07T01:32:18.547276103Z [2026-12-07 02:32:18.547] [udm_ueau] [debug] Remote URI: http://udr.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudr-dr/v1/subscription-data/imsi-999100000000031/authentication-data/authentication-subscription
+2026-12-07T01:32:18.547283330Z [2026-12-07 02:32:18.547] [udm_ueau] [info] Update UDR with PATCH message, body:  [{"from":"","op":"replace","path":"","value":"{\"lastIndexes\":{\"ausf\":0},\"sqn\":\"0000000000a0\",\"sqnScheme\":\"NON_TIME_BASED\"}"}]
+2026-12-07T01:32:18.547287797Z [2026-12-07 02:32:18.547] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:18.557530308Z [2026-12-07 02:32:18.557] [udm_ueau] [info] Send 200 OK response to AUSF
+2026-12-07T01:32:18.557573801Z [2026-12-07 02:32:18.557] [udm_ueau] [info] AuthInfoResult {"authType":"5G_AKA","authenticationVector":{"autn":"bd584bb276338000bf0c1f1ce80dbc92","avType":"5G_HE_AKA","kausf":"d91819d2e3a793e74ab962d9a6b21c99ecd70c538d755fdec07f30977b2553e3","rand":"03b98a87badac0c4d89a34e52219fab5","xresStar":"23114eb159bbaf90d4f6b5ea91d8f42f"},"supi":"imsi-999100000000031"}
+2026-12-07T01:32:18.557577805Z [2026-12-07 02:32:18.557] [udm_ueau] [info] Send response to AUSF
+2026-12-07T01:32:18.557579717Z [2026-12-07 02:32:18.557] [udm_ueau] [info] Update sqn in Database
+2026-12-07T01:32:18.563139049Z [2026-12-07 02:32:18.562] [udm_ueau] [info] Handle Authentication Confirmation
+2026-12-07T01:32:18.563151177Z [2026-12-07 02:32:18.563] [udm_ueau] [debug] Remote URI: http://udr.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudr-dr/v1/subscription-data/imsi-999100000000031/authentication-data/authentication-subscription
+2026-12-07T01:32:18.563153771Z [2026-12-07 02:32:18.563] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:18.564603367Z [2026-12-07 02:32:18.564] [udm_ueau] [debug] Remote URI:http://udr.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudr-dr/v1/subscription-data/imsi-999100000000031/authentication-data/authentication-status
+2026-12-07T01:32:18.564616779Z [2026-12-07 02:32:18.564] [udm_ueau] [debug] Request body = {"authRemovalInd":false,"authType":"5G_AKA","nfInstanceId":"f164d631-263d-4eb6-83a9-edf67225f126","servingNetworkName":"5G:mnc020.mcc999.3gppnetwork.org","success":true,"timeStamp":"2026-12-07T01:32:18Z"}
+2026-12-07T01:32:18.564633789Z [2026-12-07 02:32:18.564] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:18.569195775Z [2026-12-07 02:32:18.569] [udm_ueau] [debug] authEventId=7
+2026-12-07T01:32:18.569209107Z [2026-12-07 02:32:18.569] [udm_ueau] [info] Send 201 Created response to AUSF
+2026-12-07T01:32:18.569212087Z [2026-12-07 02:32:18.569] [udm_ueau] [info] Send response to AUSF
+2026-12-07T01:32:18.580231175Z [2026-12-07 02:32:18.580] [udm_server] [debug] QueryString: plmn-id={"mcc":"999","mnc":"20"}
+2026-12-07T01:32:18.580262924Z [2026-12-07 02:32:18.580] [udm_sdm] [debug] Handle Slice Selection Subscription Data Retrieval request
+2026-12-07T01:32:18.580296426Z [2026-12-07 02:32:18.580] [udm_sdm] [debug] Remote URI: http://udr.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudr-dr/v1/subscription-data/imsi-999100000000031/99920/provisioned-data/am-data
+2026-12-07T01:32:18.580301799Z [2026-12-07 02:32:18.580] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:18.581737312Z [2026-12-07 02:32:18.581] [udm_sdm] [debug] HTTP response code 200
+2026-12-07T01:32:18.581748527Z [2026-12-07 02:32:18.581] [udm_sdm] [debug] Response from UDR: {"nssai":{"defaultSingleNssais":[{"sd":"000001","sst":1},{"sd":"00007b","sst":222}]}}
+2026-12-07T01:32:18.581752457Z [2026-12-07 02:32:18.581] [udm_sdm] [debug] Slice Selection Subscription Data from UDR: {"defaultSingleNssais":[{"sd":"000001","sst":1},{"sd":"00007b","sst":222}]}
+2026-12-07T01:32:18.799593189Z [2026-12-07 02:32:18.799] [udm_server] [debug] QueryString: plmn-id={"mcc":"999","mnc":"20"}
+2026-12-07T01:32:18.799734722Z [2026-12-07 02:32:18.799] [udm_sdm] [debug] Remote URI: http://udr.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudr-dr/v1/subscription-data/imsi-999100000000031/99920/provisioned-data/smf-selection-subscription-data
+2026-12-07T01:32:18.799742688Z [2026-12-07 02:32:18.799] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:18.801510799Z [2026-12-07 02:32:18.801] [udm_sdm] [debug] subscription-data: GET Response: {"subscribedSnssaiInfos":{"222-00007B":{"dnnInfos":[{"defaultDnnIndicator":true,"dnn":"oai","lboRoamingAllowed":false}]}}}
+2026-12-07T01:32:18.801522829Z [2026-12-07 02:32:18.801] [udm_sdm] [debug] HTTP response code 200
+2026-12-07T01:32:18.816143246Z [2026-12-07 02:32:18.816] [udm_server] [debug] QueryString: single-nssai={"sst":222,"sd":"00007b"}&dnn=oai&plmn-id={"mcc":"999","mnc":"20"}
+2026-12-07T01:32:18.816236751Z [2026-12-07 02:32:18.816] [udm_sdm] [debug] Remote URI: http://udr.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudr-dr/v1/subscription-data/imsi-999100000000031/99920/provisioned-data/sm-data?single-nssai={"sst":222,"sd":"00007b"}&dnn=oai
+2026-12-07T01:32:18.816242321Z [2026-12-07 02:32:18.816] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:18.818232938Z [2026-12-07 02:32:18.818] [udm_sdm] [debug] HTTP response code 200
+2026-12-07T01:32:18.818264654Z [2026-12-07 02:32:18.818] [udm_sdm] [debug] Response: [{"dnnConfigurations":{"oai":{"5gQosProfile":{"5qi":6,"arp":{"preemptCap":"NOT_PREEMPT","preemptVuln":"NOT_PREEMPTABLE","priorityLevel":1},"priorityLevel":1},"pduSessionTypes":{"defaultSessionType":"IPV4"},"sessionAmbr":{"downlink":"100Mbps","uplink":"100Mbps"},"sscModes":{"defaultSscMode":"SSC_MODE_1"}}},"singleNssai":{"sd":"00007b","sst":222}}]
+2026-12-07T01:32:18.820209339Z [2026-12-07 02:32:18.820] [udm_uecm] [debug] Remote URI:http://udr.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudr-dr/v1/subscription-data/imsi-999100000000031/context-data/sdm-subscriptions
+2026-12-07T01:32:18.820223665Z [2026-12-07 02:32:18.820] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:18.829876426Z [2026-12-07 02:32:18.829] [udm_uecm] [debug] HTTP Response:{"callbackReference":"192.168.73.138:8080/nsmf-callback/v1imsi-999100000000031/sdm-notification","dnn":"oai","monitoredResourceUris":["http://udm.5gc.mnc10.mcc999.3gppnetwork.org:8080/nudm-sdm/v1/imsi-999100000000031/sm-data"],"nfInstanceId":"f6ad2ef2-cb0b-45d5-b783-f4019f4de2eb","plmnId":{"mcc":"999","mnc":"20"},"singleNssai":{"sd":"00007b","sst":222},"subscriptionId":"2"}
+2026-12-07T01:32:18.829891083Z [2026-12-07 02:32:18.829] [udm_uecm] [debug] HTTP response code 201
+2026-12-07T01:32:23.206308266Z [2026-12-07 02:32:23.206] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:32:23.206335528Z [2026-12-07 02:32:23.206] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:33.209007610Z [2026-12-07 02:32:33.208] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:32:33.209030458Z [2026-12-07 02:32:33.208] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:43.218988273Z [2026-12-07 02:32:43.218] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:32:43.219174362Z [2026-12-07 02:32:43.219] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:32:53.233067431Z [2026-12-07 02:32:53.232] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:32:53.233092919Z [2026-12-07 02:32:53.233] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:03.237042331Z [2026-12-07 02:33:03.236] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:33:03.237185850Z [2026-12-07 02:33:03.237] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:13.242376206Z [2026-12-07 02:33:13.242] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:33:13.242465006Z [2026-12-07 02:33:13.242] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:23.255376657Z [2026-12-07 02:33:23.255] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:33:23.255402105Z [2026-12-07 02:33:23.255] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:33.258348223Z [2026-12-07 02:33:33.258] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:33:33.258398965Z [2026-12-07 02:33:33.258] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:43.260442211Z [2026-12-07 02:33:43.260] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:33:43.260469861Z [2026-12-07 02:33:43.260] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:33:53.266012913Z [2026-12-07 02:33:53.265] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:33:53.266170760Z [2026-12-07 02:33:53.266] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:03.272307300Z [2026-12-07 02:34:03.272] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:34:03.272347371Z [2026-12-07 02:34:03.272] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:13.274040758Z [2026-12-07 02:34:13.273] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:34:13.274237743Z [2026-12-07 02:34:13.274] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:23.283072666Z [2026-12-07 02:34:23.282] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:34:23.283090929Z [2026-12-07 02:34:23.282] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:33.285394055Z [2026-12-07 02:34:33.285] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:34:33.285440508Z [2026-12-07 02:34:33.285] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:43.286457848Z [2026-12-07 02:34:43.286] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:34:43.286501151Z [2026-12-07 02:34:43.286] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:34:53.291118444Z [2026-12-07 02:34:53.290] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:34:53.291166456Z [2026-12-07 02:34:53.291] [udm_client] [debug] Send a simple HTTP request
+2026-12-07T01:35:03.306062702Z [2026-12-07 02:35:03.305] [udm_nrf] [info] Sending NF heartbeat request
+2026-12-07T01:35:03.306201521Z [2026-12-07 02:35:03.306] [udm_client] [debug] Send a simple HTTP request

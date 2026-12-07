@@ -1,0 +1,898 @@
+2026-12-07T01:26:52.737927618Z Trying to read .yaml configuration file: /openair-smf/etc/config.yaml
+2026-12-07T01:26:52.737968149Z LTTNG Tracing disabled at build-time!
+2026-12-07T01:26:52.737973477Z [2026-12-07 02:26:52.735] [smf_app] [start] Options parsed
+2026-12-07T01:26:52.741466621Z [2026-12-07 02:26:52.740] [config ] [info] Reading NF configuration from /openair-smf/etc/config.yaml
+2026-12-07T01:26:52.766931876Z [2026-12-07 02:26:52.766] [config ] [debug] Unknown NF upf in configuration. Ignored
+2026-12-07T01:26:52.766957597Z [2026-12-07 02:26:52.766] [config ] [debug] Unknown NF udr in configuration. Ignored
+2026-12-07T01:26:52.766961850Z [2026-12-07 02:26:52.766] [config ] [debug] Unknown NF ausf in configuration. Ignored
+2026-12-07T01:26:52.766965249Z [2026-12-07 02:26:52.766] [config ] [debug] Unknown NF sepp in configuration. Ignored
+2026-12-07T01:26:52.776611891Z [2026-12-07 02:26:52.776] [config ] [warning] UDM NRF discovery not supported. Using the provided values
+2026-12-07T01:26:52.776639136Z [2026-12-07 02:26:52.776] [config ] [debug] Validating configuration of log_level
+2026-12-07T01:26:52.779051837Z [2026-12-07 02:26:52.777] [config ] [debug] Validating configuration of register_nf
+2026-12-07T01:26:52.779662081Z [2026-12-07 02:26:52.777] [config ] [debug] Validating configuration of http_version
+2026-12-07T01:26:52.779671468Z [2026-12-07 02:26:52.777] [config ] [debug] Validating configuration of http_request_timeout
+2026-12-07T01:26:52.779676005Z [2026-12-07 02:26:52.777] [config ] [debug] Validating configuration of nrf
+2026-12-07T01:26:52.779712871Z [2026-12-07 02:26:52.779] [config ] [debug] Validating configuration of pcf
+2026-12-07T01:26:52.779724276Z [2026-12-07 02:26:52.779] [config ] [debug] Validating configuration of udm
+2026-12-07T01:26:52.782219148Z [2026-12-07 02:26:52.782] [config ] [debug] Validating configuration of amf
+2026-12-07T01:26:52.782249117Z [2026-12-07 02:26:52.782] [config ] [debug] Validating configuration of SMF Config
+2026-12-07T01:26:52.788326331Z [2026-12-07 02:26:52.788] [config ] [debug] Validating configuration of DNN
+2026-12-07T01:26:52.789956573Z [2026-12-07 02:26:52.789] [config ] [debug] Validating configuration of DNN
+2026-12-07T01:26:52.790936631Z [2026-12-07 02:26:52.790] [config ] [debug] Validating configuration of DNN
+2026-12-07T01:26:52.792216362Z [2026-12-07 02:26:52.792] [config ] [debug] Validating configuration of DNN
+2026-12-07T01:26:52.793565896Z [2026-12-07 02:26:52.793] [config ] [warning] The IPv6 prefix / length  is not valid
+2026-12-07T01:26:52.793587673Z [2026-12-07 02:26:52.793] [config ] [debug] Validating configuration of database
+2026-12-07T01:26:52.793592498Z [2026-12-07 02:26:52.793] [config ] [debug] DNN oai: -- First UE IPv4: 12.2.1.130 -- Last UE IPv4: 12.2.1.254
+2026-12-07T01:26:52.793596652Z [2026-12-07 02:26:52.793] [config ] [debug] DNN oai.ipv4: -- First UE IPv4: 12.1.1.66 -- Last UE IPv4: 12.1.1.126
+2026-12-07T01:26:52.793600673Z [2026-12-07 02:26:52.793] [config ] [debug] DNN default: -- First UE IPv4: 12.1.1.2 -- Last UE IPv4: 12.1.1.62
+2026-12-07T01:26:52.793615132Z [2026-12-07 02:26:52.793] [config ] [debug] DNN ims: -- First UE IPv4: 14.1.1.2 -- Last UE IPv4: 14.1.1.254
+2026-12-07T01:26:52.808157935Z [2026-12-07 02:26:52.808] [config ] [info] ==== OPENAIRINTERFACE smf vBranch: lbo-roaming-support Abrev. Hash: b7f0f117 Date: Sun Dec 6 14:35:09 2026 +0100 ====
+2026-12-07T01:26:52.808181184Z [2026-12-07 02:26:52.808] [config ] [info] Basic Configuration:
+2026-12-07T01:26:52.808186194Z [2026-12-07 02:26:52.808] [config ] [info]   - log_level..................................: debug
+2026-12-07T01:26:52.808190425Z [2026-12-07 02:26:52.808] [config ] [info]   - register_nf................................: Yes
+2026-12-07T01:26:52.808194251Z [2026-12-07 02:26:52.808] [config ] [info]   - http_version...............................: 2
+2026-12-07T01:26:52.808198130Z [2026-12-07 02:26:52.808] [config ] [info]   TLS:
+2026-12-07T01:26:52.808201836Z [2026-12-07 02:26:52.808] [config ] [info]     - Enable TLS.................................: No
+2026-12-07T01:26:52.808205723Z [2026-12-07 02:26:52.808] [config ] [info]   - HTTP Request Timeout.......................: 3000 (ms)
+2026-12-07T01:26:52.808209693Z [2026-12-07 02:26:52.808] [config ] [info] SMF Config:
+2026-12-07T01:26:52.808213613Z [2026-12-07 02:26:52.808] [config ] [info]   - host.......................................: smf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:26:52.808218015Z [2026-12-07 02:26:52.808] [config ] [info]   - sbi
+2026-12-07T01:26:52.808220769Z [2026-12-07 02:26:52.808] [config ] [info]     + URL......................................: smf.5gc.mnc10.mcc999.3gppnetwork.org:8080
+2026-12-07T01:26:52.808224093Z [2026-12-07 02:26:52.808] [config ] [info]     + API Version..............................: v1
+2026-12-07T01:26:52.808227250Z [2026-12-07 02:26:52.808] [config ] [info]     + IPv4 Address ............................: 192.168.73.138
+2026-12-07T01:26:52.808230406Z [2026-12-07 02:26:52.808] [config ] [info]   - n4
+2026-12-07T01:26:52.808233870Z [2026-12-07 02:26:52.808] [config ] [info]     + Port.....................................: 8805
+2026-12-07T01:26:52.808237212Z [2026-12-07 02:26:52.808] [config ] [info]     + IPv4 Address ............................: 192.168.73.138
+2026-12-07T01:26:52.808240645Z [2026-12-07 02:26:52.808] [config ] [info]     + MTU......................................: 1500
+2026-12-07T01:26:52.808243750Z [2026-12-07 02:26:52.808] [config ] [info]     + Interface name: .........................: eth0
+2026-12-07T01:26:52.808246847Z [2026-12-07 02:26:52.808] [config ] [info]   supported_features:
+2026-12-07T01:26:52.808250149Z [2026-12-07 02:26:52.808] [config ] [info]     + use_local_subscription_info..............: No
+2026-12-07T01:26:52.808253338Z [2026-12-07 02:26:52.808] [config ] [info]     + use_local_pcc_rules......................: Yes
+2026-12-07T01:26:52.808257619Z [2026-12-07 02:26:52.808] [config ] [info]     + use_external_nssf........................: No
+2026-12-07T01:26:52.808263243Z [2026-12-07 02:26:52.808] [config ] [info]   - ue_mtu.....................................: 1500
+2026-12-07T01:26:52.808272970Z [2026-12-07 02:26:52.808] [config ] [info]   - p-cscf_ipv4................................: 127.0.0.1
+2026-12-07T01:26:52.808276697Z [2026-12-07 02:26:52.808] [config ] [info]   - p-cscf_ipv6................................: fe80::7915:f408:1787:db8b
+2026-12-07T01:26:52.808280172Z [2026-12-07 02:26:52.808] [config ] [info]   - ngap_config
+2026-12-07T01:26:52.808282856Z [2026-12-07 02:26:52.808] [config ] [info]     + send_default_qos_characteristics...........: No
+2026-12-07T01:26:52.808284820Z [2026-12-07 02:26:52.808] [config ] [info]   UPF List:
+2026-12-07T01:26:52.808286685Z [2026-12-07 02:26:52.808] [config ] [info]     + upf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:26:52.808288592Z [2026-12-07 02:26:52.808] [config ] [info]       + host...................................: upf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:26:52.808290625Z [2026-12-07 02:26:52.808] [config ] [info]       + port...................................: 8805
+2026-12-07T01:26:52.808292513Z [2026-12-07 02:26:52.808] [config ] [info]       + enable_usage_reporting.................: No
+2026-12-07T01:26:52.808294410Z [2026-12-07 02:26:52.808] [config ] [info]       + enable_qers............................: Yes
+2026-12-07T01:26:52.808296314Z [2026-12-07 02:26:52.808] [config ] [info]       + enable_upf_wo_nf_discovery.............: No
+2026-12-07T01:26:52.808298339Z [2026-12-07 02:26:52.808] [config ] [info]       + enable_dl_pdr_in_session_establishment.: No
+2026-12-07T01:26:52.808300233Z [2026-12-07 02:26:52.808] [config ] [info]   + smf_info:
+2026-12-07T01:26:52.808302055Z [2026-12-07 02:26:52.808] [config ] [info]     - snssai_smf_info_item:
+2026-12-07T01:26:52.808303929Z [2026-12-07 02:26:52.808] [config ] [info]       + snssai:
+2026-12-07T01:26:52.808305828Z [2026-12-07 02:26:52.808] [config ] [info]         - sst..................................: 1
+2026-12-07T01:26:52.808307725Z [2026-12-07 02:26:52.808] [config ] [info]         - sd...................................: ffffff
+2026-12-07T01:26:52.808309634Z [2026-12-07 02:26:52.808] [config ] [info]       + dnns:
+2026-12-07T01:26:52.808311458Z [2026-12-07 02:26:52.808] [config ] [info]         - dnn..................................: oai
+2026-12-07T01:26:52.808313336Z [2026-12-07 02:26:52.808] [config ] [info]     - snssai_smf_info_item:
+2026-12-07T01:26:52.808315202Z [2026-12-07 02:26:52.808] [config ] [info]       + snssai:
+2026-12-07T01:26:52.808317509Z [2026-12-07 02:26:52.808] [config ] [info]         - sst..................................: 1
+2026-12-07T01:26:52.808319412Z [2026-12-07 02:26:52.808] [config ] [info]         - sd...................................: 000001
+2026-12-07T01:26:52.808321390Z [2026-12-07 02:26:52.808] [config ] [info]       + dnns:
+2026-12-07T01:26:52.808323246Z [2026-12-07 02:26:52.808] [config ] [info]         - dnn..................................: oai.ipv4
+2026-12-07T01:26:52.808325220Z [2026-12-07 02:26:52.808] [config ] [info]     - snssai_smf_info_item:
+2026-12-07T01:26:52.808327086Z [2026-12-07 02:26:52.808] [config ] [info]       + snssai:
+2026-12-07T01:26:52.808407494Z [2026-12-07 02:26:52.808] [config ] [info]         - sst..................................: 222
+2026-12-07T01:26:52.808414375Z [2026-12-07 02:26:52.808] [config ] [info]         - sd...................................: 00007b
+2026-12-07T01:26:52.808416470Z [2026-12-07 02:26:52.808] [config ] [info]       + dnns:
+2026-12-07T01:26:52.808418350Z [2026-12-07 02:26:52.808] [config ] [info]         - dnn..................................: default
+2026-12-07T01:26:52.808420225Z [2026-12-07 02:26:52.808] [config ] [info]         - dnn..................................: oai
+2026-12-07T01:26:52.808422090Z [2026-12-07 02:26:52.808] [config ] [info] Peer NF Configuration:
+2026-12-07T01:26:52.808423914Z [2026-12-07 02:26:52.808] [config ] [info]   nrf:
+2026-12-07T01:26:52.808425714Z [2026-12-07 02:26:52.808] [config ] [info]     - host.....................................: nrf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:26:52.808427642Z [2026-12-07 02:26:52.808] [config ] [info]     - sbi
+2026-12-07T01:26:52.808429444Z [2026-12-07 02:26:52.808] [config ] [info]       + URL....................................: nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080
+2026-12-07T01:26:52.808431380Z [2026-12-07 02:26:52.808] [config ] [info]       + API Version............................: v1
+2026-12-07T01:26:52.808433315Z [2026-12-07 02:26:52.808] [config ] [info]   udm:
+2026-12-07T01:26:52.808435118Z [2026-12-07 02:26:52.808] [config ] [info]     - host.....................................: udm.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:26:52.808437045Z [2026-12-07 02:26:52.808] [config ] [info]     - sbi
+2026-12-07T01:26:52.808438842Z [2026-12-07 02:26:52.808] [config ] [info]       + URL....................................: udm.5gc.mnc10.mcc999.3gppnetwork.org:8080
+2026-12-07T01:26:52.808440780Z [2026-12-07 02:26:52.808] [config ] [info]       + API Version............................: v1
+2026-12-07T01:26:52.808442640Z [2026-12-07 02:26:52.808] [config ] [info] DNNs:
+2026-12-07T01:26:52.808444436Z [2026-12-07 02:26:52.808] [config ] [info] - DNN:
+2026-12-07T01:26:52.808446255Z [2026-12-07 02:26:52.808] [config ] [info]     + DNN......................................: oai
+2026-12-07T01:26:52.808448170Z [2026-12-07 02:26:52.808] [config ] [info]     + PDU session type.........................: IPV4
+2026-12-07T01:26:52.808450066Z [2026-12-07 02:26:52.808] [config ] [info]     + IPv4 subnet..............................: 12.2.1.128/25
+2026-12-07T01:26:52.808451965Z [2026-12-07 02:26:52.808] [config ] [info]     + DNS Settings:
+2026-12-07T01:26:52.808453778Z [2026-12-07 02:26:52.808] [config ] [info]       - primary_dns_ipv4.......................: 172.21.3.100
+2026-12-07T01:26:52.808456037Z [2026-12-07 02:26:52.808] [config ] [info]       - primary_dns_ipv6.......................: 2001:4860:4860::8888
+2026-12-07T01:26:52.808457942Z [2026-12-07 02:26:52.808] [config ] [info]       - secondary_dns_ipv4.....................: 8.8.8.8
+2026-12-07T01:26:52.808459782Z [2026-12-07 02:26:52.808] [config ] [info]       - secondary_dns_ipv6.....................: 2001:4860:4860::8888
+2026-12-07T01:26:52.808467084Z [2026-12-07 02:26:52.808] [config ] [info] - DNN:
+2026-12-07T01:26:52.808469129Z [2026-12-07 02:26:52.808] [config ] [info]     + DNN......................................: oai.ipv4
+2026-12-07T01:26:52.808470990Z [2026-12-07 02:26:52.808] [config ] [info]     + PDU session type.........................: IPV4
+2026-12-07T01:26:52.808472855Z [2026-12-07 02:26:52.808] [config ] [info]     + IPv4 subnet..............................: 12.1.1.64/26
+2026-12-07T01:26:52.808474741Z [2026-12-07 02:26:52.808] [config ] [info]     + DNS Settings:
+2026-12-07T01:26:52.808476538Z [2026-12-07 02:26:52.808] [config ] [info]       - primary_dns_ipv4.......................: 172.21.3.100
+2026-12-07T01:26:52.808478390Z [2026-12-07 02:26:52.808] [config ] [info]       - primary_dns_ipv6.......................: 2001:4860:4860::8888
+2026-12-07T01:26:52.808480287Z [2026-12-07 02:26:52.808] [config ] [info]       - secondary_dns_ipv4.....................: 8.8.8.8
+2026-12-07T01:26:52.808482137Z [2026-12-07 02:26:52.808] [config ] [info]       - secondary_dns_ipv6.....................: 2001:4860:4860::8888
+2026-12-07T01:26:52.808484098Z [2026-12-07 02:26:52.808] [config ] [info] - DNN:
+2026-12-07T01:26:52.808485889Z [2026-12-07 02:26:52.808] [config ] [info]     + DNN......................................: default
+2026-12-07T01:26:52.808487752Z [2026-12-07 02:26:52.808] [config ] [info]     + PDU session type.........................: IPV4
+2026-12-07T01:26:52.808489585Z [2026-12-07 02:26:52.808] [config ] [info]     + IPv4 subnet..............................: 12.1.1.0/26
+2026-12-07T01:26:52.808491429Z [2026-12-07 02:26:52.808] [config ] [info]     + DNS Settings:
+2026-12-07T01:26:52.808493219Z [2026-12-07 02:26:52.808] [config ] [info]       - primary_dns_ipv4.......................: 172.21.3.100
+2026-12-07T01:26:52.808495075Z [2026-12-07 02:26:52.808] [config ] [info]       - primary_dns_ipv6.......................: 2001:4860:4860::8888
+2026-12-07T01:26:52.808496932Z [2026-12-07 02:26:52.808] [config ] [info]       - secondary_dns_ipv4.....................: 8.8.8.8
+2026-12-07T01:26:52.808498854Z [2026-12-07 02:26:52.808] [config ] [info]       - secondary_dns_ipv6.....................: 2001:4860:4860::8888
+2026-12-07T01:26:52.808500748Z [2026-12-07 02:26:52.808] [config ] [info] - DNN:
+2026-12-07T01:26:52.808502771Z [2026-12-07 02:26:52.808] [config ] [info]     + DNN......................................: ims
+2026-12-07T01:26:52.808504645Z [2026-12-07 02:26:52.808] [config ] [info]     + PDU session type.........................: IPV4V6
+2026-12-07T01:26:52.808506503Z [2026-12-07 02:26:52.808] [config ] [info]     + IPv6 prefix..............................: 
+2026-12-07T01:26:52.808508381Z [2026-12-07 02:26:52.808] [config ] [info]     + IPv4 subnet..............................: 14.1.1.2/24
+2026-12-07T01:26:52.808510294Z [2026-12-07 02:26:52.808] [config ] [info]     + DNS Settings:
+2026-12-07T01:26:52.808512098Z [2026-12-07 02:26:52.808] [config ] [info]       - primary_dns_ipv4.......................: 172.21.3.100
+2026-12-07T01:26:52.808516116Z [2026-12-07 02:26:52.808] [config ] [info]       - primary_dns_ipv6.......................: 2001:4860:4860::8888
+2026-12-07T01:26:52.808518109Z [2026-12-07 02:26:52.808] [config ] [info]       - secondary_dns_ipv4.....................: 8.8.8.8
+2026-12-07T01:26:52.808519990Z [2026-12-07 02:26:52.808] [config ] [info]       - secondary_dns_ipv6.....................: 2001:4860:4860::8888
+2026-12-07T01:26:52.820921302Z [2026-12-07 02:26:52.820] [common] [start] Starting...
+2026-12-07T01:26:52.821004992Z [2026-12-07 02:26:52.820] [common] [start] Started
+2026-12-07T01:26:52.821010003Z [2026-12-07 02:26:52.820] [smf_sbi] [info] HTTP Client successfully initiated on interface eth0 with timeout 3000 ms, HTTP version 2
+2026-12-07T01:26:52.821067613Z [2026-12-07 02:26:52.821] [common] [info] Starting timer_manager_task
+2026-12-07T01:26:52.821095022Z [2026-12-07 02:26:52.821] [common] [warning] Could not set schedparam to ITTI task 0, err=1
+2026-12-07T01:26:52.833229631Z [2026-12-07 02:26:52.833] [smf_app] [start] Starting...
+2026-12-07T01:26:52.835047963Z [2026-12-07 02:26:52.834] [smf_app] [info] Apply config...
+2026-12-07T01:26:52.837168433Z [2026-12-07 02:26:52.837] [smf_app] [info] Applied config default
+2026-12-07T01:26:52.837189916Z [2026-12-07 02:26:52.837] [smf_app] [info] PAA Ipv4: 12.1.1.2
+2026-12-07T01:26:52.837194171Z [2026-12-07 02:26:52.837] [smf_app] [info] Applied config ims
+2026-12-07T01:26:52.837200361Z [2026-12-07 02:26:52.837] [smf_app] [info] PAA Ipv4: 14.1.1.2
+2026-12-07T01:26:52.837203539Z [2026-12-07 02:26:52.837] [smf_app] [info] Applied config for IPv6 ims
+2026-12-07T01:26:52.837206615Z [2026-12-07 02:26:52.837] [smf_app] [info] Applied config oai
+2026-12-07T01:26:52.837209325Z [2026-12-07 02:26:52.837] [smf_app] [info] PAA Ipv4: 12.2.1.130
+2026-12-07T01:26:52.837212110Z [2026-12-07 02:26:52.837] [smf_app] [info] Applied config oai.ipv4
+2026-12-07T01:26:52.837214858Z [2026-12-07 02:26:52.837] [smf_app] [info] PAA Ipv4: 12.1.1.66
+2026-12-07T01:26:52.837217876Z [2026-12-07 02:26:52.837] [smf_app] [info] Applied config
+2026-12-07T01:26:52.838469452Z [2026-12-07 02:26:52.838] [udp    ] [debug] Creating new listen socket on address 192.168.73.138 and port 8805 
+2026-12-07T01:26:52.838478562Z [2026-12-07 02:26:52.838] [udp    ] [debug] udp_server::udp_server(192.168.73.138:8805)
+2026-12-07T01:26:52.838482605Z [2026-12-07 02:26:52.838] [udp    ] [debug] Creating new listen socket on address 192.168.73.138 and port 0 
+2026-12-07T01:26:52.838486355Z [2026-12-07 02:26:52.838] [udp    ] [debug] udp_server::udp_server(192.168.73.138:0)
+2026-12-07T01:26:52.838489726Z [2026-12-07 02:26:52.838] [pfcp   ] [info] pfcp_l4_stack created listening to 192.168.73.138:8805
+2026-12-07T01:26:52.838493064Z [2026-12-07 02:26:52.838] [smf_n4 ] [start] Starting...
+2026-12-07T01:26:52.838740790Z [2026-12-07 02:26:52.838] [udp    ] [warning] Could not set schedparam to ITTI task 17, err=1
+2026-12-07T01:26:52.838748119Z [2026-12-07 02:26:52.838] [udp    ] [warning] Could not set schedparam to ITTI task 17, err=1
+2026-12-07T01:26:52.839660506Z [2026-12-07 02:26:52.839] [smf_n4 ] [start] Started
+2026-12-07T01:26:52.839676017Z [2026-12-07 02:26:52.839] [smf_sbi] [start] Starting...
+2026-12-07T01:26:52.840915711Z [2026-12-07 02:26:52.840] [smf_sbi] [start] Started
+2026-12-07T01:26:52.843555057Z [2026-12-07 02:26:52.843] [smf_app] [debug] NF instance info
+2026-12-07T01:26:52.843570458Z [2026-12-07 02:26:52.843] [smf_app] [debug] 	Instance ID: b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:26:52.843573350Z [2026-12-07 02:26:52.843] [smf_app] [debug] 	Instance name: OAI-SMF
+2026-12-07T01:26:52.843575633Z [2026-12-07 02:26:52.843] [smf_app] [debug] 	Instance type: SMF
+2026-12-07T01:26:52.843577636Z [2026-12-07 02:26:52.843] [smf_app] [debug] 	Status: REGISTERED
+2026-12-07T01:26:52.843579603Z [2026-12-07 02:26:52.843] [smf_app] [debug] 	HeartBeat timer: 50
+2026-12-07T01:26:52.843581750Z [2026-12-07 02:26:52.843] [smf_app] [debug] 	Priority: 1
+2026-12-07T01:26:52.843583745Z [2026-12-07 02:26:52.843] [smf_app] [debug] 	Capacity: 100
+2026-12-07T01:26:52.843585725Z [2026-12-07 02:26:52.843] [smf_app] [debug] 	SNSSAIs:
+2026-12-07T01:26:52.843587659Z [2026-12-07 02:26:52.843] [smf_app] [debug] 
+2026-12-07T01:26:52.843589662Z - snssai:
+2026-12-07T01:26:52.843591488Z   + sst........................................: 1
+2026-12-07T01:26:52.843593405Z   + sd.........................................: ffffff
+2026-12-07T01:26:52.843595354Z 
+2026-12-07T01:26:52.843597195Z [2026-12-07 02:26:52.843] [smf_app] [debug] 
+2026-12-07T01:26:52.843599133Z - snssai:
+2026-12-07T01:26:52.843600942Z   + sst........................................: 1
+2026-12-07T01:26:52.843602834Z   + sd.........................................: 000001
+2026-12-07T01:26:52.843618845Z 
+2026-12-07T01:26:52.843621530Z [2026-12-07 02:26:52.843] [smf_app] [debug] 
+2026-12-07T01:26:52.843623860Z - snssai:
+2026-12-07T01:26:52.843625738Z   + sst........................................: 222
+2026-12-07T01:26:52.843627729Z   + sd.........................................: 00007b
+2026-12-07T01:26:52.843629696Z 
+2026-12-07T01:26:52.843631561Z [2026-12-07 02:26:52.843] [smf_app] [debug] 	FQDN: smf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:26:52.843633641Z [2026-12-07 02:26:52.843] [smf_app] [debug] 	IPv4 Addr:
+2026-12-07T01:26:52.844331787Z [2026-12-07 02:26:52.844] [smf_app] [debug] 		 192.168.73.138
+2026-12-07T01:26:52.844353556Z [2026-12-07 02:26:52.844] [smf_app] [debug] 	NF Service
+2026-12-07T01:26:52.844358284Z [2026-12-07 02:26:52.844] [smf_app] [debug] 		Service Instance ID: b7cac622-31a5-4821-81f9-13ac6e24392d-nsmf-pdusession, Service name: nsmf-pdusession, Version (apiVersionInUri: v1, apiFullVersion: 1.0.0 ), Scheme: http, Service status: REGISTERED,  IpEndPoints: Ipv4 Address: 192.168.73.138, TransportProtocol: TCP, Port: 8080
+2026-12-07T01:26:52.844395305Z [2026-12-07 02:26:52.844] [smf_app] [debug] 		Service Instance ID: b7cac622-31a5-4821-81f9-13ac6e24392d-nsmf-event-exposure, Service name: nsmf-event-exposure, Version (apiVersionInUri: v1, apiFullVersion: 1.0.0 ), Scheme: http, Service status: REGISTERED,  IpEndPoints: Ipv4 Address: 192.168.73.138, TransportProtocol: TCP, Port: 8080
+2026-12-07T01:26:52.844399441Z [2026-12-07 02:26:52.844] [smf_app] [debug] 	NF Service List
+2026-12-07T01:26:52.844403208Z [2026-12-07 02:26:52.844] [smf_app] [debug] 		b7cac622-31a5-4821-81f9-13ac6e24392d-nsmf-pdusession
+2026-12-07T01:26:52.844414822Z [2026-12-07 02:26:52.844] [smf_app] [debug] 			Service Instance ID: b7cac622-31a5-4821-81f9-13ac6e24392d-nsmf-pdusession, Service name: nsmf-pdusession, Version (apiVersionInUri: v1, apiFullVersion: 1.0.0 ), Scheme: http, Service status: REGISTERED,  IpEndPoints: Ipv4 Address: 192.168.73.138, TransportProtocol: TCP, Port: 8080
+2026-12-07T01:26:52.844437681Z [2026-12-07 02:26:52.844] [smf_app] [debug] 	SMF Info:
+2026-12-07T01:26:52.844447981Z [2026-12-07 02:26:52.844] [smf_app] [debug] 		Parameters supported by the SMF:
+2026-12-07T01:26:52.844490991Z [2026-12-07 02:26:52.844] [smf_app] [debug]   + snssai_smf_info_item:
+2026-12-07T01:26:52.844498984Z     - snssai:
+2026-12-07T01:26:52.844501560Z       + sst....................................: 1
+2026-12-07T01:26:52.844504105Z       + sd.....................................: ffffff
+2026-12-07T01:26:52.844506556Z     - dnns:
+2026-12-07T01:26:52.844508999Z       + dnn....................................: oai
+2026-12-07T01:26:52.844511525Z 
+2026-12-07T01:26:52.844526026Z [2026-12-07 02:26:52.844] [smf_app] [debug]   + snssai_smf_info_item:
+2026-12-07T01:26:52.844528724Z     - snssai:
+2026-12-07T01:26:52.844531130Z       + sst....................................: 1
+2026-12-07T01:26:52.844533560Z       + sd.....................................: 000001
+2026-12-07T01:26:52.844535984Z     - dnns:
+2026-12-07T01:26:52.844538319Z       + dnn....................................: oai.ipv4
+2026-12-07T01:26:52.844540745Z 
+2026-12-07T01:26:52.844543810Z [2026-12-07 02:26:52.844] [smf_app] [debug]   + snssai_smf_info_item:
+2026-12-07T01:26:52.844546269Z     - snssai:
+2026-12-07T01:26:52.844548641Z       + sst....................................: 222
+2026-12-07T01:26:52.844551037Z       + sd.....................................: 00007b
+2026-12-07T01:26:52.844553442Z     - dnns:
+2026-12-07T01:26:52.844555788Z       + dnn....................................: default
+2026-12-07T01:26:52.844558189Z       + dnn....................................: oai
+2026-12-07T01:26:52.844560612Z 
+2026-12-07T01:26:52.844563277Z [2026-12-07 02:26:52.844] [smf_app] [start] Started
+2026-12-07T01:26:52.844572614Z [2026-12-07 02:26:52.844] [smf_app] [debug] Register SMF with NRF
+2026-12-07T01:26:52.844628479Z [2026-12-07 02:26:52.844] [smf_app] [debug] Send ITTI msg to N11 task to trigger the registration request to NRF
+2026-12-07T01:26:52.847399747Z [2026-12-07 02:26:52.847] [smf_sbi] [debug] Send NF Instance Registration to NRF (HTTP version 2)
+2026-12-07T01:26:52.851106021Z [2026-12-07 02:26:52.850] [smf_app] [debug] SMF profile to json:
+2026-12-07T01:26:52.851130570Z  {"allowedNfTypes":["AMF"],"capacity":100,"custom_info":null,"fqdn":"smf.5gc.mnc10.mcc999.3gppnetwork.org","heartBeatTimer":50,"ipv4Addresses":["192.168.73.138"],"nfInstanceId":"b7cac622-31a5-4821-81f9-13ac6e24392d","nfInstanceName":"OAI-SMF","nfServiceList":{"b7cac622-31a5-4821-81f9-13ac6e24392d-nsmf-pdusession":{"allowedNfTypes":["AMF"],"capacity":100,"fqdn":"smf.5gc.mnc10.mcc999.3gppnetwork.org","load":0,"nfServiceStatus":"REGISTERED","priority":0,"scheme":"http","serviceInstanceId":"b7cac622-31a5-4821-81f9-13ac6e24392d-nsmf-pdusession","serviceName":"nsmf-pdusession","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}},"nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.73.138","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"b7cac622-31a5-4821-81f9-13ac6e24392d-nsmf-pdusession","serviceName":"nsmf-pdusession","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.138","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"b7cac622-31a5-4821-81f9-13ac6e24392d-nsmf-event-exposure","serviceName":"nsmf-event-exposure","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"SMF","plmnList":[{"mcc":"999","mnc":"10"}],"priority":1,"sNssais":[{"sd":"ffffff","sst":1},{"sd":"000001","sst":1},{"sd":"00007b","sst":222}],"smfInfo":{"sNssaiSmfInfoList":[{"dnnSmfInfoList":[{"dnn":"oai"}],"sNssai":{"sd":"ffffff","sst":1}},{"dnnSmfInfoList":[{"dnn":"oai.ipv4"}],"sNssai":{"sd":"000001","sst":1}},{"dnnSmfInfoList":[{"dnn":"default"},{"dnn":"oai"}],"sNssai":{"sd":"00007b","sst":222}}]}}
+2026-12-07T01:26:52.851147463Z [2026-12-07 02:26:52.850] [smf_sbi] [debug] Send NF Instance Registration to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:26:52.851152029Z [2026-12-07 02:26:52.850] [smf_sbi] [debug] Send NF Instance Registration to NRF, msg body: 
+2026-12-07T01:26:52.851155600Z  {"allowedNfTypes":["AMF"],"capacity":100,"custom_info":null,"fqdn":"smf.5gc.mnc10.mcc999.3gppnetwork.org","heartBeatTimer":50,"ipv4Addresses":["192.168.73.138"],"nfInstanceId":"b7cac622-31a5-4821-81f9-13ac6e24392d","nfInstanceName":"OAI-SMF","nfServiceList":{"b7cac622-31a5-4821-81f9-13ac6e24392d-nsmf-pdusession":{"allowedNfTypes":["AMF"],"capacity":100,"fqdn":"smf.5gc.mnc10.mcc999.3gppnetwork.org","load":0,"nfServiceStatus":"REGISTERED","priority":0,"scheme":"http","serviceInstanceId":"b7cac622-31a5-4821-81f9-13ac6e24392d-nsmf-pdusession","serviceName":"nsmf-pdusession","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}},"nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.73.138","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"b7cac622-31a5-4821-81f9-13ac6e24392d-nsmf-pdusession","serviceName":"nsmf-pdusession","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.138","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"b7cac622-31a5-4821-81f9-13ac6e24392d-nsmf-event-exposure","serviceName":"nsmf-event-exposure","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"SMF","plmnList":[{"mcc":"999","mnc":"10"}],"priority":1,"sNssais":[{"sd":"ffffff","sst":1},{"sd":"000001","sst":1},{"sd":"00007b","sst":222}],"smfInfo":{"sNssaiSmfInfoList":[{"dnnSmfInfoList":[{"dnn":"oai"}],"sNssai":{"sd":"ffffff","sst":1}},{"dnnSmfInfoList":[{"dnn":"oai.ipv4"}],"sNssai":{"sd":"000001","sst":1}},{"dnnSmfInfoList":[{"dnn":"default"},{"dnn":"oai"}],"sNssai":{"sd":"00007b","sst":222}}]}} (bytes 1700)
+2026-12-07T01:26:52.851178341Z [2026-12-07 02:26:52.850] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:26:52.875227311Z [2026-12-07 02:26:52.874] [smf_sbi] [debug] Response data {"capacity":100,"fqdn":"smf.5gc.mnc10.mcc999.3gppnetwork.org","heartBeatTimer":10,"ipv4Addresses":["192.168.73.138"],"json_data":null,"nfInstanceId":"b7cac622-31a5-4821-81f9-13ac6e24392d","nfInstanceName":"OAI-SMF","nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.73.138","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"b7cac622-31a5-4821-81f9-13ac6e24392d-nsmf-pdusession","serviceName":"nsmf-pdusession","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.138","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"b7cac622-31a5-4821-81f9-13ac6e24392d-nsmf-event-exposure","serviceName":"nsmf-event-exposure","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"SMF","plmnList":[{"mcc":"999","mnc":"10"}],"priority":1,"sNssais":[{"sd":"ffffff","sst":1},{"sd":"000001","sst":1},{"sd":"00007b","sst":222}],"smfInfo":{"sNssaiSmfInfoList":[{"dnnSmfInfoList":[{"dnn":"oai"}],"sNssai":{"sd":"ffffff","sst":1}},{"dnnSmfInfoList":[{"dnn":"oai.ipv4"}],"sNssai":{"sd":"000001","sst":1}},{"dnnSmfInfoList":[{"dnn":"default"},{"dnn":"oai"}],"sNssai":{"sd":"00007b","sst":222}}]}}
+2026-12-07T01:26:52.875249789Z [2026-12-07 02:26:52.875] [smf_sbi] [debug] NF Instance Registration, response from NRF, HTTP Code: 201
+2026-12-07T01:26:52.875252956Z [2026-12-07 02:26:52.875] [smf_app] [debug] Registered SMF profile (from NRF)
+2026-12-07T01:26:52.875255357Z [2026-12-07 02:26:52.875] [smf_sbi] [debug] NF Instance Registration, response from NRF, json data: 
+2026-12-07T01:26:52.875258600Z  {"capacity":100,"fqdn":"smf.5gc.mnc10.mcc999.3gppnetwork.org","heartBeatTimer":10,"ipv4Addresses":["192.168.73.138"],"json_data":null,"nfInstanceId":"b7cac622-31a5-4821-81f9-13ac6e24392d","nfInstanceName":"OAI-SMF","nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.73.138","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"b7cac622-31a5-4821-81f9-13ac6e24392d-nsmf-pdusession","serviceName":"nsmf-pdusession","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.138","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"b7cac622-31a5-4821-81f9-13ac6e24392d-nsmf-event-exposure","serviceName":"nsmf-event-exposure","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"SMF","plmnList":[{"mcc":"999","mnc":"10"}],"priority":1,"sNssais":[{"sd":"ffffff","sst":1},{"sd":"000001","sst":1},{"sd":"00007b","sst":222}],"smfInfo":{"sNssaiSmfInfoList":[{"dnnSmfInfoList":[{"dnn":"oai"}],"sNssai":{"sd":"ffffff","sst":1}},{"dnnSmfInfoList":[{"dnn":"oai.ipv4"}],"sNssai":{"sd":"000001","sst":1}},{"dnnSmfInfoList":[{"dnn":"default"},{"dnn":"oai"}],"sNssai":{"sd":"00007b","sst":222}}]}}
+2026-12-07T01:26:52.876353214Z [2026-12-07 02:26:52.876] [smf_app] [debug] NF instance info
+2026-12-07T01:26:52.876899759Z [2026-12-07 02:26:52.876] [smf_app] [debug] 	Instance ID: b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:26:52.876910069Z [2026-12-07 02:26:52.876] [smf_app] [debug] 	Instance name: OAI-SMF
+2026-12-07T01:26:52.876913135Z [2026-12-07 02:26:52.876] [smf_app] [debug] 	Instance type: SMF
+2026-12-07T01:26:52.876915924Z [2026-12-07 02:26:52.876] [smf_app] [debug] 	Status: REGISTERED
+2026-12-07T01:26:52.876919295Z [2026-12-07 02:26:52.876] [smf_app] [debug] 	HeartBeat timer: 10
+2026-12-07T01:26:52.876922789Z [2026-12-07 02:26:52.876] [smf_app] [debug] 	Priority: 1
+2026-12-07T01:26:52.876925589Z [2026-12-07 02:26:52.876] [smf_app] [debug] 	Capacity: 100
+2026-12-07T01:26:52.876928476Z [2026-12-07 02:26:52.876] [smf_app] [debug] 	SNSSAIs:
+2026-12-07T01:26:52.876931253Z [2026-12-07 02:26:52.876] [smf_app] [debug] 
+2026-12-07T01:26:52.876934460Z - snssai:
+2026-12-07T01:26:52.876942623Z   + sst........................................: 1
+2026-12-07T01:26:52.876945585Z   + sd.........................................: ffffff
+2026-12-07T01:26:52.876948474Z 
+2026-12-07T01:26:52.876951122Z [2026-12-07 02:26:52.876] [smf_app] [debug] 
+2026-12-07T01:26:52.876953887Z - snssai:
+2026-12-07T01:26:52.876956659Z   + sst........................................: 1
+2026-12-07T01:26:52.876959428Z   + sd.........................................: 000001
+2026-12-07T01:26:52.876962238Z 
+2026-12-07T01:26:52.876964983Z [2026-12-07 02:26:52.876] [smf_app] [debug] 
+2026-12-07T01:26:52.876967823Z - snssai:
+2026-12-07T01:26:52.876970583Z   + sst........................................: 222
+2026-12-07T01:26:52.876973476Z   + sd.........................................: 00007b
+2026-12-07T01:26:52.876976280Z 
+2026-12-07T01:26:52.876979036Z [2026-12-07 02:26:52.876] [smf_app] [debug] 	FQDN: smf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:26:52.876982982Z [2026-12-07 02:26:52.876] [smf_app] [debug] 	IPv4 Addr:
+2026-12-07T01:26:52.876987002Z [2026-12-07 02:26:52.876] [smf_app] [debug] 		 192.168.73.138
+2026-12-07T01:26:52.876990146Z [2026-12-07 02:26:52.876] [smf_app] [debug] 	SMF Info:
+2026-12-07T01:26:52.876993326Z [2026-12-07 02:26:52.876] [smf_app] [debug] 		Parameters supported by the SMF:
+2026-12-07T01:26:52.877010418Z [2026-12-07 02:26:52.876] [smf_app] [debug]   + snssai_smf_info_item:
+2026-12-07T01:26:52.877014235Z     - snssai:
+2026-12-07T01:26:52.877017384Z       + sst....................................: 1
+2026-12-07T01:26:52.877020378Z       + sd.....................................: ffffff
+2026-12-07T01:26:52.877022821Z     - dnns:
+2026-12-07T01:26:52.877025384Z       + dnn....................................: oai
+2026-12-07T01:26:52.877028280Z 
+2026-12-07T01:26:52.877030851Z [2026-12-07 02:26:52.876] [smf_app] [debug]   + snssai_smf_info_item:
+2026-12-07T01:26:52.877033540Z     - snssai:
+2026-12-07T01:26:52.877035829Z       + sst....................................: 1
+2026-12-07T01:26:52.877038288Z       + sd.....................................: 000001
+2026-12-07T01:26:52.877040540Z     - dnns:
+2026-12-07T01:26:52.877042919Z       + dnn....................................: oai.ipv4
+2026-12-07T01:26:52.877045543Z 
+2026-12-07T01:26:52.877048138Z [2026-12-07 02:26:52.876] [smf_app] [debug]   + snssai_smf_info_item:
+2026-12-07T01:26:52.877051128Z     - snssai:
+2026-12-07T01:26:52.877053332Z       + sst....................................: 222
+2026-12-07T01:26:52.877056791Z       + sd.....................................: 00007b
+2026-12-07T01:26:52.877059579Z     - dnns:
+2026-12-07T01:26:52.877062067Z       + dnn....................................: default
+2026-12-07T01:26:52.877064730Z       + dnn....................................: oai
+2026-12-07T01:26:52.877067437Z 
+2026-12-07T01:26:52.877070006Z [2026-12-07 02:26:52.876] [smf_app] [debug] Handle NF Instance Registration response
+2026-12-07T01:26:52.877073150Z [2026-12-07 02:26:52.876] [smf_app] [debug] Set value of NRF Heartbeat timer to 10
+2026-12-07T01:26:52.904945286Z [2026-12-07 02:26:52.904] [smf_api] [info] HTTP2 server being started
+2026-12-07T01:26:53.845963332Z [2026-12-07 02:26:53.845] [smf_app] [debug] Send ITTI msg to N11 task to trigger UPF discovery from NRF
+2026-12-07T01:26:53.845993211Z [2026-12-07 02:26:53.845] [smf_app] [debug] Default DNN: default
+2026-12-07T01:26:53.845998676Z [2026-12-07 02:26:53.845] [smf_app] [debug] Send ITTI msg to N11 task to subscribe to UPF status notification from NRF
+2026-12-07T01:26:53.846003147Z [2026-12-07 02:26:53.845] [smf_sbi] [debug] Discover UPF with the PCF
+2026-12-07T01:26:53.846006771Z [2026-12-07 02:26:53.845] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:26:53.849960087Z [2026-12-07 02:26:53.849] [smf_sbi] [debug] Discover UPF with NRF, response from NRF
+2026-12-07T01:26:53.849996414Z [2026-12-07 02:26:53.849] [smf_sbi] [debug] Response data {"nfInstances":[{"capacity":100,"heartBeatTimer":10,"ipv4Addresses":["192.168.73.139"],"json_data":null,"nfInstanceId":"edf7d06a-f8c7-420e-9631-dabb4567ab07","nfInstanceName":"OAI-UPF","nfServices":[],"nfStatus":"REGISTERED","nfType":"UPF","priority":1,"sNssais":[{"sd":"FFFFFF","sst":1},{"sd":"000001","sst":1},{"sd":"00007b","sst":222}],"upfInfo":{"sNssaiUpfInfoList":[{"dnnUpfInfoList":[{"dnn":"oai"}],"sNssai":{"sd":"ffffff","sst":1}},{"dnnUpfInfoList":[{"dnn":"oai.ipv4"}],"sNssai":{"sd":"000001","sst":1}},{"dnnUpfInfoList":[{"dnn":"default"},{"dnn":"oai"}],"sNssai":{"sd":"00007b","sst":222}}]}}],"searchId":"1","validityPeriod":100000}
+2026-12-07T01:26:53.850012901Z [2026-12-07 02:26:53.849] [smf_sbi] [debug] HTTP Response Code: 200
+2026-12-07T01:26:53.850062117Z [2026-12-07 02:26:53.850] [smf_app] [debug] Process UPF Discovery response
+2026-12-07T01:26:53.850068010Z [2026-12-07 02:26:53.850] [smf_sbi] [debug] Send NFSubscribeNotify to NRF to be notified when a new UPF becomes available (HTTP version 2)
+2026-12-07T01:26:53.850072131Z [2026-12-07 02:26:53.850] [smf_sbi] [debug] NRF's URL: http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/subscriptions
+2026-12-07T01:26:53.850074750Z [2026-12-07 02:26:53.850] [smf_sbi] [debug] Message body: {"nfStatusNotificationUri":"http://192.168.73.138:8080/nsmf-nfstatus-notify/v1/subscriptions","reqNotifEvents":["NF_REGISTERED","NF_DEREGISTERED"],"subscrCond":{"nfType":"UPF"},"validityTime":"20390531T235959"}
+2026-12-07T01:26:53.850078321Z [2026-12-07 02:26:53.850] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:26:53.859627086Z [2026-12-07 02:26:53.858] [smf_app] [debug] Process UPF Profile
+2026-12-07T01:26:53.860778029Z [2026-12-07 02:26:53.860] [common] [debug] Resolving a DNS (name upf.5gc.mnc10.mcc999.3gppnetwork.org)
+2026-12-07T01:26:53.860789561Z [2026-12-07 02:26:53.860] [common] [debug] Resolving DNS Try #0
+2026-12-07T01:26:53.861616724Z [2026-12-07 02:26:53.861] [common] [debug] Resolved a DNS (name upf.5gc.mnc10.mcc999.3gppnetwork.org, protocol http): Ip Addr 192.168.73.139, port 80
+2026-12-07T01:26:53.861641219Z [2026-12-07 02:26:53.861] [smf_app] [debug] Found UPF 192.168.73.139 in configuration (configured as upf.5gc.mnc10.mcc999.3gppnetwork.org), take config from there
+2026-12-07T01:26:53.862086971Z [2026-12-07 02:26:53.861] [smf_app] [debug] Start a PFCP Association procedure with an UPF
+2026-12-07T01:26:53.862103966Z [2026-12-07 02:26:53.861] [common] [debug] Resolving an FQDN/IP Addr for an UPF node
+2026-12-07T01:26:53.862108562Z [2026-12-07 02:26:53.861] [common] [debug] FQDN upf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:26:53.862112165Z [2026-12-07 02:26:53.861] [common] [debug] Resolving a DNS (name upf.5gc.mnc10.mcc999.3gppnetwork.org)
+2026-12-07T01:26:53.862115214Z [2026-12-07 02:26:53.861] [common] [debug] Resolving DNS Try #0
+2026-12-07T01:26:53.862165868Z [2026-12-07 02:26:53.862] [common] [debug] Resolved a DNS (name upf.5gc.mnc10.mcc999.3gppnetwork.org, protocol http): Ip Addr 192.168.73.139, port 80
+2026-12-07T01:26:53.862170746Z [2026-12-07 02:26:53.862] [common] [debug] Resolve FQDN upf.5gc.mnc10.mcc999.3gppnetwork.org, IP Addr 192.168.73.139
+2026-12-07T01:26:53.862492791Z [2026-12-07 02:26:53.862] [smf_api] [info] NFStatusNotifyApiImpl, received a NF status notification...
+2026-12-07T01:26:53.862738861Z [2026-12-07 02:26:53.862] [common] [debug] Resolving an FQDN/IP Addr for an UPF node
+2026-12-07T01:26:53.863608879Z [2026-12-07 02:26:53.863] [smf_app] [info] Handle a NF status notification from NRF (HTTP version 2)
+2026-12-07T01:26:53.864309706Z [2026-12-07 02:26:53.864] [smf_app] [debug] Process UPF Profile
+2026-12-07T01:26:53.864323681Z [2026-12-07 02:26:53.864] [common] [debug] Resolving a DNS (name upf.5gc.mnc10.mcc999.3gppnetwork.org)
+2026-12-07T01:26:53.864327528Z [2026-12-07 02:26:53.864] [common] [debug] Resolving DNS Try #0
+2026-12-07T01:26:53.864755429Z [2026-12-07 02:26:53.864] [common] [debug] Resolved a DNS (name upf.5gc.mnc10.mcc999.3gppnetwork.org, protocol http): Ip Addr 192.168.73.139, port 80
+2026-12-07T01:26:53.864767180Z [2026-12-07 02:26:53.864] [smf_app] [debug] Found UPF 192.168.73.139 in configuration (configured as upf.5gc.mnc10.mcc999.3gppnetwork.org), take config from there
+2026-12-07T01:26:53.866419016Z [2026-12-07 02:26:53.866] [smf_sbi] [debug] Response data {"nfStatusNotificationUri":"http://192.168.73.138:8080/nsmf-nfstatus-notify/v1/subscriptions","reqNotifEvents":["NF_REGISTERED","NF_DEREGISTERED"],"subscrCond":{"nfType":"UPF"},"subscriptionId":"1","validityTime":"20390531T235959"}
+2026-12-07T01:26:53.866433715Z [2026-12-07 02:26:53.866] [smf_sbi] [debug] NFSubscribeNotify, response from NRF, HTTP Code: 201
+2026-12-07T01:26:53.866438741Z [2026-12-07 02:26:53.866] [smf_sbi] [debug] NFSubscribeNotify, got successful response from NRF
+2026-12-07T01:26:53.867333116Z [2026-12-07 02:26:53.867] [smf_n4 ] [info] handle_receive(42 bytes)
+2026-12-07T01:26:53.868020923Z [2026-12-07 02:26:53.867] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 6 length 38
+2026-12-07T01:26:53.868315209Z [2026-12-07 02:26:53.867] [smf_n4 ] [info] Received N4 ASSOCIATION SETUP RESPONSE from an UPF
+2026-12-07T01:26:53.868321319Z [2026-12-07 02:26:53.867] [smf_n4 ] [warning] Received N4 ASSOCIATION SETUP RESPONSE with message content: 
+2026-12-07T01:26:53.868324636Z :   
+2026-12-07T01:26:53.868328199Z 20060026F7D14700003C000500C0A8498B001300010100600004EEBFA16D002B00081000000000000000
+2026-12-07T01:26:53.868331339Z [2026-12-07 02:26:53.867] [smf_n4 ] [info] Received N4 ASSOCIATION SETUP RESPONSE
+2026-12-07T01:26:53.868334407Z [2026-12-07 02:26:53.867] [smf_n4 ] [info] Received N4 ASSOCIATION SETUP RESPONSE with UP function features, FTUP supported
+2026-12-07T01:26:53.868337593Z [2026-12-07 02:26:53.867] [common] [debug] Resolving an FQDN/IP Addr for an UPF node
+2026-12-07T01:26:53.868340767Z [2026-12-07 02:26:53.867] [common] [debug] Resolving an IP address (name 192.168.73.139)
+2026-12-07T01:26:53.868343854Z [2026-12-07 02:26:53.867] [common] [debug] Reverse Resolving Try #0
+2026-12-07T01:26:53.869053438Z [2026-12-07 02:26:53.868] [common] [debug] Resolve IP Addr 192.168.73.139, FQDN upf.5gc.mnc10.mcc999.3gppnetwork.org.oai-public-netB
+2026-12-07T01:26:53.869277257Z [2026-12-07 02:26:53.869] [smf_app] [debug] Found UPF config for pending PFCP association 192.168.73.139
+2026-12-07T01:26:53.869288393Z [2026-12-07 02:26:53.869] [common] [debug] Resolving an FQDN/IP Addr for an UPF node
+2026-12-07T01:26:53.869302475Z [2026-12-07 02:26:53.869] [smf_app] [debug] UPF Interface list is empty: Assume that the UPF has an N3 interface.
+2026-12-07T01:26:53.870321186Z [2026-12-07 02:26:53.870] [smf_app] [debug] UPF Interface list is empty: Assume that the UPF has an N6 interface.
+2026-12-07T01:26:53.870343688Z [2026-12-07 02:26:53.870] [smf_app] [info] Successfully added UPF node: upf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:26:53.870348280Z [2026-12-07 02:26:53.870] [smf_app] [debug] Successfully added UPF graph edge for upf.5gc.mnc10.mcc999.3gppnetwork.org: - UPF Graph Edge
+2026-12-07T01:26:53.870352072Z   + Interface Type.............................: N3
+2026-12-07T01:26:53.870355986Z   + NWI........................................: 
+2026-12-07T01:26:53.870359387Z   + Uplink.....................................: No
+2026-12-07T01:26:53.870362712Z 
+2026-12-07T01:26:53.870365595Z [2026-12-07 02:26:53.870] [smf_app] [debug] Successfully added UPF graph edge for upf.5gc.mnc10.mcc999.3gppnetwork.org: - UPF Graph Edge
+2026-12-07T01:26:53.870368470Z   + Interface Type.............................: N6
+2026-12-07T01:26:53.870371817Z   + NWI........................................: 
+2026-12-07T01:26:53.870375499Z   + Uplink.....................................: No
+2026-12-07T01:26:53.870378948Z 
+2026-12-07T01:26:53.870384984Z [2026-12-07 02:26:53.870] [smf_app] [debug] UPF graph
+2026-12-07T01:26:53.870388181Z [2026-12-07 02:26:53.870] [smf_app] [debug] 
+2026-12-07T01:26:53.870390851Z  - Node.........................................: upf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:26:53.870393913Z   + Edges
+2026-12-07T01:26:53.870396935Z     - UPF Graph Edge
+2026-12-07T01:26:53.870400613Z       + Interface Type.........................: N3
+2026-12-07T01:26:53.870403812Z       + NWI....................................: 
+2026-12-07T01:26:53.870407546Z       + Uplink.................................: No
+2026-12-07T01:26:53.870410789Z     - UPF Graph Edge
+2026-12-07T01:26:53.870413954Z       + Interface Type.........................: N6
+2026-12-07T01:26:53.870417313Z       + NWI....................................: 
+2026-12-07T01:26:53.870420809Z       + Uplink.................................: No
+2026-12-07T01:26:53.870424236Z 
+2026-12-07T01:26:53.870674751Z [2026-12-07 02:26:53.870] [smf_app] [debug] Added PFCP association with UPF config: 
+2026-12-07T01:26:53.870682001Z  + upf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:26:53.870685740Z       + host...................................: upf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:26:53.870689563Z       + port...................................: 8805
+2026-12-07T01:26:53.870693202Z       + enable_usage_reporting.................: No
+2026-12-07T01:26:53.870696889Z       + enable_qers............................: Yes
+2026-12-07T01:26:53.870707335Z       + enable_upf_wo_nf_discovery.............: No
+2026-12-07T01:26:53.870711464Z       + enable_dl_pdr_in_session_establishment.: No
+2026-12-07T01:26:53.870715086Z       + upf_info:
+2026-12-07T01:26:53.870718294Z         - snssai_upf_info_item:
+2026-12-07T01:26:53.870721857Z           + snssai:
+2026-12-07T01:26:53.870725358Z             - sst..............................: 1
+2026-12-07T01:26:53.870727896Z             - sd...............................: ffffff
+2026-12-07T01:26:53.870730302Z           + dnns:
+2026-12-07T01:26:53.870732646Z             - dnn..............................: oai
+2026-12-07T01:26:53.870735035Z         - snssai_upf_info_item:
+2026-12-07T01:26:53.870737375Z           + snssai:
+2026-12-07T01:26:53.870739708Z             - sst..............................: 1
+2026-12-07T01:26:53.870742058Z             - sd...............................: 000001
+2026-12-07T01:26:53.870744431Z           + dnns:
+2026-12-07T01:26:53.870746727Z             - dnn..............................: oai.ipv4
+2026-12-07T01:26:53.870749134Z         - snssai_upf_info_item:
+2026-12-07T01:26:53.870751510Z           + snssai:
+2026-12-07T01:26:53.870753845Z             - sst..............................: 222
+2026-12-07T01:26:53.870756197Z             - sd...............................: 00007b
+2026-12-07T01:26:53.870758552Z           + dnns:
+2026-12-07T01:26:53.870761073Z             - dnn..............................: default
+2026-12-07T01:26:53.870763429Z             - dnn..............................: oai
+2026-12-07T01:26:53.870765771Z 
+2026-12-07T01:26:55.863762850Z [2026-12-07 02:26:55.863] [common] [debug] Resolving an FQDN/IP Addr for an UPF node
+2026-12-07T01:26:55.863784706Z [2026-12-07 02:26:55.863] [smf_app] [debug] Start a PFCP Association procedure with an UPF
+2026-12-07T01:26:55.863789016Z [2026-12-07 02:26:55.863] [common] [debug] Resolving an FQDN/IP Addr for an UPF node
+2026-12-07T01:26:55.863792016Z [2026-12-07 02:26:55.863] [common] [debug] FQDN upf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:26:55.863795053Z [2026-12-07 02:26:55.863] [common] [debug] Resolving a DNS (name upf.5gc.mnc10.mcc999.3gppnetwork.org)
+2026-12-07T01:26:55.863798585Z [2026-12-07 02:26:55.863] [common] [debug] Resolving DNS Try #0
+2026-12-07T01:26:55.864260183Z [2026-12-07 02:26:55.864] [common] [debug] Resolved a DNS (name upf.5gc.mnc10.mcc999.3gppnetwork.org, protocol http): Ip Addr 192.168.73.139, port 80
+2026-12-07T01:26:55.864270693Z [2026-12-07 02:26:55.864] [common] [debug] Resolve FQDN upf.5gc.mnc10.mcc999.3gppnetwork.org, IP Addr 192.168.73.139
+2026-12-07T01:26:55.864273823Z [2026-12-07 02:26:55.864] [smf_app] [debug] UPF upf.5gc.mnc10.mcc999.3gppnetwork.org already exists on pending associations.
+2026-12-07T01:26:55.864828460Z [2026-12-07 02:26:55.864] [smf_n4 ] [info] handle_receive(42 bytes)
+2026-12-07T01:26:55.864855296Z [2026-12-07 02:26:55.864] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 6 length 38
+2026-12-07T01:26:55.864863226Z [2026-12-07 02:26:55.864] [smf_n4 ] [info] Received N4 ASSOCIATION SETUP RESPONSE from an UPF
+2026-12-07T01:26:55.864866866Z [2026-12-07 02:26:55.864] [smf_n4 ] [warning] Received N4 ASSOCIATION SETUP RESPONSE with message content: 
+2026-12-07T01:26:55.864870604Z :   
+2026-12-07T01:26:55.864874780Z 20060026F7D14800003C000500C0A8498B001300010100600004EEBFA16D002B00081000000000000000
+2026-12-07T01:26:55.864880892Z [2026-12-07 02:26:55.864] [smf_n4 ] [info] Received N4 ASSOCIATION SETUP RESPONSE
+2026-12-07T01:26:55.864914396Z [2026-12-07 02:26:55.864] [smf_n4 ] [info] Received N4 ASSOCIATION SETUP RESPONSE with UP function features, FTUP supported
+2026-12-07T01:26:55.864917893Z [2026-12-07 02:26:55.864] [common] [debug] Resolving an FQDN/IP Addr for an UPF node
+2026-12-07T01:26:55.864921429Z [2026-12-07 02:26:55.864] [common] [debug] Resolving an IP address (name 192.168.73.139)
+2026-12-07T01:26:55.864925159Z [2026-12-07 02:26:55.864] [common] [debug] Reverse Resolving Try #0
+2026-12-07T01:26:55.865169992Z [2026-12-07 02:26:55.865] [common] [debug] Resolve IP Addr 192.168.73.139, FQDN upf.5gc.mnc10.mcc999.3gppnetwork.org.oai-public-netB
+2026-12-07T01:26:55.865176025Z [2026-12-07 02:26:55.865] [smf_app] [debug] Found UPF config for pending PFCP association 192.168.73.139
+2026-12-07T01:26:55.865184011Z [2026-12-07 02:26:55.865] [common] [debug] Resolving an FQDN/IP Addr for an UPF node
+2026-12-07T01:26:55.865240896Z [2026-12-07 02:26:55.865] [smf_app] [debug] UPF Interface list is empty: Assume that the UPF has an N3 interface.
+2026-12-07T01:26:55.865250315Z [2026-12-07 02:26:55.865] [smf_app] [debug] UPF Interface list is empty: Assume that the UPF has an N6 interface.
+2026-12-07T01:26:55.865255617Z [2026-12-07 02:26:55.865] [smf_app] [info] Successfully added UPF node: upf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:26:55.865259389Z [2026-12-07 02:26:55.865] [smf_app] [debug] Successfully added UPF graph edge for upf.5gc.mnc10.mcc999.3gppnetwork.org: - UPF Graph Edge
+2026-12-07T01:26:55.865263079Z   + Interface Type.............................: N3
+2026-12-07T01:26:55.865266213Z   + NWI........................................: 
+2026-12-07T01:26:55.865269399Z   + Uplink.....................................: No
+2026-12-07T01:26:55.865272547Z 
+2026-12-07T01:26:55.865276405Z [2026-12-07 02:26:55.865] [smf_app] [debug] Successfully added UPF graph edge for upf.5gc.mnc10.mcc999.3gppnetwork.org: - UPF Graph Edge
+2026-12-07T01:26:55.865280404Z   + Interface Type.............................: N6
+2026-12-07T01:26:55.865283906Z   + NWI........................................: 
+2026-12-07T01:26:55.865286925Z   + Uplink.....................................: No
+2026-12-07T01:26:55.865290063Z 
+2026-12-07T01:26:55.865309282Z [2026-12-07 02:26:55.865] [smf_app] [debug] UPF graph
+2026-12-07T01:26:55.865353446Z [2026-12-07 02:26:55.865] [smf_app] [debug] 
+2026-12-07T01:26:55.865369702Z  - Node.........................................: upf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:26:55.865374297Z   + Edges
+2026-12-07T01:26:55.865377897Z     - UPF Graph Edge
+2026-12-07T01:26:55.865380475Z       + Interface Type.........................: N3
+2026-12-07T01:26:55.865383119Z       + NWI....................................: 
+2026-12-07T01:26:55.865386460Z       + Uplink.................................: No
+2026-12-07T01:26:55.865389241Z     - UPF Graph Edge
+2026-12-07T01:26:55.865392097Z       + Interface Type.........................: N6
+2026-12-07T01:26:55.865395048Z       + NWI....................................: 
+2026-12-07T01:26:55.865398504Z       + Uplink.................................: No
+2026-12-07T01:26:55.865401678Z - Node.........................................: upf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:26:55.865404834Z   + Edges
+2026-12-07T01:26:55.865408012Z     - UPF Graph Edge
+2026-12-07T01:26:55.865411012Z       + Interface Type.........................: N3
+2026-12-07T01:26:55.865414390Z       + NWI....................................: 
+2026-12-07T01:26:55.865417820Z       + Uplink.................................: No
+2026-12-07T01:26:55.865421454Z     - UPF Graph Edge
+2026-12-07T01:26:55.865424625Z       + Interface Type.........................: N6
+2026-12-07T01:26:55.865427771Z       + NWI....................................: 
+2026-12-07T01:26:55.865431385Z       + Uplink.................................: No
+2026-12-07T01:26:55.865434865Z 
+2026-12-07T01:26:55.865582728Z [2026-12-07 02:26:55.865] [smf_app] [debug] Added PFCP association with UPF config: 
+2026-12-07T01:26:55.865589016Z  + upf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:26:55.865592429Z       + host...................................: upf.5gc.mnc10.mcc999.3gppnetwork.org
+2026-12-07T01:26:55.865594927Z       + port...................................: 8805
+2026-12-07T01:26:55.865597271Z       + enable_usage_reporting.................: No
+2026-12-07T01:26:55.865599679Z       + enable_qers............................: Yes
+2026-12-07T01:26:55.865602036Z       + enable_upf_wo_nf_discovery.............: No
+2026-12-07T01:26:55.865604369Z       + enable_dl_pdr_in_session_establishment.: No
+2026-12-07T01:26:55.865606714Z       + upf_info:
+2026-12-07T01:26:55.865609039Z         - snssai_upf_info_item:
+2026-12-07T01:26:55.865611397Z           + snssai:
+2026-12-07T01:26:55.865613696Z             - sst..............................: 1
+2026-12-07T01:26:55.865616066Z             - sd...............................: ffffff
+2026-12-07T01:26:55.865618451Z           + dnns:
+2026-12-07T01:26:55.865626255Z             - dnn..............................: oai
+2026-12-07T01:26:55.865628856Z         - snssai_upf_info_item:
+2026-12-07T01:26:55.865631211Z           + snssai:
+2026-12-07T01:26:55.865633502Z             - sst..............................: 1
+2026-12-07T01:26:55.865635826Z             - sd...............................: 000001
+2026-12-07T01:26:55.865638173Z           + dnns:
+2026-12-07T01:26:55.865640467Z             - dnn..............................: oai.ipv4
+2026-12-07T01:26:55.865642851Z         - snssai_upf_info_item:
+2026-12-07T01:26:55.865645159Z           + snssai:
+2026-12-07T01:26:55.865647455Z             - sst..............................: 222
+2026-12-07T01:26:55.865649815Z             - sd...............................: 00007b
+2026-12-07T01:26:55.865652352Z           + dnns:
+2026-12-07T01:26:55.865654670Z             - dnn..............................: default
+2026-12-07T01:26:55.865657551Z             - dnn..............................: oai
+2026-12-07T01:26:55.865661007Z 
+2026-12-07T01:26:57.864778565Z [2026-12-07 02:26:57.864] [common] [debug] Resolving an FQDN/IP Addr for an UPF node
+2026-12-07T01:26:57.864796964Z [2026-12-07 02:26:57.864] [smf_app] [debug] NFSubscribeNotify response
+2026-12-07T01:26:58.866279487Z [2026-12-07 02:26:58.865] [smf_n4 ] [info] TIME-OUT event timer id 3
+2026-12-07T01:27:00.864998224Z [2026-12-07 02:27:00.864] [smf_n4 ] [info] TIME-OUT event timer id 6
+2026-12-07T01:27:02.876817166Z [2026-12-07 02:27:02.876] [smf_app] [info] TIME-OUT event timer id 1
+2026-12-07T01:27:02.876831130Z [2026-12-07 02:27:02.876] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:27:02.876846737Z [2026-12-07 02:27:02.876] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:27:02.876965873Z [2026-12-07 02:27:02.876] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:27:02.877112280Z [2026-12-07 02:27:02.877] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:27:02.877120407Z [2026-12-07 02:27:02.877] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:27:02.928776209Z [2026-12-07 02:27:02.928] [smf_sbi] [debug] Response data 
+2026-12-07T01:27:02.928813596Z [2026-12-07 02:27:02.928] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:27:02.928819519Z [2026-12-07 02:27:02.928] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:27:02.928822992Z  
+2026-12-07T01:27:02.928827290Z [2026-12-07 02:27:02.928] [smf_app] [debug] NF Update NF response
+2026-12-07T01:27:02.928830653Z [2026-12-07 02:27:02.928] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:27:02.928865912Z [2026-12-07 02:27:02.928] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:27:03.870547495Z [2026-12-07 02:27:03.870] [smf_n4 ] [info] TIME-OUT event timer id 4
+2026-12-07T01:27:03.870577414Z [2026-12-07 02:27:03.870] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:27:03.870611314Z [2026-12-07 02:27:03.870] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:27:03.870656284Z [2026-12-07 02:27:03.870] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:27:08.871127292Z [2026-12-07 02:27:08.870] [smf_n4 ] [info] TIME-OUT event timer id 11
+2026-12-07T01:27:12.929150062Z [2026-12-07 02:27:12.928] [smf_app] [info] TIME-OUT event timer id 8
+2026-12-07T01:27:12.929178738Z [2026-12-07 02:27:12.928] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:27:12.929183534Z [2026-12-07 02:27:12.929] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:27:12.929187005Z [2026-12-07 02:27:12.929] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:27:12.929192457Z [2026-12-07 02:27:12.929] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:27:12.929196711Z [2026-12-07 02:27:12.929] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:27:12.930683012Z [2026-12-07 02:27:12.930] [smf_sbi] [debug] Response data 
+2026-12-07T01:27:12.930699745Z [2026-12-07 02:27:12.930] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:27:12.930704716Z [2026-12-07 02:27:12.930] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:27:12.930708003Z  
+2026-12-07T01:27:12.930712901Z [2026-12-07 02:27:12.930] [smf_app] [debug] NF Update NF response
+2026-12-07T01:27:12.930716235Z [2026-12-07 02:27:12.930] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:27:12.930719239Z [2026-12-07 02:27:12.930] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:27:13.870961374Z [2026-12-07 02:27:13.870] [smf_n4 ] [info] TIME-OUT event timer id 12
+2026-12-07T01:27:13.870983822Z [2026-12-07 02:27:13.870] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:27:13.871023322Z [2026-12-07 02:27:13.870] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:27:13.871031689Z [2026-12-07 02:27:13.870] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:27:18.871188624Z [2026-12-07 02:27:18.871] [smf_n4 ] [info] TIME-OUT event timer id 16
+2026-12-07T01:27:22.930917461Z [2026-12-07 02:27:22.930] [smf_app] [info] TIME-OUT event timer id 13
+2026-12-07T01:27:22.930944705Z [2026-12-07 02:27:22.930] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:27:22.930949914Z [2026-12-07 02:27:22.930] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:27:22.930963919Z [2026-12-07 02:27:22.930] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:27:22.931005742Z [2026-12-07 02:27:22.930] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:27:22.931013709Z [2026-12-07 02:27:22.930] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:27:22.932197654Z [2026-12-07 02:27:22.932] [smf_sbi] [debug] Response data 
+2026-12-07T01:27:22.932211890Z [2026-12-07 02:27:22.932] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:27:22.932216093Z [2026-12-07 02:27:22.932] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:27:22.932219484Z  
+2026-12-07T01:27:22.932222579Z [2026-12-07 02:27:22.932] [smf_app] [debug] NF Update NF response
+2026-12-07T01:27:22.932225561Z [2026-12-07 02:27:22.932] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:27:22.932228956Z [2026-12-07 02:27:22.932] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:27:23.871609791Z [2026-12-07 02:27:23.871] [smf_n4 ] [info] TIME-OUT event timer id 17
+2026-12-07T01:27:23.871626455Z [2026-12-07 02:27:23.871] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:27:23.871632318Z [2026-12-07 02:27:23.871] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:27:23.871637071Z [2026-12-07 02:27:23.871] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:27:28.872051127Z [2026-12-07 02:27:28.871] [smf_n4 ] [info] TIME-OUT event timer id 21
+2026-12-07T01:27:32.932434448Z [2026-12-07 02:27:32.932] [smf_app] [info] TIME-OUT event timer id 18
+2026-12-07T01:27:32.932521292Z [2026-12-07 02:27:32.932] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:27:32.932527487Z [2026-12-07 02:27:32.932] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:27:32.932532450Z [2026-12-07 02:27:32.932] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:27:32.932545791Z [2026-12-07 02:27:32.932] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:27:32.932549769Z [2026-12-07 02:27:32.932] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:27:32.933921463Z [2026-12-07 02:27:32.933] [smf_sbi] [debug] Response data 
+2026-12-07T01:27:32.933931288Z [2026-12-07 02:27:32.933] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:27:32.933934614Z [2026-12-07 02:27:32.933] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:27:32.933937600Z  
+2026-12-07T01:27:32.933941389Z [2026-12-07 02:27:32.933] [smf_app] [debug] NF Update NF response
+2026-12-07T01:27:32.933944407Z [2026-12-07 02:27:32.933] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:27:32.933962043Z [2026-12-07 02:27:32.933] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:27:33.872256456Z [2026-12-07 02:27:33.872] [smf_n4 ] [info] TIME-OUT event timer id 22
+2026-12-07T01:27:33.872281685Z [2026-12-07 02:27:33.872] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:27:33.872587523Z [2026-12-07 02:27:33.872] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:27:33.872592958Z [2026-12-07 02:27:33.872] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:27:38.872792262Z [2026-12-07 02:27:38.872] [smf_n4 ] [info] TIME-OUT event timer id 26
+2026-12-07T01:27:42.934481547Z [2026-12-07 02:27:42.934] [smf_app] [info] TIME-OUT event timer id 23
+2026-12-07T01:27:42.934505297Z [2026-12-07 02:27:42.934] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:27:42.934507877Z [2026-12-07 02:27:42.934] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:27:42.934509850Z [2026-12-07 02:27:42.934] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:27:42.934564529Z [2026-12-07 02:27:42.934] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:27:42.934569783Z [2026-12-07 02:27:42.934] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:27:42.935929841Z [2026-12-07 02:27:42.935] [smf_sbi] [debug] Response data 
+2026-12-07T01:27:42.935947629Z [2026-12-07 02:27:42.935] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:27:42.935951846Z [2026-12-07 02:27:42.935] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:27:42.935955018Z  
+2026-12-07T01:27:42.935958093Z [2026-12-07 02:27:42.935] [smf_app] [debug] NF Update NF response
+2026-12-07T01:27:42.935961070Z [2026-12-07 02:27:42.935] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:27:42.935964590Z [2026-12-07 02:27:42.935] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:27:43.873074775Z [2026-12-07 02:27:43.872] [smf_n4 ] [info] TIME-OUT event timer id 27
+2026-12-07T01:27:43.873131885Z [2026-12-07 02:27:43.872] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:27:43.873201945Z [2026-12-07 02:27:43.873] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:27:43.873233909Z [2026-12-07 02:27:43.873] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:27:48.873435021Z [2026-12-07 02:27:48.873] [smf_n4 ] [info] TIME-OUT event timer id 31
+2026-12-07T01:27:52.936457153Z [2026-12-07 02:27:52.936] [smf_app] [info] TIME-OUT event timer id 28
+2026-12-07T01:27:52.936471156Z [2026-12-07 02:27:52.936] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:27:52.936474909Z [2026-12-07 02:27:52.936] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:27:52.936489239Z [2026-12-07 02:27:52.936] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:27:52.936550286Z [2026-12-07 02:27:52.936] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:27:52.936557711Z [2026-12-07 02:27:52.936] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:27:52.937903806Z [2026-12-07 02:27:52.937] [smf_sbi] [debug] Response data 
+2026-12-07T01:27:52.937926462Z [2026-12-07 02:27:52.937] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:27:52.937928959Z [2026-12-07 02:27:52.937] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:27:52.937931093Z  
+2026-12-07T01:27:52.937933132Z [2026-12-07 02:27:52.937] [smf_app] [debug] NF Update NF response
+2026-12-07T01:27:52.937935279Z [2026-12-07 02:27:52.937] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:27:52.937937434Z [2026-12-07 02:27:52.937] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:27:53.873611155Z [2026-12-07 02:27:53.873] [smf_n4 ] [info] TIME-OUT event timer id 32
+2026-12-07T01:27:53.873665589Z [2026-12-07 02:27:53.873] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:27:53.873697636Z [2026-12-07 02:27:53.873] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:27:53.873704918Z [2026-12-07 02:27:53.873] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:27:58.873763455Z [2026-12-07 02:27:58.873] [smf_n4 ] [info] TIME-OUT event timer id 36
+2026-12-07T01:28:02.938237945Z [2026-12-07 02:28:02.938] [smf_app] [info] TIME-OUT event timer id 33
+2026-12-07T01:28:02.938259808Z [2026-12-07 02:28:02.938] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:28:02.938263454Z [2026-12-07 02:28:02.938] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:28:02.938266263Z [2026-12-07 02:28:02.938] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:28:02.938375491Z [2026-12-07 02:28:02.938] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:28:02.938398862Z [2026-12-07 02:28:02.938] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:28:02.939725352Z [2026-12-07 02:28:02.939] [smf_sbi] [debug] Response data 
+2026-12-07T01:28:02.939735361Z [2026-12-07 02:28:02.939] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:28:02.939738554Z [2026-12-07 02:28:02.939] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:28:02.939741435Z  
+2026-12-07T01:28:02.939744224Z [2026-12-07 02:28:02.939] [smf_app] [debug] NF Update NF response
+2026-12-07T01:28:02.939756486Z [2026-12-07 02:28:02.939] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:28:02.939759016Z [2026-12-07 02:28:02.939] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:28:03.874174797Z [2026-12-07 02:28:03.873] [smf_n4 ] [info] TIME-OUT event timer id 37
+2026-12-07T01:28:03.874202820Z [2026-12-07 02:28:03.873] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:28:03.874313952Z [2026-12-07 02:28:03.874] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:28:03.874318512Z [2026-12-07 02:28:03.874] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:28:08.874272955Z [2026-12-07 02:28:08.874] [smf_n4 ] [info] TIME-OUT event timer id 41
+2026-12-07T01:28:12.940266188Z [2026-12-07 02:28:12.940] [smf_app] [info] TIME-OUT event timer id 38
+2026-12-07T01:28:12.940281898Z [2026-12-07 02:28:12.940] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:28:12.940285479Z [2026-12-07 02:28:12.940] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:28:12.940288105Z [2026-12-07 02:28:12.940] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:28:12.940471340Z [2026-12-07 02:28:12.940] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:28:12.940478160Z [2026-12-07 02:28:12.940] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:28:12.941729626Z [2026-12-07 02:28:12.941] [smf_sbi] [debug] Response data 
+2026-12-07T01:28:12.941740415Z [2026-12-07 02:28:12.941] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:28:12.941743284Z [2026-12-07 02:28:12.941] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:28:12.941745611Z  
+2026-12-07T01:28:12.941747781Z [2026-12-07 02:28:12.941] [smf_app] [debug] NF Update NF response
+2026-12-07T01:28:12.941750061Z [2026-12-07 02:28:12.941] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:28:12.941752344Z [2026-12-07 02:28:12.941] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:28:13.874639118Z [2026-12-07 02:28:13.874] [smf_n4 ] [info] TIME-OUT event timer id 42
+2026-12-07T01:28:13.874667785Z [2026-12-07 02:28:13.874] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:28:13.874715322Z [2026-12-07 02:28:13.874] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:28:13.874719225Z [2026-12-07 02:28:13.874] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:28:18.874685790Z [2026-12-07 02:28:18.874] [smf_n4 ] [info] TIME-OUT event timer id 46
+2026-12-07T01:28:22.942073779Z [2026-12-07 02:28:22.941] [smf_app] [info] TIME-OUT event timer id 43
+2026-12-07T01:28:22.942107209Z [2026-12-07 02:28:22.941] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:28:22.942129808Z [2026-12-07 02:28:22.941] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:28:22.942134097Z [2026-12-07 02:28:22.941] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:28:22.942138191Z [2026-12-07 02:28:22.941] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:28:22.942169964Z [2026-12-07 02:28:22.942] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:28:22.943681461Z [2026-12-07 02:28:22.943] [smf_sbi] [debug] Response data 
+2026-12-07T01:28:22.943694252Z [2026-12-07 02:28:22.943] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:28:22.943697418Z [2026-12-07 02:28:22.943] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:28:22.943699838Z  
+2026-12-07T01:28:22.943702098Z [2026-12-07 02:28:22.943] [smf_app] [debug] NF Update NF response
+2026-12-07T01:28:22.943704467Z [2026-12-07 02:28:22.943] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:28:22.943706807Z [2026-12-07 02:28:22.943] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:28:23.875239214Z [2026-12-07 02:28:23.874] [smf_n4 ] [info] TIME-OUT event timer id 47
+2026-12-07T01:28:23.875247320Z [2026-12-07 02:28:23.874] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:28:23.875251317Z [2026-12-07 02:28:23.875] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:28:23.875255003Z [2026-12-07 02:28:23.875] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:28:28.875486476Z [2026-12-07 02:28:28.875] [smf_n4 ] [info] TIME-OUT event timer id 51
+2026-12-07T01:28:32.943868929Z [2026-12-07 02:28:32.943] [smf_app] [info] TIME-OUT event timer id 48
+2026-12-07T01:28:32.943881457Z [2026-12-07 02:28:32.943] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:28:32.943886259Z [2026-12-07 02:28:32.943] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:28:32.943890890Z [2026-12-07 02:28:32.943] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:28:32.943968116Z [2026-12-07 02:28:32.943] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:28:32.943988712Z [2026-12-07 02:28:32.943] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:28:32.945320142Z [2026-12-07 02:28:32.945] [smf_sbi] [debug] Response data 
+2026-12-07T01:28:32.945332716Z [2026-12-07 02:28:32.945] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:28:32.945335979Z [2026-12-07 02:28:32.945] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:28:32.945338568Z  
+2026-12-07T01:28:32.945365425Z [2026-12-07 02:28:32.945] [smf_app] [debug] NF Update NF response
+2026-12-07T01:28:32.945367450Z [2026-12-07 02:28:32.945] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:28:32.945369275Z [2026-12-07 02:28:32.945] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:28:33.875403768Z [2026-12-07 02:28:33.875] [smf_n4 ] [info] TIME-OUT event timer id 52
+2026-12-07T01:28:33.875429667Z [2026-12-07 02:28:33.875] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:28:33.875584401Z [2026-12-07 02:28:33.875] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:28:33.875588808Z [2026-12-07 02:28:33.875] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:28:38.875693934Z [2026-12-07 02:28:38.875] [smf_n4 ] [info] TIME-OUT event timer id 56
+2026-12-07T01:28:42.945555138Z [2026-12-07 02:28:42.945] [smf_app] [info] TIME-OUT event timer id 53
+2026-12-07T01:28:42.945574590Z [2026-12-07 02:28:42.945] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:28:42.945578243Z [2026-12-07 02:28:42.945] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:28:42.945580819Z [2026-12-07 02:28:42.945] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:28:42.945758162Z [2026-12-07 02:28:42.945] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:28:42.945763889Z [2026-12-07 02:28:42.945] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:28:42.947056854Z [2026-12-07 02:28:42.946] [smf_sbi] [debug] Response data 
+2026-12-07T01:28:42.947070901Z [2026-12-07 02:28:42.946] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:28:42.947073600Z [2026-12-07 02:28:42.946] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:28:42.947075565Z  
+2026-12-07T01:28:42.947077366Z [2026-12-07 02:28:42.947] [smf_app] [debug] NF Update NF response
+2026-12-07T01:28:42.947079186Z [2026-12-07 02:28:42.947] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:28:42.947081010Z [2026-12-07 02:28:42.947] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:28:43.876246783Z [2026-12-07 02:28:43.876] [smf_n4 ] [info] TIME-OUT event timer id 57
+2026-12-07T01:28:43.876276247Z [2026-12-07 02:28:43.876] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:28:43.876416719Z [2026-12-07 02:28:43.876] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:28:43.876425194Z [2026-12-07 02:28:43.876] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:28:48.876423434Z [2026-12-07 02:28:48.876] [smf_n4 ] [info] TIME-OUT event timer id 61
+2026-12-07T01:28:52.947499223Z [2026-12-07 02:28:52.947] [smf_app] [info] TIME-OUT event timer id 58
+2026-12-07T01:28:52.947531589Z [2026-12-07 02:28:52.947] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:28:52.947536008Z [2026-12-07 02:28:52.947] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:28:52.947539565Z [2026-12-07 02:28:52.947] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:28:52.947544600Z [2026-12-07 02:28:52.947] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:28:52.947546673Z [2026-12-07 02:28:52.947] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:28:52.949074933Z [2026-12-07 02:28:52.948] [smf_sbi] [debug] Response data 
+2026-12-07T01:28:52.954624608Z [2026-12-07 02:28:52.948] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:28:52.954644166Z [2026-12-07 02:28:52.948] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:28:52.954646446Z  
+2026-12-07T01:28:52.954651177Z [2026-12-07 02:28:52.949] [smf_app] [debug] NF Update NF response
+2026-12-07T01:28:52.954666117Z [2026-12-07 02:28:52.949] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:28:52.954667852Z [2026-12-07 02:28:52.949] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:28:53.876997005Z [2026-12-07 02:28:53.876] [smf_n4 ] [info] TIME-OUT event timer id 62
+2026-12-07T01:28:53.877011022Z [2026-12-07 02:28:53.876] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:28:53.877014727Z [2026-12-07 02:28:53.876] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:28:53.877018466Z [2026-12-07 02:28:53.876] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:28:58.877123128Z [2026-12-07 02:28:58.876] [smf_n4 ] [info] TIME-OUT event timer id 66
+2026-12-07T01:29:02.949388284Z [2026-12-07 02:29:02.949] [smf_app] [info] TIME-OUT event timer id 63
+2026-12-07T01:29:02.949402904Z [2026-12-07 02:29:02.949] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:29:02.949406642Z [2026-12-07 02:29:02.949] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:29:02.949409942Z [2026-12-07 02:29:02.949] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:29:02.949519212Z [2026-12-07 02:29:02.949] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:29:02.949526453Z [2026-12-07 02:29:02.949] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:29:02.950927336Z [2026-12-07 02:29:02.950] [smf_sbi] [debug] Response data 
+2026-12-07T01:29:02.950956229Z [2026-12-07 02:29:02.950] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:29:02.950961219Z [2026-12-07 02:29:02.950] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:29:02.950971981Z  
+2026-12-07T01:29:02.950974492Z [2026-12-07 02:29:02.950] [smf_app] [debug] NF Update NF response
+2026-12-07T01:29:02.950976891Z [2026-12-07 02:29:02.950] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:29:02.950979234Z [2026-12-07 02:29:02.950] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:29:03.877575517Z [2026-12-07 02:29:03.877] [smf_n4 ] [info] TIME-OUT event timer id 67
+2026-12-07T01:29:03.877595344Z [2026-12-07 02:29:03.877] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:29:03.877645664Z [2026-12-07 02:29:03.877] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:29:03.877650337Z [2026-12-07 02:29:03.877] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:29:08.877660543Z [2026-12-07 02:29:08.877] [smf_n4 ] [info] TIME-OUT event timer id 71
+2026-12-07T01:29:12.951488568Z [2026-12-07 02:29:12.951] [smf_app] [info] TIME-OUT event timer id 68
+2026-12-07T01:29:12.951501411Z [2026-12-07 02:29:12.951] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:29:12.951504640Z [2026-12-07 02:29:12.951] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:29:12.951507298Z [2026-12-07 02:29:12.951] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:29:12.951562208Z [2026-12-07 02:29:12.951] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:29:12.951572822Z [2026-12-07 02:29:12.951] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:29:12.953125938Z [2026-12-07 02:29:12.952] [smf_sbi] [debug] Response data 
+2026-12-07T01:29:12.953141782Z [2026-12-07 02:29:12.952] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:29:12.953145596Z [2026-12-07 02:29:12.952] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:29:12.953148735Z  
+2026-12-07T01:29:12.953151645Z [2026-12-07 02:29:12.953] [smf_app] [debug] NF Update NF response
+2026-12-07T01:29:12.953154561Z [2026-12-07 02:29:12.953] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:29:12.953157419Z [2026-12-07 02:29:12.953] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:29:13.878383361Z [2026-12-07 02:29:13.878] [smf_n4 ] [info] TIME-OUT event timer id 72
+2026-12-07T01:29:13.878589861Z [2026-12-07 02:29:13.878] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:29:13.878597738Z [2026-12-07 02:29:13.878] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:29:13.878602242Z [2026-12-07 02:29:13.878] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:29:18.878467415Z [2026-12-07 02:29:18.878] [smf_n4 ] [info] TIME-OUT event timer id 76
+2026-12-07T01:29:22.953472731Z [2026-12-07 02:29:22.953] [smf_app] [info] TIME-OUT event timer id 73
+2026-12-07T01:29:22.953525332Z [2026-12-07 02:29:22.953] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:29:22.953529539Z [2026-12-07 02:29:22.953] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:29:22.953532626Z [2026-12-07 02:29:22.953] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:29:22.953675353Z [2026-12-07 02:29:22.953] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:29:22.953681187Z [2026-12-07 02:29:22.953] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:29:22.955079309Z [2026-12-07 02:29:22.954] [smf_sbi] [debug] Response data 
+2026-12-07T01:29:22.955089864Z [2026-12-07 02:29:22.954] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:29:22.955092353Z [2026-12-07 02:29:22.955] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:29:22.955094211Z  
+2026-12-07T01:29:22.955095996Z [2026-12-07 02:29:22.955] [smf_app] [debug] NF Update NF response
+2026-12-07T01:29:22.955097795Z [2026-12-07 02:29:22.955] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:29:22.955099594Z [2026-12-07 02:29:22.955] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:29:23.879046026Z [2026-12-07 02:29:23.878] [smf_n4 ] [info] TIME-OUT event timer id 77
+2026-12-07T01:29:23.879089265Z [2026-12-07 02:29:23.878] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:29:23.879341672Z [2026-12-07 02:29:23.879] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:29:23.879350585Z [2026-12-07 02:29:23.879] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:29:28.879230593Z [2026-12-07 02:29:28.879] [smf_n4 ] [info] TIME-OUT event timer id 81
+2026-12-07T01:29:32.955340506Z [2026-12-07 02:29:32.955] [smf_app] [info] TIME-OUT event timer id 78
+2026-12-07T01:29:32.955360904Z [2026-12-07 02:29:32.955] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:29:32.955363639Z [2026-12-07 02:29:32.955] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:29:32.955365891Z [2026-12-07 02:29:32.955] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:29:32.955516171Z [2026-12-07 02:29:32.955] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:29:32.955523920Z [2026-12-07 02:29:32.955] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:29:32.957059030Z [2026-12-07 02:29:32.956] [smf_sbi] [debug] Response data 
+2026-12-07T01:29:32.957070801Z [2026-12-07 02:29:32.956] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:29:32.957083954Z [2026-12-07 02:29:32.956] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:29:32.957086546Z  
+2026-12-07T01:29:32.957088874Z [2026-12-07 02:29:32.957] [smf_app] [debug] NF Update NF response
+2026-12-07T01:29:32.957091244Z [2026-12-07 02:29:32.957] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:29:32.957093593Z [2026-12-07 02:29:32.957] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:29:33.879544967Z [2026-12-07 02:29:33.879] [smf_n4 ] [info] TIME-OUT event timer id 82
+2026-12-07T01:29:33.879559832Z [2026-12-07 02:29:33.879] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:29:33.879665017Z [2026-12-07 02:29:33.879] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:29:33.879673440Z [2026-12-07 02:29:33.879] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:29:38.879721182Z [2026-12-07 02:29:38.879] [smf_n4 ] [info] TIME-OUT event timer id 86
+2026-12-07T01:29:42.957249489Z [2026-12-07 02:29:42.957] [smf_app] [info] TIME-OUT event timer id 83
+2026-12-07T01:29:42.957272404Z [2026-12-07 02:29:42.957] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:29:42.957276025Z [2026-12-07 02:29:42.957] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:29:42.957278836Z [2026-12-07 02:29:42.957] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:29:42.957430118Z [2026-12-07 02:29:42.957] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:29:42.957442433Z [2026-12-07 02:29:42.957] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:29:42.958754340Z [2026-12-07 02:29:42.958] [smf_sbi] [debug] Response data 
+2026-12-07T01:29:42.958770775Z [2026-12-07 02:29:42.958] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:29:42.958776948Z [2026-12-07 02:29:42.958] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:29:42.958781865Z  
+2026-12-07T01:29:42.958786324Z [2026-12-07 02:29:42.958] [smf_app] [debug] NF Update NF response
+2026-12-07T01:29:42.958790628Z [2026-12-07 02:29:42.958] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:29:42.958796141Z [2026-12-07 02:29:42.958] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:29:43.880447797Z [2026-12-07 02:29:43.880] [smf_n4 ] [info] TIME-OUT event timer id 87
+2026-12-07T01:29:43.880474269Z [2026-12-07 02:29:43.880] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:29:43.880479416Z [2026-12-07 02:29:43.880] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:29:43.880483459Z [2026-12-07 02:29:43.880] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:29:48.880458094Z [2026-12-07 02:29:48.880] [smf_n4 ] [info] TIME-OUT event timer id 91
+2026-12-07T01:29:52.958936662Z [2026-12-07 02:29:52.958] [smf_app] [info] TIME-OUT event timer id 88
+2026-12-07T01:29:52.958957375Z [2026-12-07 02:29:52.958] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:29:52.958960713Z [2026-12-07 02:29:52.958] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:29:52.959188752Z [2026-12-07 02:29:52.958] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:29:52.959194481Z [2026-12-07 02:29:52.959] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:29:52.959197299Z [2026-12-07 02:29:52.959] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:29:52.960476512Z [2026-12-07 02:29:52.960] [smf_sbi] [debug] Response data 
+2026-12-07T01:29:52.960488444Z [2026-12-07 02:29:52.960] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:29:52.960493231Z [2026-12-07 02:29:52.960] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:29:52.960496155Z  
+2026-12-07T01:29:52.960498372Z [2026-12-07 02:29:52.960] [smf_app] [debug] NF Update NF response
+2026-12-07T01:29:52.960500811Z [2026-12-07 02:29:52.960] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:29:52.960503202Z [2026-12-07 02:29:52.960] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:29:53.881151688Z [2026-12-07 02:29:53.880] [smf_n4 ] [info] TIME-OUT event timer id 92
+2026-12-07T01:29:53.881182456Z [2026-12-07 02:29:53.880] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:29:53.881186499Z [2026-12-07 02:29:53.881] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:29:53.881189269Z [2026-12-07 02:29:53.881] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:29:58.881310023Z [2026-12-07 02:29:58.881] [smf_n4 ] [info] TIME-OUT event timer id 96
+2026-12-07T01:30:02.961157472Z [2026-12-07 02:30:02.960] [smf_app] [info] TIME-OUT event timer id 93
+2026-12-07T01:30:02.961176896Z [2026-12-07 02:30:02.960] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:30:02.961179731Z [2026-12-07 02:30:02.961] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:30:02.961182556Z [2026-12-07 02:30:02.961] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:30:02.961186792Z [2026-12-07 02:30:02.961] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:30:02.961194618Z [2026-12-07 02:30:02.961] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:30:02.962657139Z [2026-12-07 02:30:02.962] [smf_sbi] [debug] Response data 
+2026-12-07T01:30:02.962668546Z [2026-12-07 02:30:02.962] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:30:02.962678378Z [2026-12-07 02:30:02.962] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:30:02.962681004Z  
+2026-12-07T01:30:02.962683217Z [2026-12-07 02:30:02.962] [smf_app] [debug] NF Update NF response
+2026-12-07T01:30:02.962685446Z [2026-12-07 02:30:02.962] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:30:02.962687714Z [2026-12-07 02:30:02.962] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:30:03.881393497Z [2026-12-07 02:30:03.881] [smf_n4 ] [info] TIME-OUT event timer id 97
+2026-12-07T01:30:03.881420072Z [2026-12-07 02:30:03.881] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:30:03.881648698Z [2026-12-07 02:30:03.881] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:30:03.881679012Z [2026-12-07 02:30:03.881] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:30:08.881647156Z [2026-12-07 02:30:08.881] [smf_n4 ] [info] TIME-OUT event timer id 101
+2026-12-07T01:30:12.962877406Z [2026-12-07 02:30:12.962] [smf_app] [info] TIME-OUT event timer id 98
+2026-12-07T01:30:12.962906922Z [2026-12-07 02:30:12.962] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:30:12.962909555Z [2026-12-07 02:30:12.962] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:30:12.962914942Z [2026-12-07 02:30:12.962] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:30:12.962962258Z [2026-12-07 02:30:12.962] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:30:12.962965148Z [2026-12-07 02:30:12.962] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:30:12.964508788Z [2026-12-07 02:30:12.964] [smf_sbi] [debug] Response data 
+2026-12-07T01:30:12.964522111Z [2026-12-07 02:30:12.964] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:30:12.964525292Z [2026-12-07 02:30:12.964] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:30:12.964527677Z  
+2026-12-07T01:30:12.964530165Z [2026-12-07 02:30:12.964] [smf_app] [debug] NF Update NF response
+2026-12-07T01:30:12.964532378Z [2026-12-07 02:30:12.964] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:30:12.964534651Z [2026-12-07 02:30:12.964] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:30:13.882235273Z [2026-12-07 02:30:13.881] [smf_n4 ] [info] TIME-OUT event timer id 102
+2026-12-07T01:30:13.882250027Z [2026-12-07 02:30:13.881] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:30:13.882344026Z [2026-12-07 02:30:13.882] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:30:13.882348842Z [2026-12-07 02:30:13.882] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:30:18.882594966Z [2026-12-07 02:30:18.882] [smf_n4 ] [info] TIME-OUT event timer id 106
+2026-12-07T01:30:22.965087882Z [2026-12-07 02:30:22.964] [smf_app] [info] TIME-OUT event timer id 103
+2026-12-07T01:30:22.965104007Z [2026-12-07 02:30:22.964] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:30:22.965108618Z [2026-12-07 02:30:22.964] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:30:22.965112583Z [2026-12-07 02:30:22.964] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:30:22.965361576Z [2026-12-07 02:30:22.965] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:30:22.965372018Z [2026-12-07 02:30:22.965] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:30:22.966606357Z [2026-12-07 02:30:22.966] [smf_sbi] [debug] Response data 
+2026-12-07T01:30:22.966617810Z [2026-12-07 02:30:22.966] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:30:22.966621459Z [2026-12-07 02:30:22.966] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:30:22.966624393Z  
+2026-12-07T01:30:22.966627194Z [2026-12-07 02:30:22.966] [smf_app] [debug] NF Update NF response
+2026-12-07T01:30:22.966630145Z [2026-12-07 02:30:22.966] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:30:22.966633041Z [2026-12-07 02:30:22.966] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:30:23.882831309Z [2026-12-07 02:30:23.882] [smf_n4 ] [info] TIME-OUT event timer id 107
+2026-12-07T01:30:23.882844149Z [2026-12-07 02:30:23.882] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:30:23.882849258Z [2026-12-07 02:30:23.882] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:30:23.882853713Z [2026-12-07 02:30:23.882] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:30:28.883307974Z [2026-12-07 02:30:28.883] [smf_n4 ] [info] TIME-OUT event timer id 111
+2026-12-07T01:30:32.967376897Z [2026-12-07 02:30:32.967] [smf_app] [info] TIME-OUT event timer id 108
+2026-12-07T01:30:32.967409422Z [2026-12-07 02:30:32.967] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:30:32.967412852Z [2026-12-07 02:30:32.967] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:30:32.967415483Z [2026-12-07 02:30:32.967] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:30:32.967418561Z [2026-12-07 02:30:32.967] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:30:32.967421257Z [2026-12-07 02:30:32.967] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:30:32.968711746Z [2026-12-07 02:30:32.968] [smf_sbi] [debug] Response data 
+2026-12-07T01:30:32.968740088Z [2026-12-07 02:30:32.968] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:30:32.968744135Z [2026-12-07 02:30:32.968] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:30:32.968746523Z  
+2026-12-07T01:30:32.968748681Z [2026-12-07 02:30:32.968] [smf_app] [debug] NF Update NF response
+2026-12-07T01:30:32.968750894Z [2026-12-07 02:30:32.968] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:30:32.968753171Z [2026-12-07 02:30:32.968] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:30:33.883139383Z [2026-12-07 02:30:33.882] [smf_n4 ] [info] TIME-OUT event timer id 112
+2026-12-07T01:30:33.883202681Z [2026-12-07 02:30:33.882] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:30:33.883493102Z [2026-12-07 02:30:33.883] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:30:33.883519475Z [2026-12-07 02:30:33.883] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:30:38.883576408Z [2026-12-07 02:30:38.883] [smf_n4 ] [info] TIME-OUT event timer id 116
+2026-12-07T01:30:42.969258285Z [2026-12-07 02:30:42.969] [smf_app] [info] TIME-OUT event timer id 113
+2026-12-07T01:30:42.969277334Z [2026-12-07 02:30:42.969] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+2026-12-07T01:30:42.969314151Z [2026-12-07 02:30:42.969] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+2026-12-07T01:30:42.969319449Z [2026-12-07 02:30:42.969] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+2026-12-07T01:30:42.969363687Z [2026-12-07 02:30:42.969] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc10.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/b7cac622-31a5-4821-81f9-13ac6e24392d
+2026-12-07T01:30:42.969373487Z [2026-12-07 02:30:42.969] [smf_sbi] [debug] Send a simple HTTP request
+2026-12-07T01:30:42.970626584Z [2026-12-07 02:30:42.970] [smf_sbi] [debug] Response data 
+2026-12-07T01:30:42.970637065Z [2026-12-07 02:30:42.970] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+2026-12-07T01:30:42.970640628Z [2026-12-07 02:30:42.970] [smf_sbi] [debug] NF Update, response from NRF: 
+2026-12-07T01:30:42.970644788Z  
+2026-12-07T01:30:42.970647163Z [2026-12-07 02:30:42.970] [smf_app] [debug] NF Update NF response
+2026-12-07T01:30:42.970649521Z [2026-12-07 02:30:42.970] [smf_app] [debug] SMF has successfully registered to NRF.
+2026-12-07T01:30:42.970651864Z [2026-12-07 02:30:42.970] [smf_app] [debug] Set NRF Heartbeat timer (10)
+2026-12-07T01:30:43.883787074Z [2026-12-07 02:30:43.883] [smf_n4 ] [info] TIME-OUT event timer id 117
+2026-12-07T01:30:43.883814719Z [2026-12-07 02:30:43.883] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9938012661096935708 starting
+2026-12-07T01:30:43.883924550Z [2026-12-07 02:30:43.883] [smf_n4 ] [info] handle_receive(16 bytes)
+2026-12-07T01:30:43.883960922Z [2026-12-07 02:30:43.883] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+2026-12-07T01:30:48.884112183Z [2026-12-07 02:30:48.883] [smf_n4 ] [info] TIME-OUT event timer id 121
