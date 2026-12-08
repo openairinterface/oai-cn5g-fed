@@ -989,6 +989,7 @@ First I start a iperf3 server on the gnbsim container that I will keep for the w
 
 ``` shell
 docker-compose-host $: docker exec -d gnbsim-ebpf /bin/bash -c "nohup iperf3 -B 12.1.1.2 -s -4 > /tmp/iperf3_server_on_ue.log 2>&1"
+docker-compose-host $: timeout 10 docker exec gnbsim-ebpf sh -c 'until ss -H -ltn "sport = :5201" | grep -q .; do sleep 0.2; done'
 ```
 
 **TCP Downlink test**

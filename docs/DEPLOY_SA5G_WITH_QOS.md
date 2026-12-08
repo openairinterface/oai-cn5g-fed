@@ -337,6 +337,7 @@ The UPF only shapes downlink traffic, so the iperf3 server runs on the UE and th
 
 ``` shell
 docker-compose-host $: docker exec -d oai-nr-ue-5qi-1 iperf3 -s -B 12.1.1.2
+docker-compose-host $: timeout 10 docker exec oai-nr-ue-5qi-1 sh -c 'until ss -H -ltn "sport = :5201" | grep -q .; do sleep 0.2; done'
 ```
 
 Next, run an iperf3 client in `oai-ext-dn` to send downlink traffic to the UE. `-O 1` leaves the first second (TCP slow start) out of the results. Otherwise the data that fills the send buffer in that second is counted as sent, and the reported bitrate overshoots the configured limit:
@@ -389,6 +390,7 @@ Start an iperf3 server on the UE listening on port 8080:
 
 ``` shell
 docker-compose-host $: docker exec -d oai-nr-ue-5qi-1 iperf3 -s -B 12.1.1.2 -p 8080
+docker-compose-host $: timeout 10 docker exec oai-nr-ue-5qi-1 sh -c 'until ss -H -ltn "sport = :8080" | grep -q .; do sleep 0.2; done'
 ```
 
 Start an iperf3 client on the data network to generate traffic to port 8080:
@@ -467,6 +469,7 @@ Start an iperf3 server on the UE listening on port 5000 (the port targeted by th
 
 ``` shell
 docker-compose-host $: docker exec -d oai-nr-ue-5qi-1 iperf3 -s -B 12.1.1.2 -p 5000
+docker-compose-host $: timeout 10 docker exec oai-nr-ue-5qi-1 sh -c 'until ss -H -ltn "sport = :5000" | grep -q .; do sleep 0.2; done'
 ```
 
 Next, run an iperf3 client in `oai-ext-dn` to send downlink traffic to the UE on port 5000:

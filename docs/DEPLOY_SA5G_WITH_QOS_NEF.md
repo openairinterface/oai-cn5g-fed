@@ -242,6 +242,7 @@ Start an iperf3 server on the UE, listening on port 5000. It stays up for the wh
 
 ``` shell
 docker-compose-host $: docker exec -d oai-nr-ue-5qi-1 iperf3 -s -B 12.1.1.2 -p 5000
+docker-compose-host $: timeout 10 docker exec oai-nr-ue-5qi-1 sh -c 'until ss -H -ltn "sport = :5000" | grep -q .; do sleep 0.2; done'
 ```
 
 ### 7.1. Baseline: before any AF request
