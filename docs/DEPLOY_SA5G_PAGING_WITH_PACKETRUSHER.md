@@ -111,8 +111,8 @@ The UPF entry in `smf.upfs` must keep `enable_dl_pdr_in_pfcp_session_establishme
 Add the three settings:
 
 ``` shell
-docker-compose-host $: grep -q "^  paging:" conf/basic_nrf_config.yaml || sed -i 's/^  ue_mtu: 1500$/  ue_mtu: 1500\n  paging:\n    enable: yes\n    paging_policy_indicator: 1/' conf/basic_nrf_config.yaml
-docker-compose-host $: grep -q "^  datapath_configuration:" conf/basic_nrf_config.yaml || sed -i 's/^  remote_n6_gw: localhost .*$/&\n  datapath_configuration:\n    enable_dl_buffering: yes/' conf/basic_nrf_config.yaml
+docker-compose-host $: grep -q "^  paging:" conf/basic_nrf_config.yaml || sed -i 's/^  ue_mtu: 1400$/  ue_mtu: 1400\n  paging:\n    enable: yes\n    paging_policy_indicator: 1/' conf/basic_nrf_config.yaml
+docker-compose-host $: grep -q "^    enable_dl_buffering:" conf/basic_nrf_config.yaml || sed -i 's/^  datapath_configuration:$/&\n    enable_dl_buffering: yes/' conf/basic_nrf_config.yaml
 docker-compose-host $: grep -A2 "^  paging:" conf/basic_nrf_config.yaml
 docker-compose-host $: grep -A1 "^  datapath_configuration:" conf/basic_nrf_config.yaml
 ```
@@ -121,16 +121,17 @@ Expected result:
 
 ```yaml
 smf:
-  ue_mtu: 1500
+  ue_mtu: 1400
   paging:
     enable: yes
     paging_policy_indicator: 1
 ...
 upf:
   ...
-  remote_n6_gw: localhost      # Dummy host since simple-switch does not use N6 GW
   datapath_configuration:
     enable_dl_buffering: yes
+    n3_rx_threads: 1           # uplink threads, one N3 socket each; raise with dl_rx_queues
+    ...
 ```
 
 The UPF keeps the simple switch datapath of the basic deployment. For the eBPF datapath, also set `upf.support_features.enable_bar: yes`; see the UPF [paging documentation](https://github.com/openairinterface/oai-cn5g-upf/blob/develop/docs/PAGING.md).
@@ -336,7 +337,7 @@ Return the configuration files to the default tutorial state:
 
 ``` shell
 docker-compose-host $: sed -i '/^  paging:$/,/^    paging_policy_indicator: 1$/d' conf/basic_nrf_config.yaml
-docker-compose-host $: sed -i '/^  datapath_configuration:$/,/^    enable_dl_buffering: yes$/d' conf/basic_nrf_config.yaml
+docker-compose-host $: sed -i '/^    enable_dl_buffering: yes$/d' conf/basic_nrf_config.yaml
 docker-compose-host $: sed -i '/^amfif:/,/port:/ s/ip: ".*"/ip: "192.168.70.132"/' ran-conf/packetrusher.yaml
 ```
 
