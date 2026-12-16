@@ -117,15 +117,7 @@ docker-compose-host $: grep -q 'enable_urr' conf/basic_nrf_config_ebpf.yaml || s
 docker-compose-host $: grep -n 'enable_usage_reporting\|enable_urr\|enable_bpf_datapath:' conf/basic_nrf_config_ebpf.yaml
 ```
 
-## 4. Capture N4
-
-PFCP runs on UDP port 8805 between the SMF and the UPF, on the `demo-oai` bridge.
-
-``` shell
-docker-compose-host $: nohup sudo tshark -i demo-oai -f "udp port 8805" -w /tmp/oai/usage-reporting/n4.pcap > /tmp/oai/usage-reporting/tshark.log 2>&1 &
-```
-
-## 5. Deploy The Core Network
+## 4. Deploy The Core Network
 
 ``` shell
 docker-compose-host $: docker-compose -f docker-compose-basic-nrf-ebpf.yaml up -d
@@ -147,6 +139,17 @@ docker-compose-host $: docker logs oai-upf 2>&1 | grep -E "Enable Usage Reportin
 [upf_app] [info]   ├─ URR Reporting     :  ✓ on
 ```
 </details>
+
+## 5. Capture N4
+
+PFCP runs on UDP port 8805 between the SMF and the UPF, on the `demo-oai` bridge. Docker creates
+this bridge when it deploys the core network, so start the capture now, before the RAN: the PDU
+session, and with it the URR, is established in the next section.
+
+``` shell
+docker-compose-host $: nohup sudo tshark -i demo-oai -f "udp port 8805" -w /tmp/oai/usage-reporting/n4.pcap > /tmp/oai/usage-reporting/tshark.log 2>&1 &
+docker-compose-host $: timeout 30 bash -c 'until [ -s /tmp/oai/usage-reporting/n4.pcap ]; do sleep 1; done'
+```
 
 ## 6. Deploy The RAN
 
@@ -186,7 +189,7 @@ threshold. The XDP program raises an event, and the UPF reports right away inste
 the next timer.
 
 ``` shell
-docker-compose-host $: docker exec oai-nr-ue1 ping -c 5 -s 1000 192.168.72.135
+docker-compose-host $: docker exec oai-nr-ue1 ping -I oaitun_ue1 -c 5 -s 1000 192.168.72.135
 docker-compose-host $: timeout 30 bash -c 'until docker logs oai-smf 2>&1 | grep -q "Trigger         -> Volume Threshold"; do sleep 2; done'
 docker-compose-host $: docker logs oai-smf 2>&1 | grep -B3 -A9 "Trigger         -> Volume Threshold" | head -14
 ```
