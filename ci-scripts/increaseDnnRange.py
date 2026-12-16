@@ -79,6 +79,12 @@ if __name__ == '__main__':
                 lines += re.sub('grep 12.1.1', 'grep 12.1.0', line)
             elif (re.search('ipv4_subnet: "12.1.1.128/25"', line) is not None):
                 lines += re.sub("12.1.1.128/25", "13.1.1.128/25", line)
+            elif (re.search('ipv4_subnet: "12.1.1.128/26"', line) is not None):
+                lines += re.sub("12.1.1.128/26", "13.1.1.128/26", line)
+            elif (re.search('ipv4_subnet: "12.1.1.192/27"', line) is not None):
+                lines += re.sub("12.1.1.192/27", "13.1.1.192/27", line)
+            elif (re.search('ipv4_subnet: "12.1.1.224/27"', line) is not None):
+                lines += re.sub("12.1.1.224/27", "13.1.1.224/27", line)
             elif (re.search('ipv4_subnet: "12.1.1.64/26"', line) is not None):
                 lines += re.sub("12.1.1.64/26", "13.1.1.64/26", line)
             elif (re.search('ipv4_subnet: "12.1.1.0/26"', line) is not None):
