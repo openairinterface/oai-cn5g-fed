@@ -36,7 +36,7 @@ Currently the test suite is only supported on Ubuntu (22.04/24.04/26.04) distrib
 | --- | --- |
 | N2 Handover Between Two gNBs | yes |
 | Xn Handover Between Two gNBs | no — the core has no Xn support |
-| Paging Of An Idle UE | no — paging support is still being added |
+| Paging Of An Idle UE | yes |
 | Idle Cycle Single UE | yes |
 | UPF Throughput Single UE | yes |
 | Multi UE Registration And Deregistration | yes |

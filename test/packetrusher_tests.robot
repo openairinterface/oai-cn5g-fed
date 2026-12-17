@@ -121,32 +121,27 @@ Paging Of An Idle UE
     ...                ext-DN sends downlink traffic to its address, the core pages it
     ...                and the UE answers with a Service Request.
     ...
-    ...                NON-MANDATORY: paging support is still being added to the OAI
-    ...                core, so this is expected to fail for now. PacketRusher itself
-    ...                implements the full path (NGAP Paging handler, 5G-TMSI match,
-    ...                Service Request); gnbsim cannot express this test at all.
+    ...                PacketRusher implements the full path (NGAP Paging handler,
+    ...                5G-TMSI match, Service Request); gnbsim cannot express this
+    ...                test at all.
     ...
     ...                --timeBeforeReconnecting is deliberately long: PacketRusher
     ...                otherwise brings the UE back on its own about a second after it
     ...                goes idle, which would mask whether paging did anything.
     [Tags]    AMF  SMF  UPF  NRF
-    TRY
-        Prepare Packet Rusher    Paging
-        ...    multi-ue -n 1 --dedicatedGnb --tunnel --timeBeforeIdle ${IDLE_DELAY} --timeBeforeReconnecting ${RECONNECT_DELAY}
-        Start Packet Rusher
+    Prepare Packet Rusher    Paging
+    ...    multi-ue -n 1 --dedicatedGnb --tunnel --timeBeforeIdle ${IDLE_DELAY} --timeBeforeReconnecting ${RECONNECT_DELAY}
+    Start Packet Rusher
 
-        Wait Until Keyword Succeeds    60s  2s    Packet Rusher Log Should Contain    has successfully been configured
-        ${ue_ip} =    Get Ue Ip From Log
-        Wait Until Keyword Succeeds    60s  2s    Packet Rusher Log Should Contain    Switching to 5GMM-IDLE
+    Wait Until Keyword Succeeds    60s  2s    Packet Rusher Log Should Contain    has successfully been configured
+    ${ue_ip} =    Get Ue Ip From Log
+    Wait Until Keyword Succeeds    60s  2s    Packet Rusher Log Should Contain    Switching to 5GMM-IDLE
 
-        Trigger Downlink Traffic    ${EXT_DN1_NAME}    ${ue_ip}
+    Trigger Downlink Traffic    ${EXT_DN1_NAME}    ${ue_ip}
 
-        Wait Until Keyword Succeeds    30s  2s    Packet Rusher Log Should Contain    Receive Paging
-        Wait Until Keyword Succeeds    30s  2s    Packet Rusher Log Should Contain    Initiating Service Request
-        Packet Rusher Log Should Contain    Receive Service Accept
-    EXCEPT    AS    ${error_message}
-        Log    Non-mandatory test failed - paging support is still being added to the OAI core: ${error_message}    level=ERROR
-    END
+    Wait Until Keyword Succeeds    30s  2s    Packet Rusher Log Should Contain    Receive Paging
+    Wait Until Keyword Succeeds    30s  2s    Packet Rusher Log Should Contain    Initiating Service Request
+    Packet Rusher Log Should Contain    Receive Service Accept
 
 Idle Cycle Single UE
     [Documentation]    AN release and return: the UE establishes a PDU session, goes to
@@ -235,6 +230,11 @@ Launch CN For Packet Rusher
     @{replace_list} =    Create List    log_level    general
     Replace In Config    ${replace_list}    info
     Set Ext Dn Ue Subnet    ${UE_SUBNET}
+
+    # Paging is off by default in the SMF
+    ${paging} =    Evaluate    {"enable": True, "paging_policy_indicator": 1}
+    @{replace_list} =    Create List    smf    paging
+    Replace In Config    ${replace_list}    ${paging}
 
     Start CN
     Check Core Network Health Status
