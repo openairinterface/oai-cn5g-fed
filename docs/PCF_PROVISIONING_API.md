@@ -57,10 +57,33 @@ You can find the API specification here:
 ```
 /docker-compose/policies/policy_decision_api_spec.yaml
 ```
+# 4. Viewing the Documentation via Swagger UI
 
-# 4. API Endpoints
+Because this custom Provisioning API references core 3GPP data structures (such as `PccRule` and `QosData` found in TS 29.512), viewing the full specification requires loading the official 3GPP dependency definitions alongside our local definition file.
 
-## 4.1 QoS Data
+You can launch a local, interactive Swagger UI instance that handles these dependencies automatically by running the following commands from the root of the repository:
+
+```bash
+# 1. Navigate to the policies directory
+cd docker-compose/policies
+
+# 2. Clone the 3GPP schema repository and switch to the Release 17 branch
+git clone https://forge.3gpp.org/rep/all/5G_APIs.git
+cd 5G_APIs && git checkout REL-17 && cd ..
+
+# 3. Run the Swagger UI container with localized target volume mounts
+docker run -d -p 8080:8080 \
+  -v "$(pwd)/5G_APIs:/usr/share/nginx/html/specs" \
+  -v "$(pwd)/policy_decision_api_spec.yaml:/usr/share/nginx/html/specs/policy_decision_api_spec.yaml" \
+  -e URL=specs/policy_decision_api_spec.yaml \
+  swaggerapi/swagger-ui
+```
+
+# 5. API Endpoints
+
+While the full interactive documentation is accessible via Swagger UI, a quick overview featuring short descriptions and example requests for each endpoint is provided below.
+
+## 5.1 QoS Data
 
 **Create QoS Data**
 
@@ -141,7 +164,7 @@ DELETE /npcf-provisioning/v1/qosData/non-gbr-qos-5qi-9
 Host: oai-pcf:8080
 ```
 
-## 4.2 Traffic Control Data
+## 5.2 Traffic Control Data
 
 **Create Traffic Control Data**
 
@@ -231,7 +254,7 @@ DELETE /npcf-provisioning/v1/trafficControlData/redirection-scenario
 Host: oai-pcf:8080
 ```
 
-## 4.3 PCC Rules
+## 5.3 PCC Rules
 
 **Create PCC Rule**
 
@@ -317,7 +340,7 @@ DELETE /npcf-provisioning/v1/pccRule/non-gbr-rule-5qi-9
 Host: oai-pcf:8080
 ```
 
-## 4.4 Policy Decisions
+## 5.4 Policy Decisions
 
 **Create SUPI Decision**
 
@@ -388,11 +411,11 @@ Host: oai-pcf:8080
 
 **DNN and Slice Decisions work in the same manner. Check out the OpenAPI specification for more details.**
 
-# 5. Example Provisions
+# 6. Example Provisions
 
 Here are step-by-step examples of how to use the API to provision data:
 
-## 5.1. **Provisioning QoS Data**
+## 6.1. **Provisioning QoS Data**
 
   Send a `POST` request to create GBR QoS data.
 
@@ -421,7 +444,7 @@ Here are step-by-step examples of how to use the API to provision data:
   POST oai-pcf:8080/npcf-provisioning/v1/pccRule
   ```
 
-## 5.2. **Creating a PCC Rule**
+## 6.2. **Creating a PCC Rule**
 
  Send a `POST` request to create a PCC rule that references the QoS data created in the previous step.
 
@@ -448,7 +471,7 @@ Here are step-by-step examples of how to use the API to provision data:
   POST oai-pcf:8080/npcf-provisioning/v1/pccRule
   ```
 
-## 5.3. **Setting SUPI Policy Decisions**
+## 6.3. **Setting SUPI Policy Decisions**
 
   Use the `POST` request to create a policy decision for a specific SUPI that references the PCC rule created in the previous step.
 
@@ -467,7 +490,7 @@ Here are step-by-step examples of how to use the API to provision data:
   POST oai-pcf:8080/npcf-provisioning/v1/supiPolicyDecision
   ```
 
-## 5.4. **Create/Update a Default Policy Decision**
+## 6.4. **Create/Update a Default Policy Decision**
 **Step 1**: Create a non-gbr PCC rule with the ID `non-gbr-rule-5qi-9`, in the same way as described in steps 1-3.
 
 **Step 2**: Send a `POST` request to create or update the default policy decision.
@@ -483,7 +506,7 @@ Here are step-by-step examples of how to use the API to provision data:
   ```
   POST oai-pcf:8080/npcf-provisioning/v1/defaultDecision
   ```
-# 6. Error Handling and Status Codes
+# 7. Error Handling and Status Codes
 
 The API provides standard HTTP status codes to indicate success or failure. For example:
 - `200 OK` for successful GET requests.
