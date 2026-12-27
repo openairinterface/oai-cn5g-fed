@@ -41,6 +41,7 @@ run_mongo_db = true
 run_qos = true
 run_ethernet_pdu = true
 run_framed_routing = true
+run_usage_reporting = true
 
 //-------------------------------------------------------------------------------
 // Pipeline start
@@ -146,6 +147,7 @@ pipeline {
                 run_qos = true
                 run_ethernet_pdu = false
                 run_framed_routing = false
+                run_usage_reporting = false
               }
             }
             if (ii == AMF) {
@@ -162,6 +164,7 @@ pipeline {
                 run_qos = true
                 run_ethernet_pdu = false
                 run_framed_routing = false
+                run_usage_reporting = false
               }
             }
             if (ii == SMF) {
@@ -178,6 +181,7 @@ pipeline {
                 run_qos = true
                 run_ethernet_pdu = true
                 run_framed_routing = true
+                run_usage_reporting = true
               }
             }
             if (ii == UPF) {
@@ -194,6 +198,7 @@ pipeline {
                 run_qos = true
                 run_ethernet_pdu = true
                 run_framed_routing = true
+                run_usage_reporting = true
               }
             }
             if (ii == AUSF) {
@@ -210,6 +215,7 @@ pipeline {
                 run_qos = true
                 run_ethernet_pdu = false
                 run_framed_routing = false
+                run_usage_reporting = false
               }
             }
             if (ii == UDM) {
@@ -226,6 +232,7 @@ pipeline {
                 run_qos = true
                 run_ethernet_pdu = false
                 run_framed_routing = true
+                run_usage_reporting = false
               }
             }
             if (ii == UDR) {
@@ -242,6 +249,7 @@ pipeline {
                 run_qos = true
                 run_ethernet_pdu = false
                 run_framed_routing = true
+                run_usage_reporting = false
               }
             }
             if (ii == NSSF) {
@@ -258,6 +266,7 @@ pipeline {
                 run_qos = false
                 run_ethernet_pdu = false
                 run_framed_routing = false
+                run_usage_reporting = false
               }
             }
             if (ii == PCF) {
@@ -274,6 +283,7 @@ pipeline {
                 run_qos = true
                 run_ethernet_pdu = false
                 run_framed_routing = false
+                run_usage_reporting = false
               }
             }
           }
@@ -517,6 +527,33 @@ pipeline {
           // The tutorial edits the NF and gNB configurations in place. Restore them here as
           // well, because its own restore section never runs if an earlier command aborts.
           cleanUpDockerCompose('docker-compose/docker-compose-basic-nrf.yaml docker-compose/docker-compose-basic-nrf-ebpf.yaml docker-compose/conf/basic_nrf_config.yaml docker-compose/conf/basic_nrf_config_ebpf.yaml docker-compose/ran-conf/gnb.conf')
+        }
+      }
+    }
+      stage ('Check Usage Reporting Tutorial') {
+      when { expression {run_usage_reporting} }
+      steps {
+        script {
+          updateDockerCompose('docker-compose/docker-compose-basic-nrf-ebpf.yaml', ranTag)
+          dir ('ci-scripts') {
+            // Tee will make the command always pass
+            // Please use the same log name as the folder used in the tutorial
+            sh './checkTutorial.py --tutorial DEPLOY_SA5G_WITH_USAGE_REPORTING.md | tee ../archives/usage-reporting.log'
+          }
+          try {
+            sh 'grep -l "is PASS" archives/usage-reporting.log > /dev/null'
+            echo "Usage Reporting Tutorial PASSED"
+          } catch (Exception e) {
+            currentBuild.result = 'FAILURE'
+            echo "Usage Reporting Tutorial FAILED"
+          }
+          archivesArtifacts('docker-compose/docker-compose-basic-nrf-ebpf.yaml', 'usage-reporting')
+          // Archive the NF configuration before it is restored below: the tutorial turns
+          // enable_usage_reporting and enable_urr on in it with sed.
+          archivesArtifacts('docker-compose/conf/basic_nrf_config_ebpf.yaml', 'usage-reporting')
+          // The tutorial edits the NF configuration in place. Restore it here as well,
+          // because its own restore section never runs if an earlier command aborts.
+          cleanUpDockerCompose('docker-compose/docker-compose-basic-nrf-ebpf.yaml docker-compose/docker-compose-oai-rfsim-ebpf.yaml docker-compose/conf/basic_nrf_config_ebpf.yaml')
         }
       }
     }
