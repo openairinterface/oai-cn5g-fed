@@ -29,6 +29,7 @@
 |Oppo Reno7 Pro        |11 and 12                                                 |00101|NA             |
 |iPhone 14 and 14 Pro  |iOS 16.2 +                                                |00101|Requires IMS   |
 |iPhone 15 and 15 Pro  |iOS 17.2 +                                                |00101|Requires IMS   |
+|Motorola Moto G67 5G  |16                                                        |99970|SA must be allowed, see the [LibreSDR tutorial](./DEPLOY_SA5G_LIBRESDR.md#42-phone)|
 |Quectel               |RM500Q-GL, RM520-GL, RM502Q-AE, RM500U-CN                 |     |NA             |
 |Simcom                |SIMCOM_SIM8200EA-M2                                       |     |NA             |
 |Fritzbox 6850         |                                                          |     |NA             |
@@ -37,6 +38,7 @@
 
 - Opencells
 - Symocom SJS1 and SJA2
+- Sysmocom sysmoISIM-SJA5
 
 **Note**:
 

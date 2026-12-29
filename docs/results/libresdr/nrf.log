@@ -1,0 +1,795 @@
+Trying to read .yaml configuration file: /openair-nrf/etc/config.yaml
+LTTNG Tracing disabled at build-time!
+[2026-12-29 05:50:04.559] [nrf_app] [start] Options parsed
+[2026-12-29 05:50:04.559] [config ] [info] Reading NF configuration from /openair-nrf/etc/config.yaml
+[2026-12-29 05:50:04.562] [config ] [debug] Unknown NF amf in configuration. Ignored
+[2026-12-29 05:50:04.562] [config ] [debug] Unknown NF smf in configuration. Ignored
+[2026-12-29 05:50:04.562] [config ] [debug] Unknown NF upf in configuration. Ignored
+[2026-12-29 05:50:04.562] [config ] [debug] Unknown NF udm in configuration. Ignored
+[2026-12-29 05:50:04.562] [config ] [debug] Unknown NF udr in configuration. Ignored
+[2026-12-29 05:50:04.562] [config ] [debug] Unknown NF ausf in configuration. Ignored
+[2026-12-29 05:50:04.562] [config ] [debug] Validating configuration of log_level
+[2026-12-29 05:50:04.562] [config ] [debug] Validating configuration of register_nf
+[2026-12-29 05:50:04.562] [config ] [debug] Validating configuration of http_version
+[2026-12-29 05:50:04.562] [config ] [debug] Validating configuration of http_request_timeout
+[2026-12-29 05:50:04.562] [config ] [debug] Validating configuration of NRF Config
+[2026-12-29 05:50:04.563] [config ] [debug] Validating configuration of database
+[2026-12-29 05:50:04.563] [config ] [info] ==== OPENAIRINTERFACE nrf vBranch: HEAD Abrev. Hash: d7fcca0 Date: Wed Dec 16 09:59:56 2026 +0100 ====
+[2026-12-29 05:50:04.563] [config ] [info] Basic Configuration:
+[2026-12-29 05:50:04.563] [config ] [info]   - log_level..................................: debug
+[2026-12-29 05:50:04.563] [config ] [info]   - http_version...............................: 2
+[2026-12-29 05:50:04.563] [config ] [info]   TLS:
+[2026-12-29 05:50:04.563] [config ] [info]     - Enable TLS.................................: No
+[2026-12-29 05:50:04.563] [config ] [info]   - HTTP Request Timeout.......................: 3000 (ms)
+[2026-12-29 05:50:04.563] [config ] [info]   NRF Config:
+[2026-12-29 05:50:04.563] [config ] [info]     - host.....................................: oai-nrf
+[2026-12-29 05:50:04.563] [config ] [info]     - SBI
+[2026-12-29 05:50:04.563] [config ] [info]       + URL....................................: oai-nrf:8080
+[2026-12-29 05:50:04.563] [config ] [info]       + API Version............................: v1
+[2026-12-29 05:50:04.563] [config ] [info]       + IPv4 Address ..........................: 192.168.70.130
+[2026-12-29 05:50:04.563] [config ] [info]     - Heartbeat................................: 10 (seconds)
+[2026-12-29 05:50:04.563] [config ] [info]     - Suspended NF Interval....................: 300 (seconds)
+[2026-12-29 05:50:04.563] [nrf_sbi] [info] HTTP Client successfully initiated on interface eth0 with timeout 1000 ms, HTTP version 2
+[2026-12-29 05:50:04.563] [nrf_app] [start] Starting...
+[2026-12-29 05:50:04.563] [nrf_app] [debug] Subscribe to NF status registered event
+[2026-12-29 05:50:04.563] [nrf_app] [debug] Subscribe to NF status deregistered event
+[2026-12-29 05:50:04.563] [nrf_app] [debug] Subscribe to NF status profile changed event
+[2026-12-29 05:50:04.563] [nrf_app] [debug] Subscribe to the remove_suspended_nf expire event
+[2026-12-29 05:50:04.563] [nrf_app] [start] Started
+[2026-12-29 05:50:04.563] [nrf_app] [info] HTTP2 server being started
+[2026-12-29 05:50:04.869] [nrf_sbi] [info] Got a request to register an NF instance/Update an NF instance, Instance ID: 22ec068c-0f19-4068-8f75-6fb8eadd415c
+[2026-12-29 05:50:04.869] [nrf_app] [debug] Handle Register NF Instance/Update NF Instance (HTTP version 2)
+[2026-12-29 05:50:04.869] [nrf_app] [debug] NF Profile with ID 22ec068c-0f19-4068-8f75-6fb8eadd415c, NF type AMF
+[2026-12-29 05:50:04.869] [nrf_app] [debug] Convert a json-type profile to a NF profile (profile ID: 22ec068c-0f19-4068-8f75-6fb8eadd415c)
+[2026-12-29 05:50:04.869] [nrf_app] [debug] 	Instance name: OAI-AMF
+[2026-12-29 05:50:04.869] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:04.869] [nrf_app] [debug] getCustomInfo -> null
+[2026-12-29 05:50:04.869] [nrf_app] [debug] 	Status: REGISTERED
+[2026-12-29 05:50:04.869] [nrf_app] [debug] 	Heartbeat timer: 50
+[2026-12-29 05:50:04.869] [nrf_app] [debug] 	Priority: 1
+[2026-12-29 05:50:04.869] [nrf_app] [debug] 	Capacity: 100
+[2026-12-29 05:50:04.869] [nrf_app] [debug] 	SNSSAI (SD, SST): 1, FFFFFF
+[2026-12-29 05:50:04.869] [nrf_app] [debug] 	IPv4 Addr: 192.168.70.132
+[2026-12-29 05:50:04.869] [nrf_app] [debug] 	AMF profile, AMF Info
+[2026-12-29 05:50:04.869] [nrf_app] [debug] 		AMF Set ID: 001, AMF Region ID: 01
+[2026-12-29 05:50:04.869] [nrf_app] [debug] 		AMF GUAMI, AMF_ID:  010041
+[2026-12-29 05:50:04.869] [nrf_app] [debug] 		AMF GUAMI, PLMN (MCC: 999, MNC: 70)
+[2026-12-29 05:50:04.870] [nrf_app] [debug] Check if a profile with this ID 22ec068c-0f19-4068-8f75-6fb8eadd415c exist
+[2026-12-29 05:50:04.870] [nrf_app] [debug] NF profile (ID 22ec068c-0f19-4068-8f75-6fb8eadd415c) not found
+[2026-12-29 05:50:04.870] [nrf_app] [info] Added/Updated NF Profile (ID 22ec068c-0f19-4068-8f75-6fb8eadd415c) to the DB
+[2026-12-29 05:50:04.870] [nrf_app] [debug] Subscribe to the HeartbeatTimer expire event (after NF registration): interval 20, current time 1798519804870
+[2026-12-29 05:50:04.870] [nrf_app] [info] Handle NF status registered event, profile id 22ec068c-0f19-4068-8f75-6fb8eadd415c
+[2026-12-29 05:50:04.870] [nrf_app] [info] 	Find a NF profile with ID 22ec068c-0f19-4068-8f75-6fb8eadd415c
+[2026-12-29 05:50:04.870] [nrf_app] [info] 	Get the list of subscriptions related to this profile, profile id 22ec068c-0f19-4068-8f75-6fb8eadd415c
+[2026-12-29 05:50:04.870] [nrf_app] [debug] 	No subscription found
+[2026-12-29 05:50:04.870] [nrf_app] [debug] Added/Updated NF Profile with the NF instance info
+[2026-12-29 05:50:04.870] [nrf_app] [debug] NF instance info
+[2026-12-29 05:50:04.870] [nrf_app] [debug] 	Instance ID: 22ec068c-0f19-4068-8f75-6fb8eadd415c
+[2026-12-29 05:50:04.870] [nrf_app] [debug] 	Instance name: OAI-AMF
+[2026-12-29 05:50:04.870] [nrf_app] [debug] 	Instance type: AMF
+[2026-12-29 05:50:04.870] [nrf_app] [debug] 	Status: REGISTERED
+[2026-12-29 05:50:04.870] [nrf_app] [debug] 	HeartBeat timer: 10
+[2026-12-29 05:50:04.870] [nrf_app] [debug] 	Priority: 1
+[2026-12-29 05:50:04.870] [nrf_app] [debug] 	Capacity: 100
+[2026-12-29 05:50:04.870] [nrf_app] [debug] 	NNSSAI(SST, SD): 1, FFFFFF
+[2026-12-29 05:50:04.870] [nrf_app] [debug] 	IPv4 Addr: 192.168.70.132
+[2026-12-29 05:50:04.870] [nrf_app] [debug] 	NF Service: Service Instance ID: 22ec068c-0f19-4068-8f75-6fb8eadd415c, Service name: namf-comm, Version (apiVersionInUri: v1, apiFullVersion: 1.0.0 ), Scheme: http, Service status: REGISTERED,  IpEndPoints: Ipv4 Address: 192.168.70.132, TransportProtocol: , Port: 8080
+[2026-12-29 05:50:04.870] [nrf_app] [debug] 	NF Service: Service Instance ID: namf-evts, Service name: namf-evts, Version (apiVersionInUri: v1, apiFullVersion: 1.0.0 ), Scheme: http, Service status: REGISTERED,  IpEndPoints: Ipv4 Address: 192.168.70.132, TransportProtocol: , Port: 8080
+[2026-12-29 05:50:04.870] [nrf_app] [debug] 	AMF Info
+[2026-12-29 05:50:04.870] [nrf_app] [debug] 		AMF Set ID: 001, AMF Region ID: 01
+[2026-12-29 05:50:04.870] [nrf_app] [debug] 		AMF GUAMI List, AMF_ID: 010041
+[2026-12-29 05:50:04.870] [nrf_app] [debug] 		AMF GUAMI List, PLMN (MCC: 999, MNC: 70)
+[2026-12-29 05:50:04.870] [nrf_app] [info] Added/Updated NF Instance, NF info: {"amfInfo":{"amfRegionId":"01","amfSetId":"001","guamiList":[{"amfId":"010041","plmnId":{"mcc":"999","mnc":"70"}}]},"capacity":100,"heartBeatTimer":10,"ipv4Addresses":["192.168.70.132"],"json_data":null,"nfInstanceId":"22ec068c-0f19-4068-8f75-6fb8eadd415c","nfInstanceName":"OAI-AMF","nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.70.132","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"22ec068c-0f19-4068-8f75-6fb8eadd415c","serviceName":"namf-comm","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.70.132","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"namf-evts","serviceName":"namf-evts","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"AMF","priority":1,"sNssais":[{"sd":"FFFFFF","sst":1}]}
+[2026-12-29 05:50:05.016] [nrf_sbi] [info] Got a request to register an NF instance/Update an NF instance, Instance ID: 0c5ac042-a25d-4294-bc05-04892d18dbd7
+[2026-12-29 05:50:05.016] [nrf_app] [debug] Handle Register NF Instance/Update NF Instance (HTTP version 2)
+[2026-12-29 05:50:05.016] [nrf_app] [debug] NF Profile with ID 0c5ac042-a25d-4294-bc05-04892d18dbd7, NF type SMF
+[2026-12-29 05:50:05.016] [nrf_app] [debug] Convert a json-type profile to a NF profile (profile ID: 0c5ac042-a25d-4294-bc05-04892d18dbd7)
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	Instance name: OAI-SMF
+[2026-12-29 05:50:05.016] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:05.016] [nrf_app] [debug] getCustomInfo -> null
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	Status: REGISTERED
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	Heartbeat timer: 50
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	Priority: 1
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	Capacity: 100
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	SNSSAI (SD, SST): 1, ffffff
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	FQDN: oai-smf
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	IPv4 Addr: 192.168.70.133
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	SMF profile, SMF Info
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 		NSSAI SD: ffffff, SST: 1
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 		DNN: internet
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 		DNN: oai
+[2026-12-29 05:50:05.016] [nrf_app] [debug] Check if a profile with this ID 0c5ac042-a25d-4294-bc05-04892d18dbd7 exist
+[2026-12-29 05:50:05.016] [nrf_app] [debug] NF profile (ID 0c5ac042-a25d-4294-bc05-04892d18dbd7) not found
+[2026-12-29 05:50:05.016] [nrf_app] [info] Added/Updated NF Profile (ID 0c5ac042-a25d-4294-bc05-04892d18dbd7) to the DB
+[2026-12-29 05:50:05.016] [nrf_app] [debug] Subscribe to the HeartbeatTimer expire event (after NF registration): interval 20, current time 1798519805016
+[2026-12-29 05:50:05.016] [nrf_app] [info] Handle NF status registered event, profile id 0c5ac042-a25d-4294-bc05-04892d18dbd7
+[2026-12-29 05:50:05.016] [nrf_app] [info] 	Find a NF profile with ID 0c5ac042-a25d-4294-bc05-04892d18dbd7
+[2026-12-29 05:50:05.016] [nrf_app] [info] 	Get the list of subscriptions related to this profile, profile id 0c5ac042-a25d-4294-bc05-04892d18dbd7
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	No subscription found
+[2026-12-29 05:50:05.016] [nrf_app] [debug] Added/Updated NF Profile with the NF instance info
+[2026-12-29 05:50:05.016] [nrf_app] [debug] NF instance info
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	Instance ID: 0c5ac042-a25d-4294-bc05-04892d18dbd7
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	Instance name: OAI-SMF
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	Instance type: SMF
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	Status: REGISTERED
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	HeartBeat timer: 10
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	Priority: 1
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	Capacity: 100
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	NNSSAI(SST, SD): 1, ffffff
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	FQDN: oai-smf
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	IPv4 Addr: 192.168.70.133
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	NF Service: Service Instance ID: 0c5ac042-a25d-4294-bc05-04892d18dbd7-nsmf-pdusession, Service name: nsmf-pdusession, Version (apiVersionInUri: v1, apiFullVersion: 1.0.0 ), Scheme: http, Service status: REGISTERED,  IpEndPoints: Ipv4 Address: 192.168.70.133, TransportProtocol: , Port: 8080
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	NF Service: Service Instance ID: 0c5ac042-a25d-4294-bc05-04892d18dbd7-nsmf-event-exposure, Service name: nsmf-event-exposure, Version (apiVersionInUri: v1, apiFullVersion: 1.0.0 ), Scheme: http, Service status: REGISTERED,  IpEndPoints: Ipv4 Address: 192.168.70.133, TransportProtocol: , Port: 8080
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 	SMF Info
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 		SNSSAI SMF Info List, SNSSAI (SD: ffffff, SST: 1)
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 		SNSSAI SMF Info List, DNN List: internet
+[2026-12-29 05:50:05.016] [nrf_app] [debug] 		SNSSAI SMF Info List, DNN List: oai
+[2026-12-29 05:50:05.016] [nrf_app] [info] Added/Updated NF Instance, NF info: {"capacity":100,"fqdn":"oai-smf","heartBeatTimer":10,"ipv4Addresses":["192.168.70.133"],"json_data":null,"nfInstanceId":"0c5ac042-a25d-4294-bc05-04892d18dbd7","nfInstanceName":"OAI-SMF","nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.70.133","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"0c5ac042-a25d-4294-bc05-04892d18dbd7-nsmf-pdusession","serviceName":"nsmf-pdusession","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.70.133","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"0c5ac042-a25d-4294-bc05-04892d18dbd7-nsmf-event-exposure","serviceName":"nsmf-event-exposure","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"SMF","priority":1,"sNssais":[{"sd":"ffffff","sst":1}],"smfInfo":{"sNssaiSmfInfoList":[{"dnnSmfInfoList":[{"dnn":"internet"},{"dnn":"oai"}],"sNssai":{"sd":"ffffff","sst":1}}]}}
+[2026-12-29 05:50:05.182] [nrf_sbi] [info] Got a request to register an NF instance/Update an NF instance, Instance ID: 25755bce-8482-4b63-b883-84ebd69fe91b
+[2026-12-29 05:50:05.182] [nrf_app] [debug] Handle Register NF Instance/Update NF Instance (HTTP version 2)
+[2026-12-29 05:50:05.182] [nrf_app] [debug] NF Profile with ID 25755bce-8482-4b63-b883-84ebd69fe91b, NF type UPF
+[2026-12-29 05:50:05.182] [nrf_app] [debug] Convert a json-type profile to a NF profile (profile ID: 25755bce-8482-4b63-b883-84ebd69fe91b)
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 	Instance name: OAI-UPF
+[2026-12-29 05:50:05.182] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:05.182] [nrf_app] [debug] getCustomInfo -> null
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 	Status: REGISTERED
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 	Heartbeat timer: 50
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 	Priority: 1
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 	Capacity: 100
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 	SNSSAI (SD, SST): 1, FFFFFF
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 	FQDN: 
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 	IPv4 Addr: 192.168.70.134
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 	UPF profile, UPF Info
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 		NSSAI SD: ffffff, SST: 1
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 		DNN: oai
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 		DNN: internet
+[2026-12-29 05:50:05.182] [nrf_app] [debug] Check if a profile with this ID 25755bce-8482-4b63-b883-84ebd69fe91b exist
+[2026-12-29 05:50:05.182] [nrf_app] [debug] NF profile (ID 25755bce-8482-4b63-b883-84ebd69fe91b) not found
+[2026-12-29 05:50:05.182] [nrf_app] [info] Added/Updated NF Profile (ID 25755bce-8482-4b63-b883-84ebd69fe91b) to the DB
+[2026-12-29 05:50:05.182] [nrf_app] [debug] Subscribe to the HeartbeatTimer expire event (after NF registration): interval 20, current time 1798519805182
+[2026-12-29 05:50:05.182] [nrf_app] [info] Handle NF status registered event, profile id 25755bce-8482-4b63-b883-84ebd69fe91b
+[2026-12-29 05:50:05.182] [nrf_app] [info] 	Find a NF profile with ID 25755bce-8482-4b63-b883-84ebd69fe91b
+[2026-12-29 05:50:05.182] [nrf_app] [info] 	Get the list of subscriptions related to this profile, profile id 25755bce-8482-4b63-b883-84ebd69fe91b
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 	No subscription found
+[2026-12-29 05:50:05.182] [nrf_app] [debug] Added/Updated NF Profile with the NF instance info
+[2026-12-29 05:50:05.182] [nrf_app] [debug] NF instance info
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 	Instance ID: 25755bce-8482-4b63-b883-84ebd69fe91b
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 	Instance name: OAI-UPF
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 	Instance type: UPF
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 	Status: REGISTERED
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 	HeartBeat timer: 10
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 	Priority: 1
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 	Capacity: 100
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 	NNSSAI(SST, SD): 1, FFFFFF
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 	IPv4 Addr: 192.168.70.134
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 	UPF Info
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 		SNSSAI UPF Info List, SNSSAI (SD: ffffff, SST: 1)
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 		SNSSAI UPF Info List, DNN List: internet
+[2026-12-29 05:50:05.182] [nrf_app] [debug] 		SNSSAI UPF Info List, DNN List: oai
+[2026-12-29 05:50:05.182] [nrf_app] [info] Added/Updated NF Instance, NF info: {"capacity":100,"heartBeatTimer":10,"ipv4Addresses":["192.168.70.134"],"json_data":null,"nfInstanceId":"25755bce-8482-4b63-b883-84ebd69fe91b","nfInstanceName":"OAI-UPF","nfServices":[],"nfStatus":"REGISTERED","nfType":"UPF","priority":1,"sNssais":[{"sd":"FFFFFF","sst":1}],"upfInfo":{"sNssaiUpfInfoList":[{"dnnUpfInfoList":[{"dnn":"internet"},{"dnn":"oai"}],"sNssai":{"sd":"ffffff","sst":1}}]}}
+[2026-12-29 05:50:05.324] [nrf_sbi] [info] Got a request to register an NF instance/Update an NF instance, Instance ID: 257a5b52-acd1-420b-8d24-2ed3cdbc3a98
+[2026-12-29 05:50:05.324] [nrf_app] [debug] Handle Register NF Instance/Update NF Instance (HTTP version 2)
+[2026-12-29 05:50:05.324] [nrf_app] [debug] NF Profile with ID 257a5b52-acd1-420b-8d24-2ed3cdbc3a98, NF type UDM
+[2026-12-29 05:50:05.324] [nrf_app] [debug] Convert a json-type profile to a NF profile (profile ID: 257a5b52-acd1-420b-8d24-2ed3cdbc3a98)
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 	Instance name: OAI-UDM
+[2026-12-29 05:50:05.324] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:05.324] [nrf_app] [debug] getCustomInfo -> null
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 	Status: REGISTERED
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 	Heartbeat timer: 50
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 	Priority: 1
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 	Capacity: 100
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 	FQDN: oai-udm
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 	IPv4 Addr: 192.168.70.137
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 	UDM profile, UDM Info
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 		 GroupId - 
+[2026-12-29 05:50:05.324] [nrf_app] [debug] Check if a profile with this ID 257a5b52-acd1-420b-8d24-2ed3cdbc3a98 exist
+[2026-12-29 05:50:05.324] [nrf_app] [debug] NF profile (ID 257a5b52-acd1-420b-8d24-2ed3cdbc3a98) not found
+[2026-12-29 05:50:05.324] [nrf_app] [info] Added/Updated NF Profile (ID 257a5b52-acd1-420b-8d24-2ed3cdbc3a98) to the DB
+[2026-12-29 05:50:05.324] [nrf_app] [debug] Subscribe to the HeartbeatTimer expire event (after NF registration): interval 20, current time 1798519805324
+[2026-12-29 05:50:05.324] [nrf_app] [info] Handle NF status registered event, profile id 257a5b52-acd1-420b-8d24-2ed3cdbc3a98
+[2026-12-29 05:50:05.324] [nrf_app] [info] 	Find a NF profile with ID 257a5b52-acd1-420b-8d24-2ed3cdbc3a98
+[2026-12-29 05:50:05.324] [nrf_app] [info] 	Get the list of subscriptions related to this profile, profile id 257a5b52-acd1-420b-8d24-2ed3cdbc3a98
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 	No subscription found
+[2026-12-29 05:50:05.324] [nrf_app] [debug] Added/Updated NF Profile with the NF instance info
+[2026-12-29 05:50:05.324] [nrf_app] [debug] NF instance info
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 	Instance ID: 257a5b52-acd1-420b-8d24-2ed3cdbc3a98
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 	Instance name: OAI-UDM
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 	Instance type: UDM
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 	Status: REGISTERED
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 	HeartBeat timer: 10
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 	Priority: 1
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 	Capacity: 100
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 	FQDN: oai-udm
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 	IPv4 Addr: 192.168.70.137
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 	NF Service: Service Instance ID: nudm-ee-1, Service name: nudm-ee, Version (apiVersionInUri: v1, apiFullVersion: 1.2.3 ), Scheme: http, Service status: REGISTERED,  IpEndPoints: Ipv4 Address: 192.168.70.137, TransportProtocol: , Port: 8080
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 	UDM Info
+[2026-12-29 05:50:05.324] [nrf_app] [debug] 		GroupId: 
+[2026-12-29 05:50:05.324] [nrf_app] [info] Added/Updated NF Instance, NF info: {"capacity":100,"fqdn":"oai-udm","heartBeatTimer":10,"ipv4Addresses":["192.168.70.137"],"json_data":null,"nfInstanceId":"257a5b52-acd1-420b-8d24-2ed3cdbc3a98","nfInstanceName":"OAI-UDM","nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.70.137","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-ee-1","serviceName":"nudm-ee","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"UDM","priority":1,"udmInfo":{"externalGroupIdentifiersRanges":[],"gpsiRanges":[],"groupId":"","internalGroupIdentifiersRanges":[],"routingIndicators":[],"supiRanges":[]}}
+[2026-12-29 05:50:05.490] [nrf_sbi] [info] Got a request to register an NF instance/Update an NF instance, Instance ID: 253a8da7-2b47-429c-8610-1efbd37afd7c
+[2026-12-29 05:50:05.490] [nrf_app] [debug] Handle Register NF Instance/Update NF Instance (HTTP version 2)
+[2026-12-29 05:50:05.490] [nrf_app] [debug] NF Profile with ID 253a8da7-2b47-429c-8610-1efbd37afd7c, NF type AUSF
+[2026-12-29 05:50:05.490] [nrf_app] [debug] Convert a json-type profile to a NF profile (profile ID: 253a8da7-2b47-429c-8610-1efbd37afd7c)
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 	Instance name: OAI-AUSF
+[2026-12-29 05:50:05.490] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:05.490] [nrf_app] [debug] getCustomInfo -> null
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 	Status: REGISTERED
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 	Heartbeat timer: 50
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 	Priority: 1
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 	Capacity: 100
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 	FQDN: oai-ausf
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 	IPv4 Addr: 192.168.70.138
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 	AUSF profile, AUSF Info
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 		 GroupId - oai-ausf-testgroupid
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 		 SupiRanges: Start - q0930j0c80283ncjf, End - , Pattern - 209238210938
+[2026-12-29 05:50:05.490] [nrf_app] [debug] Check if a profile with this ID 253a8da7-2b47-429c-8610-1efbd37afd7c exist
+[2026-12-29 05:50:05.490] [nrf_app] [debug] NF profile (ID 253a8da7-2b47-429c-8610-1efbd37afd7c) not found
+[2026-12-29 05:50:05.490] [nrf_app] [info] Added/Updated NF Profile (ID 253a8da7-2b47-429c-8610-1efbd37afd7c) to the DB
+[2026-12-29 05:50:05.490] [nrf_app] [debug] Subscribe to the HeartbeatTimer expire event (after NF registration): interval 20, current time 1798519805490
+[2026-12-29 05:50:05.490] [nrf_app] [info] Handle NF status registered event, profile id 253a8da7-2b47-429c-8610-1efbd37afd7c
+[2026-12-29 05:50:05.490] [nrf_app] [info] 	Find a NF profile with ID 253a8da7-2b47-429c-8610-1efbd37afd7c
+[2026-12-29 05:50:05.490] [nrf_app] [info] 	Get the list of subscriptions related to this profile, profile id 253a8da7-2b47-429c-8610-1efbd37afd7c
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 	No subscription found
+[2026-12-29 05:50:05.490] [nrf_app] [debug] Added/Updated NF Profile with the NF instance info
+[2026-12-29 05:50:05.490] [nrf_app] [debug] NF instance info
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 	Instance ID: 253a8da7-2b47-429c-8610-1efbd37afd7c
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 	Instance name: OAI-AUSF
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 	Instance type: AUSF
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 	Status: REGISTERED
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 	HeartBeat timer: 10
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 	Priority: 1
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 	Capacity: 100
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 	FQDN: oai-ausf
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 	IPv4 Addr: 192.168.70.138
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 	AUSF Info
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 		GroupId: oai-ausf-testgroupid
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 		 SupiRanges: Start - q0930j0c80283ncjf, End - , Pattern - 209238210938
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 		 Routing Indicators: 0210
+[2026-12-29 05:50:05.490] [nrf_app] [debug] 		 Routing Indicators: 9876
+[2026-12-29 05:50:05.490] [nrf_app] [info] Added/Updated NF Instance, NF info: {"ausfInfo":{"groupId":"oai-ausf-testgroupid","routingIndicators":["0210","9876"],"supiRanges":[{"end":"","pattern":"209238210938","start":"q0930j0c80283ncjf"}]},"capacity":100,"fqdn":"oai-ausf","heartBeatTimer":10,"ipv4Addresses":["192.168.70.138"],"json_data":null,"nfInstanceId":"253a8da7-2b47-429c-8610-1efbd37afd7c","nfInstanceName":"OAI-AUSF","nfServices":[],"nfStatus":"REGISTERED","nfType":"AUSF","priority":1}
+[2026-12-29 05:50:06.016] [nrf_sbi] [debug] /nnrf-disc/ query params - nfTypeTarget: UPF, nfTypeReq: SMF, requester-nf-instance-id: , limit_nfs 
+[2026-12-29 05:50:06.016] [nrf_sbi] [info] Got a request to discover the set of NF instances that satisfies a number of input query parameters
+[2026-12-29 05:50:06.016] [nrf_sbi] [debug] 	Target NF type:  UPF
+[2026-12-29 05:50:06.016] [nrf_sbi] [debug] 	Requested NF type:  SMF
+[2026-12-29 05:50:06.016] [nrf_app] [info] Handle NFDiscover to discover the set of NF Instances (HTTP version 2)
+[2026-12-29 05:50:06.016] [nrf_app] [debug] target nf type UPF, requester nf type SMF, requester nf instance id 
+[2026-12-29 05:50:06.016] [nrf_app] [debug] Added a search result with ID 1 to the DB
+[2026-12-29 05:50:06.016] [nrf_app] [debug] Search result information
+[2026-12-29 05:50:06.016] [nrf_app] [debug] 	Search ID: 1
+[2026-12-29 05:50:06.016] [nrf_app] [debug] 	Validity period: 100000
+[2026-12-29 05:50:06.016] [nrf_app] [debug] 	NF instances information
+[2026-12-29 05:50:06.016] [nrf_app] [debug] NF instance info
+[2026-12-29 05:50:06.016] [nrf_app] [debug] 	Instance ID: 25755bce-8482-4b63-b883-84ebd69fe91b
+[2026-12-29 05:50:06.016] [nrf_app] [debug] 	Instance name: OAI-UPF
+[2026-12-29 05:50:06.016] [nrf_app] [debug] 	Instance type: UPF
+[2026-12-29 05:50:06.016] [nrf_app] [debug] 	Status: REGISTERED
+[2026-12-29 05:50:06.016] [nrf_app] [debug] 	HeartBeat timer: 10
+[2026-12-29 05:50:06.016] [nrf_app] [debug] 	Priority: 1
+[2026-12-29 05:50:06.016] [nrf_app] [debug] 	Capacity: 100
+[2026-12-29 05:50:06.016] [nrf_app] [debug] 	NNSSAI(SST, SD): 1, FFFFFF
+[2026-12-29 05:50:06.016] [nrf_app] [debug] 	IPv4 Addr: 192.168.70.134
+[2026-12-29 05:50:06.016] [nrf_app] [debug] 	UPF Info
+[2026-12-29 05:50:06.016] [nrf_app] [debug] 		SNSSAI UPF Info List, SNSSAI (SD: ffffff, SST: 1)
+[2026-12-29 05:50:06.016] [nrf_app] [debug] 		SNSSAI UPF Info List, DNN List: internet
+[2026-12-29 05:50:06.016] [nrf_app] [debug] 		SNSSAI UPF Info List, DNN List: oai
+[2026-12-29 05:50:06.016] [nrf_sbi] [debug] Json data: {"nfInstances":[{"capacity":100,"heartBeatTimer":10,"ipv4Addresses":["192.168.70.134"],"json_data":null,"nfInstanceId":"25755bce-8482-4b63-b883-84ebd69fe91b","nfInstanceName":"OAI-UPF","nfServices":[],"nfStatus":"REGISTERED","nfType":"UPF","priority":1,"sNssais":[{"sd":"FFFFFF","sst":1}],"upfInfo":{"sNssaiUpfInfoList":[{"dnnUpfInfoList":[{"dnn":"internet"},{"dnn":"oai"}],"sNssai":{"sd":"ffffff","sst":1}}]}}],"searchId":"1","validityPeriod":100000}
+[2026-12-29 05:50:06.017] [nrf_sbi] [info] Got a request to create a new subscription
+[2026-12-29 05:50:06.017] [nrf_sbi] [debug] Subscription data {"nfStatusNotificationUri":"http://192.168.70.133:8080/nsmf-nfstatus-notify/v1/subscriptions","reqNotifEvents":["NF_REGISTERED","NF_DEREGISTERED"],"subscrCond":{"nfType":"UPF"},"validityTime":"20390531T235959"}
+[2026-12-29 05:50:06.017] [nrf_app] [info] Handle Create a new subscription (HTTP version 2)
+[2026-12-29 05:50:06.017] [nrf_app] [debug] Convert a json-type Subscription data a NRF subscription data
+[2026-12-29 05:50:06.017] [nrf_app] [debug] Subscription condition type: NfTypeCond, nf_type: UPF
+[2026-12-29 05:50:06.017] [nrf_app] [debug] Subscription condition type: NF_TYPE_COND
+[2026-12-29 05:50:06.017] [nrf_app] [debug] ReqNotifEvents: NF_REGISTERED
+[2026-12-29 05:50:06.017] [nrf_app] [debug] ReqNotifEvents: NF_DEREGISTERED
+[2026-12-29 05:50:06.017] [nrf_app] [debug] Validity Time: 20390531T235959
+[2026-12-29 05:50:06.017] [nrf_app] [debug] Added a subscription to the DB
+[2026-12-29 05:50:06.017] [nrf_app] [debug] Subscription information
+[2026-12-29 05:50:06.017] [nrf_app] [debug] 	Sub ID: 1
+[2026-12-29 05:50:06.017] [nrf_app] [debug] 	Notification URI: http://192.168.70.133:8080/nsmf-nfstatus-notify/v1/subscriptions
+[2026-12-29 05:50:06.017] [nrf_app] [debug] 	Subscription condition: Type: NF_TYPE_COND, condition: UPF
+[2026-12-29 05:50:06.017] [nrf_app] [debug] 	Notification Events: NF_REGISTERED, NF_DEREGISTERED, 
+[2026-12-29 05:50:06.017] [nrf_app] [debug] 	Validity time: 20390531T235959
+[2026-12-29 05:50:06.017] [nrf_app] [debug] Send notification for the subscribed event to the subscriptions (HTTP VERSION 2)
+[2026-12-29 05:50:06.017] [nrf_app] [debug] NF instance URI: http://oai-nrf:8080/nnrf-nfm/v1/nf-instances/25755bce-8482-4b63-b883-84ebd69fe91b
+[2026-12-29 05:50:06.017] [nrf_app] [debug] Send notification for the subscribed event to the subscriptions, URI: http://192.168.70.133:8080/nsmf-nfstatus-notify/v1/subscriptions
+[2026-12-29 05:50:06.017] [nrf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 05:50:13.204] [nrf_sbi] [info] Got a request to register an NF instance/Update an NF instance, Instance ID: 6892b887-cc06-4f83-adc8-cf25375c67bb
+[2026-12-29 05:50:13.204] [nrf_app] [debug] Handle Register NF Instance/Update NF Instance (HTTP version 2)
+[2026-12-29 05:50:13.204] [nrf_app] [debug] NF Profile with ID 6892b887-cc06-4f83-adc8-cf25375c67bb, NF type UDR
+[2026-12-29 05:50:13.204] [nrf_app] [debug] Convert a json-type profile to a NF profile (profile ID: 6892b887-cc06-4f83-adc8-cf25375c67bb)
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 	Instance name: OAI-UDR
+[2026-12-29 05:50:13.204] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:13.204] [nrf_app] [debug] getCustomInfo -> null
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 	Status: REGISTERED
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 	Heartbeat timer: 50
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 	Priority: 1
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 	Capacity: 100
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 	FQDN: oai-udr
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 	IPv4 Addr: 192.168.70.136
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 	UDR profile, UDR Info
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 		 GroupId - oai-udr-testgroupid
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 		 SupiRanges: Start - 208950000000131, End - , Pattern - ^imsi-20895[31-131]{6}$
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 		 GpsiRanges: Start - 752740000, End - 752749999, Pattern - ^gpsi-75274[0-9]{4}$
+[2026-12-29 05:50:13.204] [nrf_app] [debug] Check if a profile with this ID 6892b887-cc06-4f83-adc8-cf25375c67bb exist
+[2026-12-29 05:50:13.204] [nrf_app] [debug] NF profile (ID 6892b887-cc06-4f83-adc8-cf25375c67bb) not found
+[2026-12-29 05:50:13.204] [nrf_app] [info] Added/Updated NF Profile (ID 6892b887-cc06-4f83-adc8-cf25375c67bb) to the DB
+[2026-12-29 05:50:13.204] [nrf_app] [debug] Subscribe to the HeartbeatTimer expire event (after NF registration): interval 20, current time 1798519813204
+[2026-12-29 05:50:13.204] [nrf_app] [info] Handle NF status registered event, profile id 6892b887-cc06-4f83-adc8-cf25375c67bb
+[2026-12-29 05:50:13.204] [nrf_app] [info] 	Find a NF profile with ID 6892b887-cc06-4f83-adc8-cf25375c67bb
+[2026-12-29 05:50:13.204] [nrf_app] [info] 	Get the list of subscriptions related to this profile, profile id 6892b887-cc06-4f83-adc8-cf25375c67bb
+[2026-12-29 05:50:13.204] [nrf_app] [info] 	Verifying subscription, subscription id 1
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 	Current time 20261229T055013.204241
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 	No subscription found
+[2026-12-29 05:50:13.204] [nrf_app] [debug] Added/Updated NF Profile with the NF instance info
+[2026-12-29 05:50:13.204] [nrf_app] [debug] NF instance info
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 	Instance ID: 6892b887-cc06-4f83-adc8-cf25375c67bb
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 	Instance name: OAI-UDR
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 	Instance type: UDR
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 	Status: REGISTERED
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 	HeartBeat timer: 10
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 	Priority: 1
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 	Capacity: 100
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 	FQDN: oai-udr
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 	IPv4 Addr: 192.168.70.136
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 	UDR Info
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 		GroupId: oai-udr-testgroupid
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 		 SupiRanges: Start - 208950000000131, End - , Pattern - ^imsi-20895[31-131]{6}$
+[2026-12-29 05:50:13.204] [nrf_app] [debug] 		 GpsiRanges: Start - 752740000, End - 752749999, Pattern - ^gpsi-75274[0-9]{4}$
+[2026-12-29 05:50:13.204] [nrf_app] [info] Added/Updated NF Instance, NF info: {"capacity":100,"fqdn":"oai-udr","heartBeatTimer":10,"ipv4Addresses":["192.168.70.136"],"json_data":null,"nfInstanceId":"6892b887-cc06-4f83-adc8-cf25375c67bb","nfInstanceName":"OAI-UDR","nfServices":[],"nfStatus":"REGISTERED","nfType":"UDR","priority":1,"udrInfo":{"externalGroupIdentifiersRanges":[],"gpsiRanges":[{"end":"752749999","pattern":"^gpsi-75274[0-9]{4}$","start":"752740000"}],"groupId":"oai-udr-testgroupid","routingIndicators":[],"supiRanges":[{"end":"","pattern":"^imsi-20895[31-131]{6}$","start":"208950000000131"}]}}
+[2026-12-29 05:50:14.871] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 22ec068c-0f19-4068-8f75-6fb8eadd415c
+[2026-12-29 05:50:14.872] [nrf_app] [info] Handle Update NF Instance request, NF type AMF (HTTP version 2)
+[2026-12-29 05:50:14.872] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:14.872] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:14.872] [nrf_app] [info] Updated the NF profile (profile ID 22ec068c-0f19-4068-8f75-6fb8eadd415c)
+[2026-12-29 05:50:14.872] [nrf_app] [debug] NF update for Heartbeat, current time 1798519814872
+[2026-12-29 05:50:14.872] [nrf_app] [debug] Unsubscribe to the first Heartbeat Timer timeout event (after NF Registration)
+[2026-12-29 05:50:14.922] [nrf_app] [debug] Subscribe to HBT (NF update), current time 1798519814922
+[2026-12-29 05:50:14.922] [nrf_app] [debug] Subscribe to HeartbeatTimer expire event (after NF update): interval 10, current time 1798519814922
+[2026-12-29 05:50:14.922] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:15.018] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 0c5ac042-a25d-4294-bc05-04892d18dbd7
+[2026-12-29 05:50:15.018] [nrf_app] [info] Handle Update NF Instance request, NF type SMF (HTTP version 2)
+[2026-12-29 05:50:15.018] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:15.018] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:15.018] [nrf_app] [info] Updated the NF profile (profile ID 0c5ac042-a25d-4294-bc05-04892d18dbd7)
+[2026-12-29 05:50:15.018] [nrf_app] [debug] NF update for Heartbeat, current time 1798519815018
+[2026-12-29 05:50:15.018] [nrf_app] [debug] Unsubscribe to the first Heartbeat Timer timeout event (after NF Registration)
+[2026-12-29 05:50:15.068] [nrf_app] [debug] Subscribe to HBT (NF update), current time 1798519815068
+[2026-12-29 05:50:15.068] [nrf_app] [debug] Subscribe to HeartbeatTimer expire event (after NF update): interval 10, current time 1798519815068
+[2026-12-29 05:50:15.068] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:15.183] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 25755bce-8482-4b63-b883-84ebd69fe91b
+[2026-12-29 05:50:15.183] [nrf_app] [info] Handle Update NF Instance request, NF type UPF (HTTP version 2)
+[2026-12-29 05:50:15.183] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:15.183] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:15.183] [nrf_app] [info] Updated the NF profile (profile ID 25755bce-8482-4b63-b883-84ebd69fe91b)
+[2026-12-29 05:50:15.183] [nrf_app] [debug] NF update for Heartbeat, current time 1798519815183
+[2026-12-29 05:50:15.183] [nrf_app] [debug] Unsubscribe to the first Heartbeat Timer timeout event (after NF Registration)
+[2026-12-29 05:50:15.233] [nrf_app] [debug] Subscribe to HBT (NF update), current time 1798519815233
+[2026-12-29 05:50:15.233] [nrf_app] [debug] Subscribe to HeartbeatTimer expire event (after NF update): interval 10, current time 1798519815233
+[2026-12-29 05:50:15.233] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:15.326] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 257a5b52-acd1-420b-8d24-2ed3cdbc3a98
+[2026-12-29 05:50:15.326] [nrf_app] [info] Handle Update NF Instance request, NF type UDM (HTTP version 2)
+[2026-12-29 05:50:15.326] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:15.326] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:15.326] [nrf_app] [info] Updated the NF profile (profile ID 257a5b52-acd1-420b-8d24-2ed3cdbc3a98)
+[2026-12-29 05:50:15.326] [nrf_app] [debug] NF update for Heartbeat, current time 1798519815326
+[2026-12-29 05:50:15.326] [nrf_app] [debug] Unsubscribe to the first Heartbeat Timer timeout event (after NF Registration)
+[2026-12-29 05:50:15.376] [nrf_app] [debug] Subscribe to HBT (NF update), current time 1798519815376
+[2026-12-29 05:50:15.376] [nrf_app] [debug] Subscribe to HeartbeatTimer expire event (after NF update): interval 10, current time 1798519815376
+[2026-12-29 05:50:15.376] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:15.492] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 253a8da7-2b47-429c-8610-1efbd37afd7c
+[2026-12-29 05:50:15.492] [nrf_app] [info] Handle Update NF Instance request, NF type AUSF (HTTP version 2)
+[2026-12-29 05:50:15.492] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:15.492] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:15.492] [nrf_app] [info] Updated the NF profile (profile ID 253a8da7-2b47-429c-8610-1efbd37afd7c)
+[2026-12-29 05:50:15.492] [nrf_app] [debug] NF update for Heartbeat, current time 1798519815492
+[2026-12-29 05:50:15.492] [nrf_app] [debug] Unsubscribe to the first Heartbeat Timer timeout event (after NF Registration)
+[2026-12-29 05:50:15.542] [nrf_app] [debug] Subscribe to HBT (NF update), current time 1798519815542
+[2026-12-29 05:50:15.542] [nrf_app] [debug] Subscribe to HeartbeatTimer expire event (after NF update): interval 10, current time 1798519815542
+[2026-12-29 05:50:15.542] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:23.205] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 6892b887-cc06-4f83-adc8-cf25375c67bb
+[2026-12-29 05:50:23.205] [nrf_app] [info] Handle Update NF Instance request, NF type UDR (HTTP version 2)
+[2026-12-29 05:50:23.205] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:23.205] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:23.205] [nrf_app] [info] Updated the NF profile (profile ID 6892b887-cc06-4f83-adc8-cf25375c67bb)
+[2026-12-29 05:50:23.205] [nrf_app] [debug] NF update for Heartbeat, current time 1798519823205
+[2026-12-29 05:50:23.205] [nrf_app] [debug] Unsubscribe to the first Heartbeat Timer timeout event (after NF Registration)
+[2026-12-29 05:50:23.255] [nrf_app] [debug] Subscribe to HBT (NF update), current time 1798519823255
+[2026-12-29 05:50:23.255] [nrf_app] [debug] Subscribe to HeartbeatTimer expire event (after NF update): interval 10, current time 1798519823255
+[2026-12-29 05:50:23.255] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:24.923] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 22ec068c-0f19-4068-8f75-6fb8eadd415c
+[2026-12-29 05:50:24.923] [nrf_app] [info] Handle Update NF Instance request, NF type AMF (HTTP version 2)
+[2026-12-29 05:50:24.923] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:24.923] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:24.923] [nrf_app] [info] Updated the NF profile (profile ID 22ec068c-0f19-4068-8f75-6fb8eadd415c)
+[2026-12-29 05:50:24.923] [nrf_app] [debug] NF update for Heartbeat, current time 1798519824923
+[2026-12-29 05:50:24.923] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:25.069] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 0c5ac042-a25d-4294-bc05-04892d18dbd7
+[2026-12-29 05:50:25.069] [nrf_app] [info] Handle Update NF Instance request, NF type SMF (HTTP version 2)
+[2026-12-29 05:50:25.069] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:25.069] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:25.069] [nrf_app] [info] Updated the NF profile (profile ID 0c5ac042-a25d-4294-bc05-04892d18dbd7)
+[2026-12-29 05:50:25.069] [nrf_app] [debug] NF update for Heartbeat, current time 1798519825069
+[2026-12-29 05:50:25.069] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:25.235] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 25755bce-8482-4b63-b883-84ebd69fe91b
+[2026-12-29 05:50:25.235] [nrf_app] [info] Handle Update NF Instance request, NF type UPF (HTTP version 2)
+[2026-12-29 05:50:25.235] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:25.235] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:25.235] [nrf_app] [info] Updated the NF profile (profile ID 25755bce-8482-4b63-b883-84ebd69fe91b)
+[2026-12-29 05:50:25.235] [nrf_app] [debug] NF update for Heartbeat, current time 1798519825235
+[2026-12-29 05:50:25.235] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:25.376] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 257a5b52-acd1-420b-8d24-2ed3cdbc3a98
+[2026-12-29 05:50:25.376] [nrf_app] [info] Handle Update NF Instance request, NF type UDM (HTTP version 2)
+[2026-12-29 05:50:25.376] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:25.376] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:25.376] [nrf_app] [info] Updated the NF profile (profile ID 257a5b52-acd1-420b-8d24-2ed3cdbc3a98)
+[2026-12-29 05:50:25.376] [nrf_app] [debug] NF update for Heartbeat, current time 1798519825376
+[2026-12-29 05:50:25.376] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:25.542] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 253a8da7-2b47-429c-8610-1efbd37afd7c
+[2026-12-29 05:50:25.542] [nrf_app] [info] Handle Update NF Instance request, NF type AUSF (HTTP version 2)
+[2026-12-29 05:50:25.542] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:25.542] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:25.542] [nrf_app] [info] Updated the NF profile (profile ID 253a8da7-2b47-429c-8610-1efbd37afd7c)
+[2026-12-29 05:50:25.542] [nrf_app] [debug] NF update for Heartbeat, current time 1798519825542
+[2026-12-29 05:50:25.542] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:26.924] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 22ec068c-0f19-4068-8f75-6fb8eadd415c, time 1798519826922, current ms 1798519826924
+[2026-12-29 05:50:27.070] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 0c5ac042-a25d-4294-bc05-04892d18dbd7, time 1798519827068, current ms 1798519827070
+[2026-12-29 05:50:27.235] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 25755bce-8482-4b63-b883-84ebd69fe91b, time 1798519827233, current ms 1798519827235
+[2026-12-29 05:50:27.378] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 257a5b52-acd1-420b-8d24-2ed3cdbc3a98, time 1798519827376, current ms 1798519827378
+[2026-12-29 05:50:27.544] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 253a8da7-2b47-429c-8610-1efbd37afd7c, time 1798519827542, current ms 1798519827544
+[2026-12-29 05:50:30.187] [nrf_sbi] [debug] /nnrf-disc/ query params - nfTypeTarget: SMF, nfTypeReq: AMF, requester-nf-instance-id: , limit_nfs 
+[2026-12-29 05:50:30.188] [nrf_sbi] [info] Got a request to discover the set of NF instances that satisfies a number of input query parameters
+[2026-12-29 05:50:30.188] [nrf_sbi] [debug] 	Target NF type:  SMF
+[2026-12-29 05:50:30.188] [nrf_sbi] [debug] 	Requested NF type:  AMF
+[2026-12-29 05:50:30.188] [nrf_app] [info] Handle NFDiscover to discover the set of NF Instances (HTTP version 2)
+[2026-12-29 05:50:30.188] [nrf_app] [debug] target nf type SMF, requester nf type AMF, requester nf instance id 
+[2026-12-29 05:50:30.188] [nrf_app] [debug] Added a search result with ID 2 to the DB
+[2026-12-29 05:50:30.188] [nrf_app] [debug] Search result information
+[2026-12-29 05:50:30.188] [nrf_app] [debug] 	Search ID: 2
+[2026-12-29 05:50:30.188] [nrf_app] [debug] 	Validity period: 100000
+[2026-12-29 05:50:30.188] [nrf_app] [debug] 	NF instances information
+[2026-12-29 05:50:30.188] [nrf_app] [debug] NF instance info
+[2026-12-29 05:50:30.188] [nrf_app] [debug] 	Instance ID: 0c5ac042-a25d-4294-bc05-04892d18dbd7
+[2026-12-29 05:50:30.188] [nrf_app] [debug] 	Instance name: OAI-SMF
+[2026-12-29 05:50:30.188] [nrf_app] [debug] 	Instance type: SMF
+[2026-12-29 05:50:30.188] [nrf_app] [debug] 	Status: REGISTERED
+[2026-12-29 05:50:30.188] [nrf_app] [debug] 	HeartBeat timer: 10
+[2026-12-29 05:50:30.188] [nrf_app] [debug] 	Priority: 1
+[2026-12-29 05:50:30.188] [nrf_app] [debug] 	Capacity: 100
+[2026-12-29 05:50:30.188] [nrf_app] [debug] 	NNSSAI(SST, SD): 1, ffffff
+[2026-12-29 05:50:30.188] [nrf_app] [debug] 	FQDN: oai-smf
+[2026-12-29 05:50:30.188] [nrf_app] [debug] 	IPv4 Addr: 192.168.70.133
+[2026-12-29 05:50:30.188] [nrf_app] [debug] 	NF Service: Service Instance ID: 0c5ac042-a25d-4294-bc05-04892d18dbd7-nsmf-pdusession, Service name: nsmf-pdusession, Version (apiVersionInUri: v1, apiFullVersion: 1.0.0 ), Scheme: http, Service status: REGISTERED,  IpEndPoints: Ipv4 Address: 192.168.70.133, TransportProtocol: , Port: 8080
+[2026-12-29 05:50:30.188] [nrf_app] [debug] 	NF Service: Service Instance ID: 0c5ac042-a25d-4294-bc05-04892d18dbd7-nsmf-event-exposure, Service name: nsmf-event-exposure, Version (apiVersionInUri: v1, apiFullVersion: 1.0.0 ), Scheme: http, Service status: REGISTERED,  IpEndPoints: Ipv4 Address: 192.168.70.133, TransportProtocol: , Port: 8080
+[2026-12-29 05:50:30.188] [nrf_app] [debug] 	SMF Info
+[2026-12-29 05:50:30.188] [nrf_app] [debug] 		SNSSAI SMF Info List, SNSSAI (SD: ffffff, SST: 1)
+[2026-12-29 05:50:30.188] [nrf_app] [debug] 		SNSSAI SMF Info List, DNN List: internet
+[2026-12-29 05:50:30.188] [nrf_app] [debug] 		SNSSAI SMF Info List, DNN List: oai
+[2026-12-29 05:50:30.188] [nrf_sbi] [debug] Json data: {"nfInstances":[{"capacity":100,"fqdn":"oai-smf","heartBeatTimer":10,"ipv4Addresses":["192.168.70.133"],"json_data":null,"nfInstanceId":"0c5ac042-a25d-4294-bc05-04892d18dbd7","nfInstanceName":"OAI-SMF","nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.70.133","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"0c5ac042-a25d-4294-bc05-04892d18dbd7-nsmf-pdusession","serviceName":"nsmf-pdusession","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.70.133","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"0c5ac042-a25d-4294-bc05-04892d18dbd7-nsmf-event-exposure","serviceName":"nsmf-event-exposure","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"SMF","priority":1,"sNssais":[{"sd":"ffffff","sst":1}],"smfInfo":{"sNssaiSmfInfoList":[{"dnnSmfInfoList":[{"dnn":"internet"},{"dnn":"oai"}],"sNssai":{"sd":"ffffff","sst":1}}]}}],"searchId":"2","validityPeriod":100000}
+[2026-12-29 05:50:33.255] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 6892b887-cc06-4f83-adc8-cf25375c67bb
+[2026-12-29 05:50:33.255] [nrf_app] [info] Handle Update NF Instance request, NF type UDR (HTTP version 2)
+[2026-12-29 05:50:33.255] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:33.255] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:33.255] [nrf_app] [info] Updated the NF profile (profile ID 6892b887-cc06-4f83-adc8-cf25375c67bb)
+[2026-12-29 05:50:33.255] [nrf_app] [debug] NF update for Heartbeat, current time 1798519833255
+[2026-12-29 05:50:33.255] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:34.925] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 22ec068c-0f19-4068-8f75-6fb8eadd415c
+[2026-12-29 05:50:34.925] [nrf_app] [info] Handle Update NF Instance request, NF type AMF (HTTP version 2)
+[2026-12-29 05:50:34.925] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:34.925] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:34.925] [nrf_app] [info] Updated the NF profile (profile ID 22ec068c-0f19-4068-8f75-6fb8eadd415c)
+[2026-12-29 05:50:34.925] [nrf_app] [debug] NF update for Heartbeat, current time 1798519834925
+[2026-12-29 05:50:34.925] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:35.071] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 0c5ac042-a25d-4294-bc05-04892d18dbd7
+[2026-12-29 05:50:35.071] [nrf_app] [info] Handle Update NF Instance request, NF type SMF (HTTP version 2)
+[2026-12-29 05:50:35.071] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:35.071] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:35.071] [nrf_app] [info] Updated the NF profile (profile ID 0c5ac042-a25d-4294-bc05-04892d18dbd7)
+[2026-12-29 05:50:35.071] [nrf_app] [debug] NF update for Heartbeat, current time 1798519835071
+[2026-12-29 05:50:35.071] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:35.236] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 25755bce-8482-4b63-b883-84ebd69fe91b
+[2026-12-29 05:50:35.236] [nrf_app] [info] Handle Update NF Instance request, NF type UPF (HTTP version 2)
+[2026-12-29 05:50:35.236] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:35.236] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:35.236] [nrf_app] [info] Updated the NF profile (profile ID 25755bce-8482-4b63-b883-84ebd69fe91b)
+[2026-12-29 05:50:35.236] [nrf_app] [debug] NF update for Heartbeat, current time 1798519835236
+[2026-12-29 05:50:35.236] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:35.259] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 6892b887-cc06-4f83-adc8-cf25375c67bb, time 1798519835255, current ms 1798519835259
+[2026-12-29 05:50:35.378] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 257a5b52-acd1-420b-8d24-2ed3cdbc3a98
+[2026-12-29 05:50:35.378] [nrf_app] [info] Handle Update NF Instance request, NF type UDM (HTTP version 2)
+[2026-12-29 05:50:35.378] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:35.378] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:35.378] [nrf_app] [info] Updated the NF profile (profile ID 257a5b52-acd1-420b-8d24-2ed3cdbc3a98)
+[2026-12-29 05:50:35.378] [nrf_app] [debug] NF update for Heartbeat, current time 1798519835378
+[2026-12-29 05:50:35.378] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:35.544] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 253a8da7-2b47-429c-8610-1efbd37afd7c
+[2026-12-29 05:50:35.544] [nrf_app] [info] Handle Update NF Instance request, NF type AUSF (HTTP version 2)
+[2026-12-29 05:50:35.544] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:35.544] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:35.544] [nrf_app] [info] Updated the NF profile (profile ID 253a8da7-2b47-429c-8610-1efbd37afd7c)
+[2026-12-29 05:50:35.544] [nrf_app] [debug] NF update for Heartbeat, current time 1798519835544
+[2026-12-29 05:50:35.544] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:36.926] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 22ec068c-0f19-4068-8f75-6fb8eadd415c, time 1798519836922, current ms 1798519836926
+[2026-12-29 05:50:37.072] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 0c5ac042-a25d-4294-bc05-04892d18dbd7, time 1798519837068, current ms 1798519837072
+[2026-12-29 05:50:37.237] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 25755bce-8482-4b63-b883-84ebd69fe91b, time 1798519837233, current ms 1798519837237
+[2026-12-29 05:50:37.380] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 257a5b52-acd1-420b-8d24-2ed3cdbc3a98, time 1798519837376, current ms 1798519837380
+[2026-12-29 05:50:37.546] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 253a8da7-2b47-429c-8610-1efbd37afd7c, time 1798519837542, current ms 1798519837546
+[2026-12-29 05:50:43.256] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 6892b887-cc06-4f83-adc8-cf25375c67bb
+[2026-12-29 05:50:43.256] [nrf_app] [info] Handle Update NF Instance request, NF type UDR (HTTP version 2)
+[2026-12-29 05:50:43.256] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:43.256] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:43.256] [nrf_app] [info] Updated the NF profile (profile ID 6892b887-cc06-4f83-adc8-cf25375c67bb)
+[2026-12-29 05:50:43.256] [nrf_app] [debug] NF update for Heartbeat, current time 1798519843256
+[2026-12-29 05:50:43.256] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:44.927] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 22ec068c-0f19-4068-8f75-6fb8eadd415c
+[2026-12-29 05:50:44.927] [nrf_app] [info] Handle Update NF Instance request, NF type AMF (HTTP version 2)
+[2026-12-29 05:50:44.927] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:44.927] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:44.927] [nrf_app] [info] Updated the NF profile (profile ID 22ec068c-0f19-4068-8f75-6fb8eadd415c)
+[2026-12-29 05:50:44.927] [nrf_app] [debug] NF update for Heartbeat, current time 1798519844927
+[2026-12-29 05:50:44.927] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:45.072] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 0c5ac042-a25d-4294-bc05-04892d18dbd7
+[2026-12-29 05:50:45.072] [nrf_app] [info] Handle Update NF Instance request, NF type SMF (HTTP version 2)
+[2026-12-29 05:50:45.072] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:45.072] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:45.072] [nrf_app] [info] Updated the NF profile (profile ID 0c5ac042-a25d-4294-bc05-04892d18dbd7)
+[2026-12-29 05:50:45.072] [nrf_app] [debug] NF update for Heartbeat, current time 1798519845072
+[2026-12-29 05:50:45.072] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:45.237] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 25755bce-8482-4b63-b883-84ebd69fe91b
+[2026-12-29 05:50:45.238] [nrf_app] [info] Handle Update NF Instance request, NF type UPF (HTTP version 2)
+[2026-12-29 05:50:45.238] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:45.238] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:45.238] [nrf_app] [info] Updated the NF profile (profile ID 25755bce-8482-4b63-b883-84ebd69fe91b)
+[2026-12-29 05:50:45.238] [nrf_app] [debug] NF update for Heartbeat, current time 1798519845238
+[2026-12-29 05:50:45.238] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:45.259] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 6892b887-cc06-4f83-adc8-cf25375c67bb, time 1798519845255, current ms 1798519845259
+[2026-12-29 05:50:45.378] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 257a5b52-acd1-420b-8d24-2ed3cdbc3a98
+[2026-12-29 05:50:45.378] [nrf_app] [info] Handle Update NF Instance request, NF type UDM (HTTP version 2)
+[2026-12-29 05:50:45.378] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:45.378] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:45.378] [nrf_app] [info] Updated the NF profile (profile ID 257a5b52-acd1-420b-8d24-2ed3cdbc3a98)
+[2026-12-29 05:50:45.378] [nrf_app] [debug] NF update for Heartbeat, current time 1798519845378
+[2026-12-29 05:50:45.378] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:45.545] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 253a8da7-2b47-429c-8610-1efbd37afd7c
+[2026-12-29 05:50:45.545] [nrf_app] [info] Handle Update NF Instance request, NF type AUSF (HTTP version 2)
+[2026-12-29 05:50:45.545] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:45.545] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:45.545] [nrf_app] [info] Updated the NF profile (profile ID 253a8da7-2b47-429c-8610-1efbd37afd7c)
+[2026-12-29 05:50:45.545] [nrf_app] [debug] NF update for Heartbeat, current time 1798519845545
+[2026-12-29 05:50:45.545] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:46.926] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 22ec068c-0f19-4068-8f75-6fb8eadd415c, time 1798519846922, current ms 1798519846926
+[2026-12-29 05:50:47.072] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 0c5ac042-a25d-4294-bc05-04892d18dbd7, time 1798519847068, current ms 1798519847072
+[2026-12-29 05:50:47.237] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 25755bce-8482-4b63-b883-84ebd69fe91b, time 1798519847233, current ms 1798519847237
+[2026-12-29 05:50:47.380] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 257a5b52-acd1-420b-8d24-2ed3cdbc3a98, time 1798519847376, current ms 1798519847380
+[2026-12-29 05:50:47.546] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 253a8da7-2b47-429c-8610-1efbd37afd7c, time 1798519847542, current ms 1798519847546
+[2026-12-29 05:50:53.256] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 6892b887-cc06-4f83-adc8-cf25375c67bb
+[2026-12-29 05:50:53.256] [nrf_app] [info] Handle Update NF Instance request, NF type UDR (HTTP version 2)
+[2026-12-29 05:50:53.256] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:53.256] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:53.256] [nrf_app] [info] Updated the NF profile (profile ID 6892b887-cc06-4f83-adc8-cf25375c67bb)
+[2026-12-29 05:50:53.256] [nrf_app] [debug] NF update for Heartbeat, current time 1798519853256
+[2026-12-29 05:50:53.256] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:54.928] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 22ec068c-0f19-4068-8f75-6fb8eadd415c
+[2026-12-29 05:50:54.928] [nrf_app] [info] Handle Update NF Instance request, NF type AMF (HTTP version 2)
+[2026-12-29 05:50:54.928] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:54.928] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:54.928] [nrf_app] [info] Updated the NF profile (profile ID 22ec068c-0f19-4068-8f75-6fb8eadd415c)
+[2026-12-29 05:50:54.928] [nrf_app] [debug] NF update for Heartbeat, current time 1798519854928
+[2026-12-29 05:50:54.928] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:55.074] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 0c5ac042-a25d-4294-bc05-04892d18dbd7
+[2026-12-29 05:50:55.074] [nrf_app] [info] Handle Update NF Instance request, NF type SMF (HTTP version 2)
+[2026-12-29 05:50:55.074] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:55.074] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:55.074] [nrf_app] [info] Updated the NF profile (profile ID 0c5ac042-a25d-4294-bc05-04892d18dbd7)
+[2026-12-29 05:50:55.074] [nrf_app] [debug] NF update for Heartbeat, current time 1798519855074
+[2026-12-29 05:50:55.074] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:55.239] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 25755bce-8482-4b63-b883-84ebd69fe91b
+[2026-12-29 05:50:55.239] [nrf_app] [info] Handle Update NF Instance request, NF type UPF (HTTP version 2)
+[2026-12-29 05:50:55.239] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:55.239] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:55.239] [nrf_app] [info] Updated the NF profile (profile ID 25755bce-8482-4b63-b883-84ebd69fe91b)
+[2026-12-29 05:50:55.239] [nrf_app] [debug] NF update for Heartbeat, current time 1798519855239
+[2026-12-29 05:50:55.239] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:55.259] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 6892b887-cc06-4f83-adc8-cf25375c67bb, time 1798519855255, current ms 1798519855259
+[2026-12-29 05:50:55.378] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 257a5b52-acd1-420b-8d24-2ed3cdbc3a98
+[2026-12-29 05:50:55.378] [nrf_app] [info] Handle Update NF Instance request, NF type UDM (HTTP version 2)
+[2026-12-29 05:50:55.378] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:55.378] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:55.378] [nrf_app] [info] Updated the NF profile (profile ID 257a5b52-acd1-420b-8d24-2ed3cdbc3a98)
+[2026-12-29 05:50:55.378] [nrf_app] [debug] NF update for Heartbeat, current time 1798519855378
+[2026-12-29 05:50:55.378] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:55.545] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 253a8da7-2b47-429c-8610-1efbd37afd7c
+[2026-12-29 05:50:55.545] [nrf_app] [info] Handle Update NF Instance request, NF type AUSF (HTTP version 2)
+[2026-12-29 05:50:55.545] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:50:55.545] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:50:55.545] [nrf_app] [info] Updated the NF profile (profile ID 253a8da7-2b47-429c-8610-1efbd37afd7c)
+[2026-12-29 05:50:55.545] [nrf_app] [debug] NF update for Heartbeat, current time 1798519855545
+[2026-12-29 05:50:55.545] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:50:56.926] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 22ec068c-0f19-4068-8f75-6fb8eadd415c, time 1798519856922, current ms 1798519856926
+[2026-12-29 05:50:57.072] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 0c5ac042-a25d-4294-bc05-04892d18dbd7, time 1798519857068, current ms 1798519857072
+[2026-12-29 05:50:57.237] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 25755bce-8482-4b63-b883-84ebd69fe91b, time 1798519857233, current ms 1798519857237
+[2026-12-29 05:50:57.380] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 257a5b52-acd1-420b-8d24-2ed3cdbc3a98, time 1798519857376, current ms 1798519857380
+[2026-12-29 05:50:57.546] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 253a8da7-2b47-429c-8610-1efbd37afd7c, time 1798519857542, current ms 1798519857546
+[2026-12-29 05:51:03.256] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 6892b887-cc06-4f83-adc8-cf25375c67bb
+[2026-12-29 05:51:03.256] [nrf_app] [info] Handle Update NF Instance request, NF type UDR (HTTP version 2)
+[2026-12-29 05:51:03.256] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:51:03.256] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:51:03.256] [nrf_app] [info] Updated the NF profile (profile ID 6892b887-cc06-4f83-adc8-cf25375c67bb)
+[2026-12-29 05:51:03.256] [nrf_app] [debug] NF update for Heartbeat, current time 1798519863256
+[2026-12-29 05:51:03.256] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:51:04.930] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 22ec068c-0f19-4068-8f75-6fb8eadd415c
+[2026-12-29 05:51:04.930] [nrf_app] [info] Handle Update NF Instance request, NF type AMF (HTTP version 2)
+[2026-12-29 05:51:04.930] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:51:04.930] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:51:04.930] [nrf_app] [info] Updated the NF profile (profile ID 22ec068c-0f19-4068-8f75-6fb8eadd415c)
+[2026-12-29 05:51:04.930] [nrf_app] [debug] NF update for Heartbeat, current time 1798519864930
+[2026-12-29 05:51:04.930] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:51:05.075] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 0c5ac042-a25d-4294-bc05-04892d18dbd7
+[2026-12-29 05:51:05.075] [nrf_app] [info] Handle Update NF Instance request, NF type SMF (HTTP version 2)
+[2026-12-29 05:51:05.075] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:51:05.075] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:51:05.075] [nrf_app] [info] Updated the NF profile (profile ID 0c5ac042-a25d-4294-bc05-04892d18dbd7)
+[2026-12-29 05:51:05.075] [nrf_app] [debug] NF update for Heartbeat, current time 1798519865075
+[2026-12-29 05:51:05.075] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:51:05.240] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 25755bce-8482-4b63-b883-84ebd69fe91b
+[2026-12-29 05:51:05.240] [nrf_app] [info] Handle Update NF Instance request, NF type UPF (HTTP version 2)
+[2026-12-29 05:51:05.240] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:51:05.240] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:51:05.240] [nrf_app] [info] Updated the NF profile (profile ID 25755bce-8482-4b63-b883-84ebd69fe91b)
+[2026-12-29 05:51:05.240] [nrf_app] [debug] NF update for Heartbeat, current time 1798519865240
+[2026-12-29 05:51:05.240] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:51:05.259] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 6892b887-cc06-4f83-adc8-cf25375c67bb, time 1798519865255, current ms 1798519865259
+[2026-12-29 05:51:05.378] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 257a5b52-acd1-420b-8d24-2ed3cdbc3a98
+[2026-12-29 05:51:05.378] [nrf_app] [info] Handle Update NF Instance request, NF type UDM (HTTP version 2)
+[2026-12-29 05:51:05.378] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:51:05.378] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:51:05.378] [nrf_app] [info] Updated the NF profile (profile ID 257a5b52-acd1-420b-8d24-2ed3cdbc3a98)
+[2026-12-29 05:51:05.378] [nrf_app] [debug] NF update for Heartbeat, current time 1798519865378
+[2026-12-29 05:51:05.378] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:51:05.545] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 253a8da7-2b47-429c-8610-1efbd37afd7c
+[2026-12-29 05:51:05.545] [nrf_app] [info] Handle Update NF Instance request, NF type AUSF (HTTP version 2)
+[2026-12-29 05:51:05.545] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:51:05.545] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:51:05.545] [nrf_app] [info] Updated the NF profile (profile ID 253a8da7-2b47-429c-8610-1efbd37afd7c)
+[2026-12-29 05:51:05.545] [nrf_app] [debug] NF update for Heartbeat, current time 1798519865545
+[2026-12-29 05:51:05.545] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:51:06.926] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 22ec068c-0f19-4068-8f75-6fb8eadd415c, time 1798519866922, current ms 1798519866926
+[2026-12-29 05:51:07.072] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 0c5ac042-a25d-4294-bc05-04892d18dbd7, time 1798519867068, current ms 1798519867072
+[2026-12-29 05:51:07.237] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 25755bce-8482-4b63-b883-84ebd69fe91b, time 1798519867233, current ms 1798519867237
+[2026-12-29 05:51:07.380] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 257a5b52-acd1-420b-8d24-2ed3cdbc3a98, time 1798519867376, current ms 1798519867380
+[2026-12-29 05:51:07.546] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 253a8da7-2b47-429c-8610-1efbd37afd7c, time 1798519867542, current ms 1798519867546
+[2026-12-29 05:51:13.257] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 6892b887-cc06-4f83-adc8-cf25375c67bb
+[2026-12-29 05:51:13.257] [nrf_app] [info] Handle Update NF Instance request, NF type UDR (HTTP version 2)
+[2026-12-29 05:51:13.257] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:51:13.257] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:51:13.257] [nrf_app] [info] Updated the NF profile (profile ID 6892b887-cc06-4f83-adc8-cf25375c67bb)
+[2026-12-29 05:51:13.257] [nrf_app] [debug] NF update for Heartbeat, current time 1798519873257
+[2026-12-29 05:51:13.257] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:51:14.931] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 22ec068c-0f19-4068-8f75-6fb8eadd415c
+[2026-12-29 05:51:14.931] [nrf_app] [info] Handle Update NF Instance request, NF type AMF (HTTP version 2)
+[2026-12-29 05:51:14.931] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:51:14.931] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:51:14.931] [nrf_app] [info] Updated the NF profile (profile ID 22ec068c-0f19-4068-8f75-6fb8eadd415c)
+[2026-12-29 05:51:14.931] [nrf_app] [debug] NF update for Heartbeat, current time 1798519874931
+[2026-12-29 05:51:14.931] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:51:15.077] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 0c5ac042-a25d-4294-bc05-04892d18dbd7
+[2026-12-29 05:51:15.077] [nrf_app] [info] Handle Update NF Instance request, NF type SMF (HTTP version 2)
+[2026-12-29 05:51:15.077] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:51:15.077] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:51:15.077] [nrf_app] [info] Updated the NF profile (profile ID 0c5ac042-a25d-4294-bc05-04892d18dbd7)
+[2026-12-29 05:51:15.077] [nrf_app] [debug] NF update for Heartbeat, current time 1798519875077
+[2026-12-29 05:51:15.077] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:51:15.242] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 25755bce-8482-4b63-b883-84ebd69fe91b
+[2026-12-29 05:51:15.242] [nrf_app] [info] Handle Update NF Instance request, NF type UPF (HTTP version 2)
+[2026-12-29 05:51:15.242] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:51:15.242] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:51:15.242] [nrf_app] [info] Updated the NF profile (profile ID 25755bce-8482-4b63-b883-84ebd69fe91b)
+[2026-12-29 05:51:15.242] [nrf_app] [debug] NF update for Heartbeat, current time 1798519875242
+[2026-12-29 05:51:15.242] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:51:15.259] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 6892b887-cc06-4f83-adc8-cf25375c67bb, time 1798519875255, current ms 1798519875259
+[2026-12-29 05:51:15.378] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 257a5b52-acd1-420b-8d24-2ed3cdbc3a98
+[2026-12-29 05:51:15.378] [nrf_app] [info] Handle Update NF Instance request, NF type UDM (HTTP version 2)
+[2026-12-29 05:51:15.378] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:51:15.378] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:51:15.378] [nrf_app] [info] Updated the NF profile (profile ID 257a5b52-acd1-420b-8d24-2ed3cdbc3a98)
+[2026-12-29 05:51:15.378] [nrf_app] [debug] NF update for Heartbeat, current time 1798519875378
+[2026-12-29 05:51:15.378] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:51:15.545] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 253a8da7-2b47-429c-8610-1efbd37afd7c
+[2026-12-29 05:51:15.545] [nrf_app] [info] Handle Update NF Instance request, NF type AUSF (HTTP version 2)
+[2026-12-29 05:51:15.545] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:51:15.545] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:51:15.545] [nrf_app] [info] Updated the NF profile (profile ID 253a8da7-2b47-429c-8610-1efbd37afd7c)
+[2026-12-29 05:51:15.545] [nrf_app] [debug] NF update for Heartbeat, current time 1798519875545
+[2026-12-29 05:51:15.545] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:51:16.926] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 22ec068c-0f19-4068-8f75-6fb8eadd415c, time 1798519876922, current ms 1798519876926
+[2026-12-29 05:51:17.072] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 0c5ac042-a25d-4294-bc05-04892d18dbd7, time 1798519877068, current ms 1798519877072
+[2026-12-29 05:51:17.237] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 25755bce-8482-4b63-b883-84ebd69fe91b, time 1798519877233, current ms 1798519877237
+[2026-12-29 05:51:17.380] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 257a5b52-acd1-420b-8d24-2ed3cdbc3a98, time 1798519877376, current ms 1798519877380
+[2026-12-29 05:51:17.546] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 253a8da7-2b47-429c-8610-1efbd37afd7c, time 1798519877542, current ms 1798519877546
+[2026-12-29 05:51:23.258] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 6892b887-cc06-4f83-adc8-cf25375c67bb
+[2026-12-29 05:51:23.258] [nrf_app] [info] Handle Update NF Instance request, NF type UDR (HTTP version 2)
+[2026-12-29 05:51:23.258] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:51:23.258] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:51:23.258] [nrf_app] [info] Updated the NF profile (profile ID 6892b887-cc06-4f83-adc8-cf25375c67bb)
+[2026-12-29 05:51:23.258] [nrf_app] [debug] NF update for Heartbeat, current time 1798519883258
+[2026-12-29 05:51:23.258] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:51:24.933] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 22ec068c-0f19-4068-8f75-6fb8eadd415c
+[2026-12-29 05:51:24.933] [nrf_app] [info] Handle Update NF Instance request, NF type AMF (HTTP version 2)
+[2026-12-29 05:51:24.933] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:51:24.933] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:51:24.933] [nrf_app] [info] Updated the NF profile (profile ID 22ec068c-0f19-4068-8f75-6fb8eadd415c)
+[2026-12-29 05:51:24.933] [nrf_app] [debug] NF update for Heartbeat, current time 1798519884933
+[2026-12-29 05:51:24.933] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:51:25.078] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 0c5ac042-a25d-4294-bc05-04892d18dbd7
+[2026-12-29 05:51:25.078] [nrf_app] [info] Handle Update NF Instance request, NF type SMF (HTTP version 2)
+[2026-12-29 05:51:25.078] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:51:25.078] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:51:25.078] [nrf_app] [info] Updated the NF profile (profile ID 0c5ac042-a25d-4294-bc05-04892d18dbd7)
+[2026-12-29 05:51:25.078] [nrf_app] [debug] NF update for Heartbeat, current time 1798519885078
+[2026-12-29 05:51:25.078] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:51:25.243] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 25755bce-8482-4b63-b883-84ebd69fe91b
+[2026-12-29 05:51:25.243] [nrf_app] [info] Handle Update NF Instance request, NF type UPF (HTTP version 2)
+[2026-12-29 05:51:25.243] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:51:25.243] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:51:25.243] [nrf_app] [info] Updated the NF profile (profile ID 25755bce-8482-4b63-b883-84ebd69fe91b)
+[2026-12-29 05:51:25.243] [nrf_app] [debug] NF update for Heartbeat, current time 1798519885243
+[2026-12-29 05:51:25.243] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:51:25.259] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 6892b887-cc06-4f83-adc8-cf25375c67bb, time 1798519885255, current ms 1798519885259
+[2026-12-29 05:51:25.378] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 257a5b52-acd1-420b-8d24-2ed3cdbc3a98
+[2026-12-29 05:51:25.378] [nrf_app] [info] Handle Update NF Instance request, NF type UDM (HTTP version 2)
+[2026-12-29 05:51:25.378] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:51:25.378] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:51:25.378] [nrf_app] [info] Updated the NF profile (profile ID 257a5b52-acd1-420b-8d24-2ed3cdbc3a98)
+[2026-12-29 05:51:25.378] [nrf_app] [debug] NF update for Heartbeat, current time 1798519885378
+[2026-12-29 05:51:25.378] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:51:25.545] [nrf_sbi] [info] Got a request to update an NF instance, Instance ID: 253a8da7-2b47-429c-8610-1efbd37afd7c
+[2026-12-29 05:51:25.545] [nrf_app] [info] Handle Update NF Instance request, NF type AUSF (HTTP version 2)
+[2026-12-29 05:51:25.545] [nrf_app] [info] NF Heart-Beat procedure!
+[2026-12-29 05:51:25.545] [nrf_app] [debug] Replace member nfStatus with new value REGISTERED
+[2026-12-29 05:51:25.545] [nrf_app] [info] Updated the NF profile (profile ID 253a8da7-2b47-429c-8610-1efbd37afd7c)
+[2026-12-29 05:51:25.545] [nrf_app] [debug] NF update for Heartbeat, current time 1798519885545
+[2026-12-29 05:51:25.545] [nrf_app] [debug] Set NF status to REGISTERED
+[2026-12-29 05:51:26.926] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 22ec068c-0f19-4068-8f75-6fb8eadd415c, time 1798519886922, current ms 1798519886926
+[2026-12-29 05:51:27.072] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 0c5ac042-a25d-4294-bc05-04892d18dbd7, time 1798519887068, current ms 1798519887072
+[2026-12-29 05:51:27.237] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 25755bce-8482-4b63-b883-84ebd69fe91b, time 1798519887233, current ms 1798519887237
+[2026-12-29 05:51:27.380] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 257a5b52-acd1-420b-8d24-2ed3cdbc3a98, time 1798519887376, current ms 1798519887380
+[2026-12-29 05:51:27.546] [nrf_app] [info] 
+Handle heartbeat timeout (NF update), NF instance ID 253a8da7-2b47-429c-8610-1efbd37afd7c, time 1798519887542, current ms 1798519887546

@@ -45,6 +45,7 @@ Any Docker or Podman version available for those releases should be fine. The tu
 | Configure traffic redirection | [Traffic redirection tutorial](./DEPLOY_SA5G_REDIRECTION.md) |
 | Configure traffic steering | [Traffic steering tutorial](./DEPLOY_SA5G_STEERING.md) |
 | Configure UL CL | [UL CL tutorial](./DEPLOY_SA5G_ULCL.md) |
+| Connect a commercial phone over the air with a low-cost SDR | [Deploy Libre SDR USRP clone](./DEPLOY_SA5G_LIBRESDR.md) |
 | Deploy with Helm charts | [OpenAirInterface orchestration repository](https://github.com/openairinterface/orchestration/tree/main) |
 
 ## Reference Guides
