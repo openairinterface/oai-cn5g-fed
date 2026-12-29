@@ -1,0 +1,111 @@
+Trying to read .yaml configuration file: /openair-udr/etc/config.yaml
+LTTNG Tracing disabled at build-time!
+[2026-12-29 10:27:08.864] [common] [start] Options parsed
+[2026-12-29 10:27:08.864] [common] [debug] Parsing the configuration file, file type YAML.
+[2026-12-29 10:27:08.864] [config ] [info] Reading NF configuration from /openair-udr/etc/config.yaml
+[2026-12-29 10:27:08.867] [config ] [debug] Unknown NF amf in configuration. Ignored
+[2026-12-29 10:27:08.867] [config ] [debug] Unknown NF smf in configuration. Ignored
+[2026-12-29 10:27:08.867] [config ] [debug] Unknown NF upf in configuration. Ignored
+[2026-12-29 10:27:08.867] [config ] [debug] Unknown NF udm in configuration. Ignored
+[2026-12-29 10:27:08.867] [config ] [debug] Unknown NF ausf in configuration. Ignored
+[2026-12-29 10:27:08.867] [config ] [debug] Unknown NF sepp in configuration. Ignored
+[2026-12-29 10:27:08.867] [config ] [debug] Validating configuration of log_level
+[2026-12-29 10:27:08.867] [config ] [debug] Validating configuration of register_nf
+[2026-12-29 10:27:08.867] [config ] [debug] Validating configuration of http_version
+[2026-12-29 10:27:08.867] [config ] [debug] Validating configuration of http_request_timeout
+[2026-12-29 10:27:08.867] [config ] [debug] Validating configuration of NRF
+[2026-12-29 10:27:08.867] [config ] [debug] Validating configuration of UDR
+[2026-12-29 10:27:08.868] [config ] [debug] Validating configuration of database
+[2026-12-29 10:27:08.868] [config ] [info] ==== OPENAIRINTERFACE udr vBranch: HEAD Abrev. Hash: 2d3cbc4 Date: Sat Oct 3 15:28:43 2026 +0200 ====
+[2026-12-29 10:27:08.868] [config ] [info] Basic Configuration:
+[2026-12-29 10:27:08.868] [config ] [info]   - log_level..................................: debug
+[2026-12-29 10:27:08.868] [config ] [info]   - register_nf................................: Yes
+[2026-12-29 10:27:08.868] [config ] [info]   - http_version...............................: 2
+[2026-12-29 10:27:08.868] [config ] [info]   TLS:
+[2026-12-29 10:27:08.868] [config ] [info]     - Enable TLS.................................: No
+[2026-12-29 10:27:08.868] [config ] [info]   - HTTP Request Timeout.......................: 3000 (ms)
+[2026-12-29 10:27:08.868] [config ] [info]     UDR:
+[2026-12-29 10:27:08.868] [config ] [info]     - host.....................................: udr.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:08.868] [config ] [info]     - sbi
+[2026-12-29 10:27:08.868] [config ] [info]       + URL....................................: udr.5gc.mnc20.mcc999.3gppnetwork.org:8080
+[2026-12-29 10:27:08.868] [config ] [info]       + API Version............................: v1
+[2026-12-29 10:27:08.868] [config ] [info]       + IPv4 Address ..........................: 192.168.71.134
+[2026-12-29 10:27:08.868] [config ] [info]     - UDR Name.................................: oai-udr
+[2026-12-29 10:27:08.868] [config ] [info]   Database:
+[2026-12-29 10:27:08.868] [config ] [info]     - Host.....................................: mysql-visited
+[2026-12-29 10:27:08.868] [config ] [info]     - Port.....................................: 3306
+[2026-12-29 10:27:08.868] [config ] [info]     - Database Type............................: mysql
+[2026-12-29 10:27:08.868] [config ] [info]     - User.....................................: test
+[2026-12-29 10:27:08.868] [config ] [info]     - Password.................................: test
+[2026-12-29 10:27:08.868] [config ] [info]     - Database Name............................: oai_db
+[2026-12-29 10:27:08.868] [config ] [info]     - Connection Timeout.......................: 300
+[2026-12-29 10:27:08.868] [config ] [info] Peer NF Configuration:
+[2026-12-29 10:27:08.868] [config ] [info]   NRF:
+[2026-12-29 10:27:08.868] [config ] [info]     - host.....................................: nrf.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:08.868] [config ] [info]     - sbi
+[2026-12-29 10:27:08.868] [config ] [info]       + URL....................................: nrf.5gc.mnc20.mcc999.3gppnetwork.org:8080
+[2026-12-29 10:27:08.868] [config ] [info]       + API Version............................: v1
+[2026-12-29 10:27:08.868] [udr_nrf] [info] HTTP Client successfully initiated on interface eth0 with timeout 3000 ms, HTTP version 2
+[2026-12-29 10:27:08.868] [udr_app] [start] Starting...
+[2026-12-29 10:27:08.868] [udr_db] [debug] Initializing MySQL DB ...
+[2026-12-29 10:27:08.868] [udr_db] [debug] Done!
+[2026-12-29 10:27:08.868] [udr_db] [debug] Connecting to MySQL DB
+[2026-12-29 10:27:08.868] [udr_db] [error] An error occurred when connecting to MySQL DB (Can't connect to MySQL server on 'mysql-visited:3306' (111)), retry ...
+[2026-12-29 10:27:09.369] [udr_db] [error] An error occurred when connecting to MySQL DB (Can't connect to MySQL server on 'mysql-visited:3306' (111)), retry ...
+[2026-12-29 10:27:09.869] [udr_db] [error] An error occurred when connecting to MySQL DB (Can't connect to MySQL server on 'mysql-visited:3306' (111)), retry ...
+[2026-12-29 10:27:10.370] [udr_db] [error] An error occurred when connecting to MySQL DB (Can't connect to MySQL server on 'mysql-visited:3306' (111)), retry ...
+[2026-12-29 10:27:10.870] [udr_db] [error] An error occurred when connecting to MySQL DB (Can't connect to MySQL server on 'mysql-visited:3306' (111)), retry ...
+[2026-12-29 10:27:11.371] [udr_db] [error] An error occurred when connecting to MySQL DB (Can't connect to MySQL server on 'mysql-visited:3306' (111)), retry ...
+[2026-12-29 10:27:11.871] [udr_db] [error] An error occurred when connecting to MySQL DB (Can't connect to MySQL server on 'mysql-visited:3306' (111)), retry ...
+[2026-12-29 10:27:12.372] [udr_db] [error] An error occurred when connecting to MySQL DB (Can't connect to MySQL server on 'mysql-visited:3306' (111)), retry ...
+[2026-12-29 10:27:12.872] [udr_db] [error] An error occurred when connecting to MySQL DB (Can't connect to MySQL server on 'mysql-visited:3306' (111)), retry ...
+[2026-12-29 10:27:13.373] [udr_db] [error] An error occurred when connecting to MySQL DB (Can't connect to MySQL server on 'mysql-visited:3306' (111)), retry ...
+[2026-12-29 10:27:13.874] [udr_db] [error] An error occurred when connecting to MySQL DB (Can't connect to MySQL server on 'mysql-visited:3306' (111)), retry ...
+[2026-12-29 10:27:14.374] [udr_db] [error] An error occurred when connecting to MySQL DB (Can't connect to MySQL server on 'mysql-visited:3306' (111)), retry ...
+[2026-12-29 10:27:14.875] [udr_db] [error] An error occurred when connecting to MySQL DB (Can't connect to MySQL server on 'mysql-visited:3306' (111)), retry ...
+[2026-12-29 10:27:15.376] [udr_db] [error] An error occurred when connecting to MySQL DB (Can't connect to MySQL server on 'mysql-visited:3306' (111)), retry ...
+[2026-12-29 10:27:15.876] [udr_db] [error] An error occurred when connecting to MySQL DB (Can't connect to MySQL server on 'mysql-visited:3306' (111)), retry ...
+[2026-12-29 10:27:16.377] [udr_db] [error] An error occurred when connecting to MySQL DB (Can't connect to MySQL server on 'mysql-visited:3306' (111)), retry ...
+[2026-12-29 10:27:16.878] [udr_db] [error] An error occurred when connecting to MySQL DB (Can't connect to MySQL server on 'mysql-visited:3306' (111)), retry ...
+[2026-12-29 10:27:17.378] [udr_db] [error] An error occurred when connecting to MySQL DB (Can't connect to MySQL server on 'mysql-visited:3306' (111)), retry ...
+[2026-12-29 10:27:17.879] [udr_db] [error] An error occurred when connecting to MySQL DB (Can't connect to MySQL server on 'mysql-visited:3306' (111)), retry ...
+[2026-12-29 10:27:18.393] [udr_db] [info] Connected to MySQL DB
+[2026-12-29 10:27:18.393] [udr_app] [debug] - NF instance info
+[2026-12-29 10:27:18.393] [udr_app] [debug]     Instance ID: 9b944c60-caac-4487-aadd-6ba513a0ae4b
+[2026-12-29 10:27:18.393] [udr_app] [debug]     Instance name: OAI-UDR
+[2026-12-29 10:27:18.393] [udr_app] [debug]     Instance type: UDR
+[2026-12-29 10:27:18.393] [udr_app] [debug]     Instance fqdn: udr.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:18.393] [udr_app] [debug]     Status: REGISTERED
+[2026-12-29 10:27:18.393] [udr_app] [debug]     HeartBeat timer: 50
+[2026-12-29 10:27:18.393] [udr_app] [debug]     Priority: 1
+[2026-12-29 10:27:18.393] [udr_app] [debug]     Capacity: 100
+[2026-12-29 10:27:18.393] [udr_app] [debug]     IPv4 Addr:
+[2026-12-29 10:27:18.393] [udr_app] [debug]         192.168.71.134
+[2026-12-29 10:27:18.393] [udr_app] [debug] 	UDR Info
+[2026-12-29 10:27:18.393] [udr_app] [debug] 		GroupId: oai-udr-testgroupid
+[2026-12-29 10:27:18.393] [udr_app] [debug] 		 SupiRanges: Start - 208950000000131, End - , Pattern - ^imsi-20895[31-131]{6}$
+[2026-12-29 10:27:18.393] [udr_app] [debug] 		 GpsiRanges: Start - 752740000, End - 752749999, Pattern - ^gpsi-75274[0-9]{4}$
+[2026-12-29 10:27:18.393] [udr_app] [debug] 		 Data Set Id: 0210
+[2026-12-29 10:27:18.393] [udr_app] [debug] 		 Data Set Id: 9876
+[2026-12-29 10:27:18.393] [udr_app] [info] NRF TASK Created 
+[2026-12-29 10:27:18.393] [udr_server] [info] HTTP2 server being started 
+[2026-12-29 10:27:18.393] [udr_app] [debug] udr profile to JSON:
+ {"capacity":100,"fqdn":"udr.5gc.mnc20.mcc999.3gppnetwork.org","heartBeatTimer":50,"ipv4Addresses":["192.168.71.134"],"nfInstanceId":"9b944c60-caac-4487-aadd-6ba513a0ae4b","nfInstanceName":"OAI-UDR","nfStatus":"REGISTERED","nfType":"UDR","priority":1,"sNssais":[],"udrInfo":{"DataSetId":["0210","9876"],"externalGroupIdentifiersRanges":[],"gpsiRanges":[{"end":"752749999","pattern":"^gpsi-75274[0-9]{4}$","start":"752740000"}],"groupId":"oai-udr-testgroupid","supiRanges":[{"end":"","pattern":"^imsi-20895[31-131]{6}$","start":"208950000000131"}]}}
+[2026-12-29 10:27:18.393] [udr_nrf] [info] Sending NF Registration request
+[2026-12-29 10:27:18.393] [udr_nrf] [debug] Send a simple HTTP request
+[2026-12-29 10:27:28.394] [udr_nrf] [info] Sending NF Heartbeat Request
+[2026-12-29 10:27:28.394] [udr_nrf] [debug] Send a simple HTTP request
+[2026-12-29 10:27:38.444] [udr_nrf] [info] Sending NF Heartbeat Request
+[2026-12-29 10:27:38.444] [udr_nrf] [debug] Send a simple HTTP request
+[2026-12-29 10:27:48.444] [udr_nrf] [info] Sending NF Heartbeat Request
+[2026-12-29 10:27:48.444] [udr_nrf] [debug] Send a simple HTTP request
+[2026-12-29 10:27:58.444] [udr_nrf] [info] Sending NF Heartbeat Request
+[2026-12-29 10:27:58.444] [udr_nrf] [debug] Send a simple HTTP request
+[2026-12-29 10:28:08.444] [udr_nrf] [info] Sending NF Heartbeat Request
+[2026-12-29 10:28:08.444] [udr_nrf] [debug] Send a simple HTTP request
+[2026-12-29 10:28:18.444] [udr_nrf] [info] Sending NF Heartbeat Request
+[2026-12-29 10:28:18.444] [udr_nrf] [debug] Send a simple HTTP request
+[2026-12-29 10:28:28.444] [udr_nrf] [info] Sending NF Heartbeat Request
+[2026-12-29 10:28:28.444] [udr_nrf] [debug] Send a simple HTTP request
+[2026-12-29 10:28:38.445] [udr_nrf] [info] Sending NF Heartbeat Request
+[2026-12-29 10:28:38.445] [udr_nrf] [debug] Send a simple HTTP request

@@ -20,3 +20,4 @@ charts/e2e_scenarios/case3/Chart.lock
 charts/e2e_scenarios/case3/charts/
 *rfvenv
 .roaming-build/
+docker-compose/libresdr-uhd-images/

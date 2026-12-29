@@ -1,0 +1,284 @@
+Trying to read .yaml configuration file
+LTTNG Tracing disabled at build-time!
+[2026-12-29 10:27:09.806] [amf_app] [start] Options parsed!
+[2026-12-29 10:27:09.806] [system ] [debug] Parsing the configuration file, file type YAML.
+[2026-12-29 10:27:09.809] [config ] [info] Reading NF configuration from /openair-amf/etc/config.yaml
+[2026-12-29 10:27:09.812] [config ] [debug] Unknown NF upf in configuration. Ignored
+[2026-12-29 10:27:09.812] [config ] [debug] Unknown NF udr in configuration. Ignored
+[2026-12-29 10:27:09.812] [config ] [debug] Unknown NF sepp in configuration. Ignored
+[2026-12-29 10:27:09.812] [config ] [debug] Validating configuration of log_level
+[2026-12-29 10:27:09.812] [config ] [debug] Validating configuration of register_nf
+[2026-12-29 10:27:09.812] [config ] [debug] Validating configuration of http_version
+[2026-12-29 10:27:09.812] [config ] [debug] Validating configuration of http_request_timeout
+[2026-12-29 10:27:09.812] [config ] [debug] Validating configuration of PCF
+[2026-12-29 10:27:09.812] [config ] [debug] Validating configuration of NSSF
+[2026-12-29 10:27:09.812] [config ] [debug] Validating configuration of NRF
+[2026-12-29 10:27:09.812] [config ] [debug] Validating configuration of UDM
+[2026-12-29 10:27:09.812] [config ] [debug] Validating configuration of AUSF
+[2026-12-29 10:27:09.812] [config ] [debug] Validating configuration of SMF
+[2026-12-29 10:27:09.812] [config ] [debug] Validating configuration of AMF
+[2026-12-29 10:27:09.813] [config ] [debug] Validating configuration of database
+[2026-12-29 10:27:09.813] [config] [info] ==== OAI-CN5G AMF vBranch: HEAD Abrev. Hash: c6e7487 Date: Mon Dec 7 02:07:25 2026 +0100 ====
+[2026-12-29 10:27:09.813] [config] [info] ======================    AMF   =====================
+[2026-12-29 10:27:09.813] [config] [info] Configuration AMF:
+[2026-12-29 10:27:09.813] [config] [info] - Instance ................: 1
+[2026-12-29 10:27:09.813] [config] [info] - PID dir .................: /var/run
+[2026-12-29 10:27:09.813] [config] [info] - AMF NAME.................: OAI-AMF
+[2026-12-29 10:27:09.813] [config] [info] - Roaming admission........: Yes
+[2026-12-29 10:27:09.813] [config] [info]     Home PLMN partner......: 999/20
+[2026-12-29 10:27:09.813] [config] [info] - GUAMI (MCC, MNC, Region ID, AMF Set ID, AMF pointer): 
+[2026-12-29 10:27:09.813] [config] [info]     (999, 70, 1, 1, 1)
+[2026-12-29 10:27:09.813] [config] [info] - Served Guami List:
+[2026-12-29 10:27:09.813] [config] [info]     (999, 70, 1 , 1, 1)
+[2026-12-29 10:27:09.813] [config] [info] - Relative Capacity .......: 30
+[2026-12-29 10:27:09.813] [config] [info] - PLMN Support: 
+[2026-12-29 10:27:09.813] [config] [info]     MCC, MNC ..............: 999, 70
+[2026-12-29 10:27:09.813] [config] [info]     TAC ...................: 1
+[2026-12-29 10:27:09.813] [config] [info]     Slice Support .........:
+[2026-12-29 10:27:09.813] [config] [info]         SST ...............: 1
+[2026-12-29 10:27:09.813] [config] [info] - Default DNN..............: default
+[2026-12-29 10:27:09.813] [config] [info] - Emergency Support .......: No
+[2026-12-29 10:27:09.813] [config] [info] - N2 Networking:
+[2026-12-29 10:27:09.813] [config] [info]     Iface .................: eth0
+[2026-12-29 10:27:09.813] [config] [info]     IP Addr ...............: 192.168.73.137
+[2026-12-29 10:27:09.813] [config] [info]     Port ..................: 38412
+[2026-12-29 10:27:09.813] [config] [info] - SBI Networking:
+[2026-12-29 10:27:09.813] [config] [info]     Iface .................: eth0
+[2026-12-29 10:27:09.813] [config] [info]     IP Addr ...............: 192.168.73.137
+[2026-12-29 10:27:09.813] [config] [info]     Port ..................: 8080
+[2026-12-29 10:27:09.813] [config] [info]     API version............: v1
+[2026-12-29 10:27:09.813] [config] [info] - Default NRF:
+[2026-12-29 10:27:09.813] [config] [info]     URI root ..............: http://nrf.5gc.mnc70.mcc999.3gppnetwork.org:8080
+[2026-12-29 10:27:09.813] [config] [info]     API version ...........: v1
+[2026-12-29 10:27:09.813] [config] [info] - Default AUSF:
+[2026-12-29 10:27:09.813] [config] [info]     URI root ..............: http://ausf.5gc.mnc70.mcc999.3gppnetwork.org:8080
+[2026-12-29 10:27:09.813] [config] [info]     API version ...........: v1
+[2026-12-29 10:27:09.813] [config] [info] - Default UDM:
+[2026-12-29 10:27:09.813] [config] [info]     URI root ..............: http://udm.5gc.mnc70.mcc999.3gppnetwork.org:8080
+[2026-12-29 10:27:09.813] [config] [info]     API version ...........: v1
+[2026-12-29 10:27:09.813] [config] [info] - Supported Features:
+[2026-12-29 10:27:09.813] [config] [info]     Enable Simple Scenario.: No
+[2026-12-29 10:27:09.813] [config] [info]     Enable Advanced Features: No
+[2026-12-29 10:27:09.813] [config] [info]     NF Registration .......: Yes
+[2026-12-29 10:27:09.813] [config] [info]     External NSSF .........: No
+[2026-12-29 10:27:09.813] [config] [info]     External LMF ..........: No
+[2026-12-29 10:27:09.813] [config] [info]     HTTP version...........: 2
+[2026-12-29 10:27:09.813] [config] [info] - Log Level ...............: debug
+[2026-12-29 10:27:09.813] [config] [info] - Supported NAS Algorithm: 
+[2026-12-29 10:27:09.813] [config] [info]     Ordered Integrity Algorithm: 5G_IA2 5G_IA1 
+[2026-12-29 10:27:09.813] [config] [info]     Ordered Ciphering Algorithm: 5G_EA0 5G_EA2 5G_EA1 
+[2026-12-29 10:27:09.813] [itti] [start] Starting...
+[2026-12-29 10:27:09.813] [itti] [start] Started
+[2026-12-29 10:27:09.813] [amf_sbi] [info] HTTP Client successfully initiated on interface eth0 with timeout 3000 ms, HTTP version 2
+[2026-12-29 10:27:09.813] [amf_app] [start] Creating AMF application functionality layer
+[2026-12-29 10:27:09.813] [itti] [info] Starting timer_manager_task
+[2026-12-29 10:27:09.813] [itti] [warning] Could not set schedparam to ITTI task 0, err=1
+[2026-12-29 10:27:09.815] [amf_n1] [start] AMF N1 started
+[2026-12-29 10:27:09.815] [sctp] [debug] Creating socket!
+[2026-12-29 10:27:09.815] [sctp] [debug] Getaddrinfo on 192.168.73.137 was OK
+[2026-12-29 10:27:09.815] [sctp] [info] Created socket (3)
+[2026-12-29 10:27:09.815] [ngap] [info] Set N2 AMF IPv4 Addr 192.168.73.137, port 38412
+[2026-12-29 10:27:09.815] [sctp] [info] Create pthread to receive SCTP message
+[2026-12-29 10:27:09.815] [sctp] [info] SCTP client descriptors are limited to values below 896, reserving 128 descriptors for other AMF services
+[2026-12-29 10:27:09.816] [amf_n2] [start] amf_n2 started
+[2026-12-29 10:27:09.817] [amf_sbi] [start] amf_sbi started
+[2026-12-29 10:27:09.817] [amf_app] [debug] NF instance info
+[2026-12-29 10:27:09.817] [amf_app] [debug] 	Instance ID: 8ed13601-0477-4369-8f0d-b3d6c944b610
+[2026-12-29 10:27:09.817] [amf_app] [debug] 	Instance name: OAI-AMF
+[2026-12-29 10:27:09.817] [amf_app] [debug] 	Instance type: AMF
+[2026-12-29 10:27:09.817] [amf_app] [debug] 	Status: REGISTERED
+[2026-12-29 10:27:09.817] [amf_app] [debug] 	HeartBeat timer: 50
+[2026-12-29 10:27:09.817] [amf_app] [debug] 	Priority: 1
+[2026-12-29 10:27:09.817] [amf_app] [debug] 	Capacity: 100
+[2026-12-29 10:27:09.817] [amf_app] [debug] 	SNSSAI:
+[2026-12-29 10:27:09.817] [amf_app] [debug] 		 SST, SD: 1, FFFFFF
+[2026-12-29 10:27:09.817] [amf_app] [debug] 	IPv4 Addr:
+[2026-12-29 10:27:09.817] [amf_app] [debug] 		 192.168.73.137
+[2026-12-29 10:27:09.817] [amf_app] [debug] 	NF Service
+[2026-12-29 10:27:09.817] [amf_app] [debug] 		Service Instance ID: 8ed13601-0477-4369-8f0d-b3d6c944b610, Service name: namf-comm, Version (apiVersionInUri: v1, apiFullVersion: 1.0.0 ), Scheme: http, Service status: REGISTERED,  IpEndPoints: Ipv4 Address: 192.168.73.137, TransportProtocol: TCP, Port: 8080
+[2026-12-29 10:27:09.817] [amf_app] [debug] 		Service Instance ID: namf-evts, Service name: namf-evts, Version (apiVersionInUri: v1, apiFullVersion: 1.0.0 ), Scheme: http, Service status: REGISTERED,  IpEndPoints: Ipv4 Address: 192.168.73.137, TransportProtocol: TCP, Port: 8080
+[2026-12-29 10:27:09.817] [amf_app] [debug] 	NF Service List
+[2026-12-29 10:27:09.817] [amf_app] [debug] 		8ed13601-0477-4369-8f0d-b3d6c944b610
+[2026-12-29 10:27:09.817] [amf_app] [debug] 			Service Instance ID: 8ed13601-0477-4369-8f0d-b3d6c944b610, Service name: namf-comm, Version (apiVersionInUri: v1, apiFullVersion: 1.0.0 ), Scheme: http, Service status: REGISTERED,  IpEndPoints: Ipv4 Address: 192.168.73.137, TransportProtocol: TCP, Port: 8080
+[2026-12-29 10:27:09.817] [amf_app] [debug] 	AMF Info
+[2026-12-29 10:27:09.817] [amf_app] [debug] 		AMF Set ID: 001, AMF Region ID: 01
+[2026-12-29 10:27:09.817] [amf_app] [debug] 		AMF GUAMI List, AMF_ID: 010041
+[2026-12-29 10:27:09.817] [amf_app] [debug] 		AMF GUAMI List, PLMN (MCC: 999, MNC: 70)
+[2026-12-29 10:27:09.817] [amf_app] [start] Started timer (1)
+[2026-12-29 10:27:09.817] [amf_app] [debug] Send ITTI msg to SBI task to trigger the registration request towards all appropriate NRFs
+[2026-12-29 10:27:09.818] [amf_app] [debug] Initiating AMF server endpoints
+[2026-12-29 10:27:09.818] [amf_sbi] [info] Receive Register NF Instance Request, handling ...
+[2026-12-29 10:27:09.818] [amf_sbi] [debug] Send NF Instance Registration to NRF
+[2026-12-29 10:27:09.818] [amf_app] [debug] AMF profile to json:
+ {"amfInfo":{"amfRegionId":"01","amfSetId":"001","guamiList":[{"amfId":"010041","plmnId":{"mcc":"999","mnc":"70"}}]},"capacity":100,"custom_info":null,"heartBeatTimer":50,"ipv4Addresses":["192.168.73.137"],"nfInstanceId":"8ed13601-0477-4369-8f0d-b3d6c944b610","nfInstanceName":"OAI-AMF","nfServiceList":{"8ed13601-0477-4369-8f0d-b3d6c944b610":{"ipEndPoints":[{"ipv4Address":"192.168.73.137","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"8ed13601-0477-4369-8f0d-b3d6c944b610","serviceName":"namf-comm","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}},"nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.73.137","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"8ed13601-0477-4369-8f0d-b3d6c944b610","serviceName":"namf-comm","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.137","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"namf-evts","serviceName":"namf-evts","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"AMF","priority":1,"sNssais":[{"sd":"FFFFFF","sst":1}]}
+[2026-12-29 10:27:09.818] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc70.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/8ed13601-0477-4369-8f0d-b3d6c944b610
+[2026-12-29 10:27:09.818] [amf_sbi] [info] HTTP message Body: {"amfInfo":{"amfRegionId":"01","amfSetId":"001","guamiList":[{"amfId":"010041","plmnId":{"mcc":"999","mnc":"70"}}]},"capacity":100,"custom_info":null,"heartBeatTimer":50,"ipv4Addresses":["192.168.73.137"],"nfInstanceId":"8ed13601-0477-4369-8f0d-b3d6c944b610","nfInstanceName":"OAI-AMF","nfServiceList":{"8ed13601-0477-4369-8f0d-b3d6c944b610":{"ipEndPoints":[{"ipv4Address":"192.168.73.137","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"8ed13601-0477-4369-8f0d-b3d6c944b610","serviceName":"namf-comm","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}},"nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.73.137","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"8ed13601-0477-4369-8f0d-b3d6c944b610","serviceName":"namf-comm","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.137","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"namf-evts","serviceName":"namf-evts","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"AMF","priority":1,"sNssais":[{"sd":"FFFFFF","sst":1}]}
+[2026-12-29 10:27:09.818] [amf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:09.819] [amf_server] [info] HTTP2 server being started
+[2026-12-29 10:27:09.820] [amf_sbi] [info] Get response with HTTP code (201)
+[2026-12-29 10:27:09.820] [amf_sbi] [debug] NFRegistration, got successful response from NRF
+[2026-12-29 10:27:09.820] [amf_sbi] [debug] Registered AMF profile (from NRF)
+[2026-12-29 10:27:09.820] [amf_app] [debug] NF instance info
+[2026-12-29 10:27:09.820] [amf_app] [debug] 	Instance ID: 8ed13601-0477-4369-8f0d-b3d6c944b610
+[2026-12-29 10:27:09.820] [amf_app] [debug] 	Instance name: OAI-AMF
+[2026-12-29 10:27:09.820] [amf_app] [debug] 	Instance type: AMF
+[2026-12-29 10:27:09.820] [amf_app] [debug] 	Status: REGISTERED
+[2026-12-29 10:27:09.820] [amf_app] [debug] 	HeartBeat timer: 10
+[2026-12-29 10:27:09.820] [amf_app] [debug] 	Priority: 1
+[2026-12-29 10:27:09.820] [amf_app] [debug] 	Capacity: 100
+[2026-12-29 10:27:09.820] [amf_app] [debug] 	SNSSAI:
+[2026-12-29 10:27:09.820] [amf_app] [debug] 		 SST, SD: 1, FFFFFF
+[2026-12-29 10:27:09.820] [amf_app] [debug] 	IPv4 Addr:
+[2026-12-29 10:27:09.820] [amf_app] [debug] 		 192.168.73.137
+[2026-12-29 10:27:09.820] [amf_app] [debug] 	AMF Info
+[2026-12-29 10:27:09.820] [amf_app] [debug] 		AMF Set ID: 001, AMF Region ID: 01
+[2026-12-29 10:27:09.820] [amf_app] [debug] 		AMF GUAMI List, AMF_ID: 010041
+[2026-12-29 10:27:09.820] [amf_app] [debug] 		AMF GUAMI List, PLMN (MCC: 999, MNC: 70)
+[2026-12-29 10:27:09.820] [amf_app] [debug] Delete AMF Profile instance...
+[2026-12-29 10:27:09.820] [amf_app] [debug] Received SBI_REGISTER_NF_INSTANCE_RESPONSE
+[2026-12-29 10:27:09.820] [amf_app] [debug] Handle NF Instance Registration response
+[2026-12-29 10:27:09.820] [amf_app] [debug] AMF has successfully registered to NRF.
+[2026-12-29 10:27:09.820] [amf_app] [debug] Set value of NRF Heartbeat timer to 10
+[2026-12-29 10:27:09.820] [amf_app] [debug] Delete AMF Profile instance...
+[2026-12-29 10:27:19.820] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+[2026-12-29 10:27:19.820] [amf_sbi] [debug] Send NF Update to NRF
+[2026-12-29 10:27:19.820] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc70.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/8ed13601-0477-4369-8f0d-b3d6c944b610
+[2026-12-29 10:27:19.820] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+[2026-12-29 10:27:19.820] [amf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:19.872] [amf_sbi] [info] Get response with HTTP code (204)
+[2026-12-29 10:27:19.872] [amf_sbi] [info] Could not get JSON content from the response
+[2026-12-29 10:27:19.872] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+[2026-12-29 10:27:19.872] [amf_app] [debug] Handle NF Update response
+[2026-12-29 10:27:19.872] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+[2026-12-29 10:27:29.818] [amf_app] [info] 
+   |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+   |----------------------------------------------------------------------gNBs' Information---------------------------------------------------------------------|
+   |  Index |               Status               |              Global Id             |              gNB Name              |                PLMN                |
+   |    -   |                  -                 |                  -                 |                  -                 |                  -                 |
+   |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+   |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+   |---------------------------------------------------------------------UEs' Information----------------------------------------------------------------------|
+   |  Index |     5GMM State     |                IMSI/SUPI               |        GUTI        |   RAN UE NGAP ID   |   AMF UE NGAP ID   |        PLMN        |       Cell Id      |
+   |    -   |          -         |                    -                   |          -         |          -         |          -         |          -         |          -         |
+   |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+[2026-12-29 10:27:29.872] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+[2026-12-29 10:27:29.872] [amf_sbi] [debug] Send NF Update to NRF
+[2026-12-29 10:27:29.872] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc70.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/8ed13601-0477-4369-8f0d-b3d6c944b610
+[2026-12-29 10:27:29.872] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+[2026-12-29 10:27:29.872] [amf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:29.873] [amf_sbi] [info] Get response with HTTP code (204)
+[2026-12-29 10:27:29.873] [amf_sbi] [info] Could not get JSON content from the response
+[2026-12-29 10:27:29.873] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+[2026-12-29 10:27:29.873] [amf_app] [debug] Handle NF Update response
+[2026-12-29 10:27:29.873] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+[2026-12-29 10:27:39.873] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+[2026-12-29 10:27:39.873] [amf_sbi] [debug] Send NF Update to NRF
+[2026-12-29 10:27:39.873] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc70.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/8ed13601-0477-4369-8f0d-b3d6c944b610
+[2026-12-29 10:27:39.873] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+[2026-12-29 10:27:39.873] [amf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:39.875] [amf_sbi] [info] Get response with HTTP code (204)
+[2026-12-29 10:27:39.875] [amf_sbi] [info] Could not get JSON content from the response
+[2026-12-29 10:27:39.875] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+[2026-12-29 10:27:39.875] [amf_app] [debug] Handle NF Update response
+[2026-12-29 10:27:39.875] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+[2026-12-29 10:27:49.818] [amf_app] [info] 
+   |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+   |----------------------------------------------------------------------gNBs' Information---------------------------------------------------------------------|
+   |  Index |               Status               |              Global Id             |              gNB Name              |                PLMN                |
+   |    -   |                  -                 |                  -                 |                  -                 |                  -                 |
+   |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+   |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+   |---------------------------------------------------------------------UEs' Information----------------------------------------------------------------------|
+   |  Index |     5GMM State     |                IMSI/SUPI               |        GUTI        |   RAN UE NGAP ID   |   AMF UE NGAP ID   |        PLMN        |       Cell Id      |
+   |    -   |          -         |                    -                   |          -         |          -         |          -         |          -         |          -         |
+   |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+[2026-12-29 10:27:49.875] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+[2026-12-29 10:27:49.875] [amf_sbi] [debug] Send NF Update to NRF
+[2026-12-29 10:27:49.875] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc70.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/8ed13601-0477-4369-8f0d-b3d6c944b610
+[2026-12-29 10:27:49.875] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+[2026-12-29 10:27:49.875] [amf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:49.876] [amf_sbi] [info] Get response with HTTP code (204)
+[2026-12-29 10:27:49.876] [amf_sbi] [info] Could not get JSON content from the response
+[2026-12-29 10:27:49.876] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+[2026-12-29 10:27:49.876] [amf_app] [debug] Handle NF Update response
+[2026-12-29 10:27:49.876] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+[2026-12-29 10:27:59.876] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+[2026-12-29 10:27:59.876] [amf_sbi] [debug] Send NF Update to NRF
+[2026-12-29 10:27:59.876] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc70.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/8ed13601-0477-4369-8f0d-b3d6c944b610
+[2026-12-29 10:27:59.876] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+[2026-12-29 10:27:59.876] [amf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:59.878] [amf_sbi] [info] Get response with HTTP code (204)
+[2026-12-29 10:27:59.878] [amf_sbi] [info] Could not get JSON content from the response
+[2026-12-29 10:27:59.878] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+[2026-12-29 10:27:59.878] [amf_app] [debug] Handle NF Update response
+[2026-12-29 10:27:59.878] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+[2026-12-29 10:28:09.821] [amf_app] [info] 
+   |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+   |----------------------------------------------------------------------gNBs' Information---------------------------------------------------------------------|
+   |  Index |               Status               |              Global Id             |              gNB Name              |                PLMN                |
+   |    -   |                  -                 |                  -                 |                  -                 |                  -                 |
+   |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+   |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+   |---------------------------------------------------------------------UEs' Information----------------------------------------------------------------------|
+   |  Index |     5GMM State     |                IMSI/SUPI               |        GUTI        |   RAN UE NGAP ID   |   AMF UE NGAP ID   |        PLMN        |       Cell Id      |
+   |    -   |          -         |                    -                   |          -         |          -         |          -         |          -         |          -         |
+   |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+[2026-12-29 10:28:09.878] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+[2026-12-29 10:28:09.878] [amf_sbi] [debug] Send NF Update to NRF
+[2026-12-29 10:28:09.878] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc70.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/8ed13601-0477-4369-8f0d-b3d6c944b610
+[2026-12-29 10:28:09.878] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+[2026-12-29 10:28:09.878] [amf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:28:09.880] [amf_sbi] [info] Get response with HTTP code (204)
+[2026-12-29 10:28:09.880] [amf_sbi] [info] Could not get JSON content from the response
+[2026-12-29 10:28:09.880] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+[2026-12-29 10:28:09.880] [amf_app] [debug] Handle NF Update response
+[2026-12-29 10:28:09.880] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+[2026-12-29 10:28:19.880] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+[2026-12-29 10:28:19.880] [amf_sbi] [debug] Send NF Update to NRF
+[2026-12-29 10:28:19.880] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc70.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/8ed13601-0477-4369-8f0d-b3d6c944b610
+[2026-12-29 10:28:19.880] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+[2026-12-29 10:28:19.880] [amf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:28:19.881] [amf_sbi] [info] Get response with HTTP code (204)
+[2026-12-29 10:28:19.881] [amf_sbi] [info] Could not get JSON content from the response
+[2026-12-29 10:28:19.881] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+[2026-12-29 10:28:19.881] [amf_app] [debug] Handle NF Update response
+[2026-12-29 10:28:19.881] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+[2026-12-29 10:28:29.822] [amf_app] [info] 
+   |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+   |----------------------------------------------------------------------gNBs' Information---------------------------------------------------------------------|
+   |  Index |               Status               |              Global Id             |              gNB Name              |                PLMN                |
+   |    -   |                  -                 |                  -                 |                  -                 |                  -                 |
+   |------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+   |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+   |---------------------------------------------------------------------UEs' Information----------------------------------------------------------------------|
+   |  Index |     5GMM State     |                IMSI/SUPI               |        GUTI        |   RAN UE NGAP ID   |   AMF UE NGAP ID   |        PLMN        |       Cell Id      |
+   |    -   |          -         |                    -                   |          -         |          -         |          -         |          -         |          -         |
+   |-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+[2026-12-29 10:28:29.882] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+[2026-12-29 10:28:29.882] [amf_sbi] [debug] Send NF Update to NRF
+[2026-12-29 10:28:29.882] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc70.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/8ed13601-0477-4369-8f0d-b3d6c944b610
+[2026-12-29 10:28:29.882] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+[2026-12-29 10:28:29.882] [amf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:28:29.883] [amf_sbi] [info] Get response with HTTP code (204)
+[2026-12-29 10:28:29.883] [amf_sbi] [info] Could not get JSON content from the response
+[2026-12-29 10:28:29.883] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+[2026-12-29 10:28:29.883] [amf_app] [debug] Handle NF Update response
+[2026-12-29 10:28:29.883] [amf_app] [debug] Set a timer to the next Heart-beat (10)
+[2026-12-29 10:28:39.884] [amf_sbi] [info] Receive Update NF Instance Request, handling ...
+[2026-12-29 10:28:39.884] [amf_sbi] [debug] Send NF Update to NRF
+[2026-12-29 10:28:39.884] [amf_sbi] [info] Send HTTP message to http://nrf.5gc.mnc70.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/8ed13601-0477-4369-8f0d-b3d6c944b610
+[2026-12-29 10:28:39.884] [amf_sbi] [info] HTTP message Body: [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+[2026-12-29 10:28:39.884] [amf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:28:39.885] [amf_sbi] [info] Get response with HTTP code (204)
+[2026-12-29 10:28:39.885] [amf_sbi] [info] Could not get JSON content from the response
+[2026-12-29 10:28:39.885] [amf_app] [debug] Received SBI_UPDATE_NF_INSTANCE_RESPONSE
+[2026-12-29 10:28:39.885] [amf_app] [debug] Handle NF Update response
+[2026-12-29 10:28:39.885] [amf_app] [debug] Set a timer to the next Heart-beat (10)

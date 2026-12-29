@@ -1,0 +1,207 @@
+[+] Detecting network interfaces...
+[+] Target NBI Interface: eth0
+[+] Target SBI Interface: eth1
+[+] Configuration updated successfully: /openair-sepp/etc/config.runtime.yaml
+[2026-12-29 10:27:08.672] [sepp_app] [debug] Reading SEPP configuration from file: /openair-sepp/etc/config.runtime.yaml
+[2026-12-29 10:27:08.676] [config ] [debug] Unknown NF amf in configuration. Ignored
+[2026-12-29 10:27:08.676] [config ] [debug] Unknown NF smf in configuration. Ignored
+[2026-12-29 10:27:08.676] [config ] [debug] Unknown NF upf in configuration. Ignored
+[2026-12-29 10:27:08.676] [config ] [debug] Unknown NF udm in configuration. Ignored
+[2026-12-29 10:27:08.676] [config ] [debug] Unknown NF udr in configuration. Ignored
+[2026-12-29 10:27:08.676] [config ] [debug] Unknown NF ausf in configuration. Ignored
+[2026-12-29 10:27:08.679] [config ] [info] Reading NF configuration from /openair-sepp/etc/config.runtime.yaml
+[2026-12-29 10:27:08.682] [config ] [debug] Unknown NF amf in configuration. Ignored
+[2026-12-29 10:27:08.682] [config ] [debug] Unknown NF smf in configuration. Ignored
+[2026-12-29 10:27:08.682] [config ] [debug] Unknown NF upf in configuration. Ignored
+[2026-12-29 10:27:08.682] [config ] [debug] Unknown NF udm in configuration. Ignored
+[2026-12-29 10:27:08.682] [config ] [debug] Unknown NF udr in configuration. Ignored
+[2026-12-29 10:27:08.682] [config ] [debug] Unknown NF ausf in configuration. Ignored
+[2026-12-29 10:27:08.682] [config ] [debug] Validating configuration of log_level
+[2026-12-29 10:27:08.682] [config ] [debug] Validating configuration of register_nf
+[2026-12-29 10:27:08.682] [config ] [debug] Validating configuration of http_version
+[2026-12-29 10:27:08.682] [config ] [debug] Validating configuration of http_request_timeout
+[2026-12-29 10:27:08.682] [config ] [debug] Validating configuration of nrf
+[2026-12-29 10:27:08.682] [config ] [debug] Validating configuration of sepp
+[2026-12-29 10:27:08.683] [config ] [debug] Validating configuration of database
+[2026-12-29 10:27:08.683] [config ] [debug] Validating configuration of enable_roaming
+[2026-12-29 10:27:08.683] [config ] [info] ==== OPENAIRINTERFACE sepp vBranch: HEAD Abrev. Hash: be68cad Date: Mon Dec 7 03:36:03 2026 +0100 ====
+[2026-12-29 10:27:08.683] [config ] [info] Basic Configuration:
+[2026-12-29 10:27:08.683] [config ] [info]   - log_level..................................: debug
+[2026-12-29 10:27:08.683] [config ] [info]   - register_nf................................: Yes
+[2026-12-29 10:27:08.683] [config ] [info]   - http_version...............................: 2
+[2026-12-29 10:27:08.683] [config ] [info]   TLS:
+[2026-12-29 10:27:08.683] [config ] [info]     - Enable TLS.................................: No
+[2026-12-29 10:27:08.683] [config ] [info]   - HTTP Request Timeout.......................: 3000 (ms)
+[2026-12-29 10:27:08.683] [config ] [info]   Roaming:
+[2026-12-29 10:27:08.683] [config ] [info]     - Enable Roaming.............................: Yes
+[2026-12-29 10:27:08.683] [config ] [info]     - Roaming Partners:
+[2026-12-29 10:27:08.683] [config ] [info]       MCC: 999, MNC: 70
+[2026-12-29 10:27:08.683] [config ] [info]   sepp:
+[2026-12-29 10:27:08.683] [config ] [info]     - host.....................................: sepp.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:08.683] [config ] [info]     - SBI
+[2026-12-29 10:27:08.683] [config ] [info]       + URL....................................: sepp.5gc.mnc20.mcc999.3gppnetwork.org:8080
+[2026-12-29 10:27:08.683] [config ] [info]       + API Version............................: v1
+[2026-12-29 10:27:08.683] [config ] [info]       + IPv4 Address ..........................: 192.168.71.132
+[2026-12-29 10:27:08.683] [config ] [info]     - NBI
+[2026-12-29 10:27:08.683] [config ] [info]       + URL....................................: sepp.5gc.mnc20.mcc999.3gppnetwork.org:8080
+[2026-12-29 10:27:08.683] [config ] [info]       + API Version............................: v1
+[2026-12-29 10:27:08.683] [config ] [info]       + IPv4 Address ..........................: 192.168.72.111
+[2026-12-29 10:27:08.683] [config ] [info] Peer NF Configuration:
+[2026-12-29 10:27:08.683] [config ] [info]   nrf:
+[2026-12-29 10:27:08.683] [config ] [info]     - host.....................................: nrf.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:08.683] [config ] [info]     - SBI
+[2026-12-29 10:27:08.683] [config ] [info]       + URL....................................: nrf.5gc.mnc20.mcc999.3gppnetwork.org:8080
+[2026-12-29 10:27:08.683] [config ] [info]       + API Version............................: v1
+[2026-12-29 10:27:08.683] [config ] [info]       + IPv4 Address ..........................: 192.168.72.111
+[2026-12-29 10:27:08.683] [sepp_client] [info] HTTP Client successfully initiated on interface eth1 with timeout 1000 ms, HTTP version 2
+[2026-12-29 10:27:08.683] [sepp_client] [info] HTTP Client successfully initiated on interface eth0 with timeout 1000 ms, HTTP version 2
+[2026-12-29 10:27:08.683] [sepp_app] [start] Starting SEPP Application...
+[2026-12-29 10:27:08.683] [sepp_app] [debug] - NF instance info
+[2026-12-29 10:27:08.683] [sepp_app] [debug]     Instance ID: 28e91d2c-2d86-49fe-b297-1b1f6b8538ad
+[2026-12-29 10:27:08.683] [sepp_app] [debug]     Instance name: OAI-SEPP
+[2026-12-29 10:27:08.683] [sepp_app] [debug]     Instance type: SEPP
+[2026-12-29 10:27:08.683] [sepp_app] [debug]     Instance fqdn: sepp.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:08.683] [sepp_app] [debug]     Status: REGISTERED
+[2026-12-29 10:27:08.683] [sepp_app] [debug]     HeartBeat timer: 50
+[2026-12-29 10:27:08.683] [sepp_app] [debug]     Priority: 1
+[2026-12-29 10:27:08.683] [sepp_app] [debug]     Capacity: 100
+[2026-12-29 10:27:08.683] [sepp_app] [debug]     IPv4 Addr:
+[2026-12-29 10:27:08.683] [sepp_app] [debug]         192.168.71.132
+[2026-12-29 10:27:08.683] [sepp_app] [debug] 	SEPP Info
+[2026-12-29 10:27:08.683] [sepp_app] [debug] 		 SeppPrefix: oai-sepp-prefix
+[2026-12-29 10:27:08.683] [sepp_app] [debug] 		 SeppPorts:
+[2026-12-29 10:27:08.683] [sepp_app] [debug] 			 Interface: http - Port: 8080
+[2026-12-29 10:27:08.683] [sepp_app] [debug] 		 SeppPorts:
+[2026-12-29 10:27:08.683] [sepp_app] [debug] sepp profile to json:
+ {"capacity":100,"custom_info":null,"fqdn":"sepp.5gc.mnc20.mcc999.3gppnetwork.org","heartBeatTimer":50,"ipv4Addresses":["192.168.71.132"],"nfInstanceId":"28e91d2c-2d86-49fe-b297-1b1f6b8538ad","nfInstanceName":"OAI-SEPP","nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.71.132","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nsepp-telescopic","serviceName":"nsepp-telescopic","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"SEPP","priority":1,"sNssais":[],"seppInfo":{"n32Purposes":["ROAMING"],"remotePlmnList":[{"mcc":"999","mnc":"70"}],"seppPorts":{"http":8080},"seppPrefix":"oai-sepp-prefix"}}
+[2026-12-29 10:27:08.683] [sepp_sbi] [info] Sending NF registration request to NRF: http://nrf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/28e91d2c-2d86-49fe-b297-1b1f6b8538ad
+[2026-12-29 10:27:08.683] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:08.685] [sepp_sbi] [debug] NF registration successful
+[2026-12-29 10:27:08.685] [sepp_app] [info] NRF Task Created
+[2026-12-29 10:27:08.685] [sepp_app] [info] SEPP is configured as C-SEPP
+[2026-12-29 10:27:09.185] [sepp_app] [info] Creating N32-c capability exchange request via model
+[2026-12-29 10:27:09.185] [sepp_app] [info] Initiating N32-c capability exchange with peer SEPP: http://sepp.5gc.mnc70.mcc999.3gppnetwork.org:8080/n32c-handshake/v1/exchange-capability
+[2026-12-29 10:27:09.235] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:09.236] [sepp_app] [info] Received HTTP response with status code: 200
+[2026-12-29 10:27:09.236] [sepp_app] [info] Processing N32-c capability exchange response
+[2026-12-29 10:27:09.236] [sepp_app] [info] Capability exchange response from peer SEPP: sepp.5gc.mnc70.mcc999.3gppnetwork.org
+[2026-12-29 10:27:09.236] [sepp_app] [info] Peer SEPP confirmed 3GppSbiTargetApiRootSupported: true
+[2026-12-29 10:27:09.236] [sepp_app] [info] Selected Security Capability: PRINS
+[2026-12-29 10:27:09.236] [sepp_app] [info] N32-c capability exchange succeeded with http://sepp.5gc.mnc70.mcc999.3gppnetwork.org:8080/n32c-handshake/v1/exchange-capability
+[2026-12-29 10:27:09.236] [sepp_app] [info] Security capability is PRINS. Performing Parameter Exchange...
+[2026-12-29 10:27:09.236] [sepp_app] [info] Creating SecParamExchReqData via OpenAPI model
+[2026-12-29 10:27:09.236] [sepp_app] [info] Initiating N32-c parameter exchange with http://sepp.5gc.mnc70.mcc999.3gppnetwork.org:8080/n32c-handshake/v1/exchange-params
+[2026-12-29 10:27:09.236] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:09.237] [sepp_app] [info] Parameter exchange status code: 200
+[2026-12-29 10:27:09.237] [sepp_app] [info] Processing N32-c parameter exchange response using model
+[2026-12-29 10:27:09.237] [sepp_app] [info] Context ID established: e071bad5-1b11-498b-84df-173e0d621088
+[2026-12-29 10:27:09.237] [sepp_app] [info] Negotiated JWE cipher: A128GCM
+[2026-12-29 10:27:09.237] [sepp_app] [info] Negotiated JWS cipher: ES256
+[2026-12-29 10:27:09.237] [sepp_app] [info] N32-c Parameter Exchange successfully established
+[2026-12-29 10:27:09.237] [sepp_sbi] [info] +++++++ SBI HTTP2 TLS server being started +++++++
+[2026-12-29 10:27:09.237] [sepp_nbi] [info] NBI TLS disabled (disable_tls: yes). Starting plain NBI HTTP2 server on 192.168.72.111:8080...
+[2026-12-29 10:27:18.689] [sepp_sbi] [info] Sending NF heartbeat request
+[2026-12-29 10:27:18.689] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:18.740] [sepp_sbi] [debug] NF heartbeat request successful
+[2026-12-29 10:27:27.491] [sepp_app] [info] Forwarding NF service request: authority=nrf.5gc.mnc70.mcc999.3gppnetwork.org:8080, path=/nnrf-disc/v1/nf-instances?target-nf-type=AUSF&requester-nf-type=AMF&service-names=nausf-auth&target-plmn-list=[{"mcc":"999","mnc":"70"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}], method=GET
+[2026-12-29 10:27:27.491] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:27.493] [sepp_app] [info] PRINS: Received HTTP response status: 200
+[2026-12-29 10:27:27.493] [sepp_app] [debug] PRINS: Decrypted JOSE response: {"nfInstances":[{"ausfInfo":{"groupId":"oai-ausf-testgroupid","routingIndicators":["0210","9876"],"supiRanges":[{"end":"","pattern":"209238210938","start":"q0930j0c80283ncjf"}]},"capacity":100,"fqdn":"ausf.5gc.mnc70.mcc999.3gppnetwork.org","heartBeatTimer":10,"ipv4Addresses":["192.168.73.133"],"json_data":null,"nfInstanceId":"5874de7e-70f4-4b98-85a2-b9b8d385d8c1","nfInstanceName":"OAI-AUSF","nfServices":[],"nfStatus":"REGISTERED","nfType":"AUSF","priority":1}],"searchId":"2","validityPeriod":100000}
+[2026-12-29 10:27:27.495] [sepp_app] [info] Forwarding NF service request: authority=ausf.5gc.mnc70.mcc999.3gppnetwork.org:8080, path=/nausf-auth/v1/ue-authentications, method=POST
+[2026-12-29 10:27:27.495] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:27.514] [sepp_app] [info] PRINS: Received HTTP response status: 200
+[2026-12-29 10:27:27.514] [sepp_app] [debug] PRINS: Decrypted JOSE response: {"5gAuthData":{"autn":"51ec0f15725f8000ea6bd6836e2e6cb0","hxresStar":"3fec1fbf7f20a5422ba598c867db8a02","rand":"4f6eba16cd1de99042b0583d2540b273"},"_links":{"5g-aka":{"href":"http://192.168.73.133:8080/nausf-auth/v1/ue-authentications/51ec0f15725f8000ea6bd6836e2e6cb0/5g-aka-confirmation"}},"authType":"5G_AKA"}
+[2026-12-29 10:27:27.571] [sepp_app] [info] Forwarding NF service request: authority=nrf.5gc.mnc70.mcc999.3gppnetwork.org:8080, path=/nnrf-disc/v1/nf-instances?target-nf-type=AUSF&requester-nf-type=AMF&service-names=nausf-auth&target-plmn-list=[{"mcc":"999","mnc":"70"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}], method=GET
+[2026-12-29 10:27:27.571] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:27.573] [sepp_app] [info] PRINS: Received HTTP response status: 200
+[2026-12-29 10:27:27.573] [sepp_app] [debug] PRINS: Decrypted JOSE response: {"nfInstances":[{"ausfInfo":{"groupId":"oai-ausf-testgroupid","routingIndicators":["0210","9876"],"supiRanges":[{"end":"","pattern":"209238210938","start":"q0930j0c80283ncjf"}]},"capacity":100,"fqdn":"ausf.5gc.mnc70.mcc999.3gppnetwork.org","heartBeatTimer":10,"ipv4Addresses":["192.168.73.133"],"json_data":null,"nfInstanceId":"5874de7e-70f4-4b98-85a2-b9b8d385d8c1","nfInstanceName":"OAI-AUSF","nfServices":[],"nfStatus":"REGISTERED","nfType":"AUSF","priority":1}],"searchId":"3","validityPeriod":100000}
+[2026-12-29 10:27:27.574] [sepp_app] [info] Forwarding NF service request: authority=ausf.5gc.mnc70.mcc999.3gppnetwork.org:8080, path=/nausf-auth/v1/ue-authentications, method=POST
+[2026-12-29 10:27:27.574] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:27.592] [sepp_app] [info] PRINS: Received HTTP response status: 200
+[2026-12-29 10:27:27.592] [sepp_app] [debug] PRINS: Decrypted JOSE response: {"5gAuthData":{"autn":"51ec0f1574fe80004ea86438cd8ca429","hxresStar":"3fec1fbf7f20a5422ba598c867db8a02","rand":"4f6eba16cd1de99042b0583d2540b273"},"_links":{"5g-aka":{"href":"http://192.168.73.133:8080/nausf-auth/v1/ue-authentications/51ec0f1574fe80004ea86438cd8ca429/5g-aka-confirmation"}},"authType":"5G_AKA"}
+[2026-12-29 10:27:27.650] [sepp_app] [info] Forwarding NF service request: authority=ausf.5gc.mnc70.mcc999.3gppnetwork.org:8080, path=/nausf-auth/v1/ue-authentications/51ec0f1574fe80004ea86438cd8ca429/5g-aka-confirmation, method=PUT
+[2026-12-29 10:27:27.650] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:27.662] [sepp_app] [info] PRINS: Received HTTP response status: 200
+[2026-12-29 10:27:27.662] [sepp_app] [debug] PRINS: Decrypted JOSE response: {"authResult":"AUTHENTICATION_SUCCESS","kseaf":"bfcf34fe1ec03b3721d53f1b8ecf5a9dd65342ba59ab571411a6abe34e623c5b","supi":"imsi-999700000190126"}
+[2026-12-29 10:27:27.736] [sepp_app] [info] Forwarding NF service request: authority=nrf.5gc.mnc70.mcc999.3gppnetwork.org:8080, path=/nnrf-disc/v1/nf-instances?target-nf-type=UDM&requester-nf-type=AMF&service-names=nudm-sdm&target-plmn-list=[{"mcc":"999","mnc":"70"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}], method=GET
+[2026-12-29 10:27:27.736] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:27.738] [sepp_app] [info] PRINS: Received HTTP response status: 200
+[2026-12-29 10:27:27.738] [sepp_app] [debug] PRINS: Decrypted JOSE response: {"nfInstances":[{"capacity":100,"fqdn":"udm.5gc.mnc70.mcc999.3gppnetwork.org","heartBeatTimer":10,"ipv4Addresses":["192.168.73.135"],"json_data":null,"nfInstanceId":"2e49d134-c3c3-4407-9eb4-a89842c40602","nfInstanceName":"OAI-UDM","nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-sdm-1","serviceName":"nudm-sdm","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-uecm-1","serviceName":"nudm-uecm","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-ueau-1","serviceName":"nudm-ueau","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-ee-1","serviceName":"nudm-ee","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"UDM","priority":1,"udmInfo":{"externalGroupIdentifiersRanges":[],"gpsiRanges":[],"groupId":"","internalGroupIdentifiersRanges":[],"routingIndicators":[],"supiRanges":[]}}],"searchId":"4","validityPeriod":100000}
+[2026-12-29 10:27:27.739] [sepp_app] [info] Forwarding NF service request: authority=udm.5gc.mnc70.mcc999.3gppnetwork.org:8080, path=/nudm-sdm/v1/imsi-999700000190126/nssai?plmn-id={"mcc":"999","mnc":"20"}, method=GET
+[2026-12-29 10:27:27.739] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:27.743] [sepp_app] [info] PRINS: Received HTTP response status: 200
+[2026-12-29 10:27:27.743] [sepp_app] [debug] PRINS: Decrypted JOSE response: {"defaultSingleNssais":[{"sd":"FFFFFF","sst":1}]}
+[2026-12-29 10:27:28.741] [sepp_sbi] [info] Sending NF heartbeat request
+[2026-12-29 10:27:28.741] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:28.742] [sepp_sbi] [debug] NF heartbeat request successful
+[2026-12-29 10:27:29.366] [sepp_app] [info] Forwarding NF service request: authority=nrf.5gc.mnc70.mcc999.3gppnetwork.org:8080, path=/nnrf-disc/v1/nf-instances?target-nf-type=UDM&requester-nf-type=AMF&service-names=nudm-sdm&target-plmn-list=[{"mcc":"999","mnc":"70"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}], method=GET
+[2026-12-29 10:27:29.366] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:29.369] [sepp_app] [info] PRINS: Received HTTP response status: 200
+[2026-12-29 10:27:29.369] [sepp_app] [debug] PRINS: Decrypted JOSE response: {"nfInstances":[{"capacity":100,"fqdn":"udm.5gc.mnc70.mcc999.3gppnetwork.org","heartBeatTimer":10,"ipv4Addresses":["192.168.73.135"],"json_data":null,"nfInstanceId":"2e49d134-c3c3-4407-9eb4-a89842c40602","nfInstanceName":"OAI-UDM","nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-sdm-1","serviceName":"nudm-sdm","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-uecm-1","serviceName":"nudm-uecm","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-ueau-1","serviceName":"nudm-ueau","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-ee-1","serviceName":"nudm-ee","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"UDM","priority":1,"udmInfo":{"externalGroupIdentifiersRanges":[],"gpsiRanges":[],"groupId":"","internalGroupIdentifiersRanges":[],"routingIndicators":[],"supiRanges":[]}}],"searchId":"5","validityPeriod":100000}
+[2026-12-29 10:27:29.370] [sepp_app] [info] Forwarding NF service request: authority=udm.5gc.mnc70.mcc999.3gppnetwork.org:8080, path=/nudm-sdm/v1/imsi-999700000190126/smf-select-data?plmn-id={"mcc":"999","mnc":"20"}, method=GET
+[2026-12-29 10:27:29.370] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:29.373] [sepp_app] [info] PRINS: Received HTTP response status: 200
+[2026-12-29 10:27:29.373] [sepp_app] [debug] PRINS: Decrypted JOSE response: {"subscribedSnssaiInfos":{"1":{"dnnInfos":[{"defaultDnnIndicator":true,"dnn":"oai-hr","lboRoamingAllowed":false},{"dnn":"oai-lbo","lboRoamingAllowed":true}]},"1-ffffff":{"dnnInfos":[{"defaultDnnIndicator":true,"dnn":"oai-hr","lboRoamingAllowed":false},{"dnn":"oai-lbo","lboRoamingAllowed":true}]}}}
+[2026-12-29 10:27:29.374] [sepp_app] [info] Forwarding NF service request: authority=nrf.5gc.mnc70.mcc999.3gppnetwork.org:8080, path=/nnrf-disc/v1/nf-instances?target-nf-type=SMF&requester-nf-type=AMF&service-names=nsmf-pdusession&target-plmn-list=[{"mcc":"999","mnc":"70"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}], method=GET
+[2026-12-29 10:27:29.374] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:29.376] [sepp_app] [info] PRINS: Received HTTP response status: 200
+[2026-12-29 10:27:29.376] [sepp_app] [debug] PRINS: Decrypted JOSE response: {"nfInstances":[{"capacity":100,"fqdn":"smf.5gc.mnc70.mcc999.3gppnetwork.org","heartBeatTimer":10,"ipv4Addresses":["192.168.73.138"],"json_data":null,"nfInstanceId":"d5af8c9f-3a9a-4d6f-8e83-053148994e6c","nfInstanceName":"OAI-SMF","nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.73.138","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"d5af8c9f-3a9a-4d6f-8e83-053148994e6c-nsmf-pdusession","serviceName":"nsmf-pdusession","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.138","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"d5af8c9f-3a9a-4d6f-8e83-053148994e6c-nsmf-event-exposure","serviceName":"nsmf-event-exposure","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"SMF","plmnList":[{"mcc":"999","mnc":"70"}],"priority":1,"sNssais":[{"sd":"ffffff","sst":1}],"smfInfo":{"sNssaiSmfInfoList":[{"dnnSmfInfoList":[{"dnn":"oai-hr"},{"dnn":"oai-lbo"}],"sNssai":{"sd":"ffffff","sst":1}}]}}],"searchId":"6","validityPeriod":100000}
+[2026-12-29 10:27:29.380] [sepp_app] [info] Forwarding NF service request: authority=smf.5gc.mnc70.mcc999.3gppnetwork.org:8080, path=/nsmf-pdusession/v1/pdu-sessions, method=POST
+[2026-12-29 10:27:29.380] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:29.386] [sepp_app] [info] PRINS: Received HTTP response status: 200
+[2026-12-29 10:27:29.386] [sepp_app] [debug] PRINS: Decrypted JOSE response: {"hSmfInstanceId":"d5af8c9f-3a9a-4d6f-8e83-053148994e6c","hcnTunnelInfo":{"gtpTeid":"00000001","ipv4Addr":"192.168.73.139"},"pduSessionId":5,"pduSessionType":"IPV4","qosFlowsSetupList":[{"qfi":1,"qosFlowProfile":{"5qi":9,"arp":{"preemptCap":"NOT_PREEMPT","preemptVuln":"NOT_PREEMPTABLE","priorityLevel":1}}}],"sNssai":{"sd":"ffffff","sst":1},"sessionAmbr":{"downlink":"400Mbps","uplink":"200Mbps"},"sscMode":"SSC_MODE_1","ueIpv4Address":"12.2.1.130"}
+[2026-12-29 10:27:38.743] [sepp_sbi] [info] Sending NF heartbeat request
+[2026-12-29 10:27:38.743] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:38.744] [sepp_sbi] [debug] NF heartbeat request successful
+[2026-12-29 10:27:40.877] [sepp_app] [info] Forwarding NF service request: authority=smf.5gc.mnc70.mcc999.3gppnetwork.org:8080, path=/nsmf-pdusession/v1/pdu-sessions/974241685/release, method=POST
+[2026-12-29 10:27:40.877] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:40.879] [sepp_app] [info] PRINS: Received HTTP response status: 200
+[2026-12-29 10:27:44.216] [sepp_app] [info] Forwarding NF service request: authority=nrf.5gc.mnc70.mcc999.3gppnetwork.org:8080, path=/nnrf-disc/v1/nf-instances?target-nf-type=UDM&requester-nf-type=AMF&service-names=nudm-sdm&target-plmn-list=[{"mcc":"999","mnc":"70"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}], method=GET
+[2026-12-29 10:27:44.216] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:44.218] [sepp_app] [info] PRINS: Received HTTP response status: 200
+[2026-12-29 10:27:44.218] [sepp_app] [debug] PRINS: Decrypted JOSE response: {"nfInstances":[{"capacity":100,"fqdn":"udm.5gc.mnc70.mcc999.3gppnetwork.org","heartBeatTimer":10,"ipv4Addresses":["192.168.73.135"],"json_data":null,"nfInstanceId":"2e49d134-c3c3-4407-9eb4-a89842c40602","nfInstanceName":"OAI-UDM","nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-sdm-1","serviceName":"nudm-sdm","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-uecm-1","serviceName":"nudm-uecm","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-ueau-1","serviceName":"nudm-ueau","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-ee-1","serviceName":"nudm-ee","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"UDM","priority":1,"udmInfo":{"externalGroupIdentifiersRanges":[],"gpsiRanges":[],"groupId":"","internalGroupIdentifiersRanges":[],"routingIndicators":[],"supiRanges":[]}}],"searchId":"7","validityPeriod":100000}
+[2026-12-29 10:27:44.219] [sepp_app] [info] Forwarding NF service request: authority=udm.5gc.mnc70.mcc999.3gppnetwork.org:8080, path=/nudm-sdm/v1/imsi-999700000190126/smf-select-data?plmn-id={"mcc":"999","mnc":"20"}, method=GET
+[2026-12-29 10:27:44.219] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:44.221] [sepp_app] [info] PRINS: Received HTTP response status: 200
+[2026-12-29 10:27:44.222] [sepp_app] [debug] PRINS: Decrypted JOSE response: {"subscribedSnssaiInfos":{"1":{"dnnInfos":[{"defaultDnnIndicator":true,"dnn":"oai-hr","lboRoamingAllowed":false},{"dnn":"oai-lbo","lboRoamingAllowed":true}]},"1-ffffff":{"dnnInfos":[{"defaultDnnIndicator":true,"dnn":"oai-hr","lboRoamingAllowed":false},{"dnn":"oai-lbo","lboRoamingAllowed":true}]}}}
+[2026-12-29 10:27:44.225] [sepp_app] [info] Forwarding NF service request: authority=nrf.5gc.mnc70.mcc999.3gppnetwork.org:8080, path=/nnrf-disc/v1/nf-instances?target-nf-type=UDM&requester-nf-type=SMF&service-names=nudm-sdm&target-plmn-list=[{"mcc":"999","mnc":"70"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}]&supi=imsi-999700000190126, method=GET
+[2026-12-29 10:27:44.225] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:44.227] [sepp_app] [info] PRINS: Received HTTP response status: 200
+[2026-12-29 10:27:44.227] [sepp_app] [debug] PRINS: Decrypted JOSE response: {"nfInstances":[{"capacity":100,"fqdn":"udm.5gc.mnc70.mcc999.3gppnetwork.org","heartBeatTimer":10,"ipv4Addresses":["192.168.73.135"],"json_data":null,"nfInstanceId":"2e49d134-c3c3-4407-9eb4-a89842c40602","nfInstanceName":"OAI-UDM","nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-sdm-1","serviceName":"nudm-sdm","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-uecm-1","serviceName":"nudm-uecm","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-ueau-1","serviceName":"nudm-ueau","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-ee-1","serviceName":"nudm-ee","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"UDM","priority":1,"udmInfo":{"externalGroupIdentifiersRanges":[],"gpsiRanges":[],"groupId":"","internalGroupIdentifiersRanges":[],"routingIndicators":[],"supiRanges":[]}}],"searchId":"8","validityPeriod":100000}
+[2026-12-29 10:27:44.228] [sepp_app] [info] Forwarding NF service request: authority=udm.5gc.mnc70.mcc999.3gppnetwork.org:8080, path=/nudm-sdm/v1/imsi-999700000190126/sm-data?single-nssai={"sst":1,"sd":"ffffff"}&dnn=oai-lbo&plmn-id={"mcc":"999","mnc":"20"}, method=GET
+[2026-12-29 10:27:44.228] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:44.231] [sepp_app] [info] PRINS: Received HTTP response status: 200
+[2026-12-29 10:27:44.231] [sepp_app] [debug] PRINS: Decrypted JOSE response: [{"dnnConfigurations":{"oai-hr":{"5gQosProfile":{"5qi":9,"arp":{"preemptCap":"NOT_PREEMPT","preemptVuln":"NOT_PREEMPTABLE","priorityLevel":1},"priorityLevel":1},"pduSessionTypes":{"defaultSessionType":"IPV4"},"sessionAmbr":{"downlink":"400Mbps","uplink":"200Mbps"},"sscModes":{"defaultSscMode":"SSC_MODE_1"}},"oai-lbo":{"5gQosProfile":{"5qi":9,"arp":{"preemptCap":"NOT_PREEMPT","preemptVuln":"NOT_PREEMPTABLE","priorityLevel":1},"priorityLevel":1},"pduSessionTypes":{"defaultSessionType":"IPV4"},"sessionAmbr":{"downlink":"400Mbps","uplink":"200Mbps"},"sscModes":{"defaultSscMode":"SSC_MODE_1"}}},"singleNssai":{"sd":"ffffff","sst":1}}]
+[2026-12-29 10:27:44.232] [sepp_app] [info] Forwarding NF service request: authority=nrf.5gc.mnc70.mcc999.3gppnetwork.org:8080, path=/nnrf-disc/v1/nf-instances?target-nf-type=UDM&requester-nf-type=SMF&service-names=nudm-sdm&target-plmn-list=[{"mcc":"999","mnc":"70"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}]&supi=imsi-999700000190126, method=GET
+[2026-12-29 10:27:44.232] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:44.233] [sepp_app] [info] PRINS: Received HTTP response status: 200
+[2026-12-29 10:27:44.233] [sepp_app] [debug] PRINS: Decrypted JOSE response: {"nfInstances":[{"capacity":100,"fqdn":"udm.5gc.mnc70.mcc999.3gppnetwork.org","heartBeatTimer":10,"ipv4Addresses":["192.168.73.135"],"json_data":null,"nfInstanceId":"2e49d134-c3c3-4407-9eb4-a89842c40602","nfInstanceName":"OAI-UDM","nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-sdm-1","serviceName":"nudm-sdm","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-uecm-1","serviceName":"nudm-uecm","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-ueau-1","serviceName":"nudm-ueau","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-ee-1","serviceName":"nudm-ee","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"UDM","priority":1,"udmInfo":{"externalGroupIdentifiersRanges":[],"gpsiRanges":[],"groupId":"","internalGroupIdentifiersRanges":[],"routingIndicators":[],"supiRanges":[]}}],"searchId":"9","validityPeriod":100000}
+[2026-12-29 10:27:44.234] [sepp_app] [info] Forwarding NF service request: authority=udm.5gc.mnc70.mcc999.3gppnetwork.org:8080, path=/nudm-sdm/v1/imsi-999700000190126/sdm-subscriptions, method=POST
+[2026-12-29 10:27:44.234] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:44.249] [sepp_app] [info] PRINS: Received HTTP response status: 200
+[2026-12-29 10:27:44.249] [sepp_app] [debug] PRINS: Decrypted JOSE response: {"callbackReference":"192.168.71.138:8080/nsmf-callback/v1imsi-999700000190126/sdm-notification","dnn":"oai-lbo","monitoredResourceUris":["http://udm.5gc.mnc70.mcc999.3gppnetwork.org:8080/nudm-sdm/v1/imsi-999700000190126/sm-data"],"nfInstanceId":"a4d81c66-d623-4390-b696-293ff839daaf","plmnId":{"mcc":"999","mnc":"20"},"singleNssai":{"sd":"ffffff","sst":1}}
+[2026-12-29 10:27:44.319] [sepp_app] [info] Forwarding NF service request: authority=nrf.5gc.mnc70.mcc999.3gppnetwork.org:8080, path=/nnrf-disc/v1/nf-instances?target-nf-type=UDM&requester-nf-type=SMF&service-names=nudm-uecm&target-plmn-list=[{"mcc":"999","mnc":"70"}]&requester-plmn-list=[{"mcc":"999","mnc":"20"}]&supi=imsi-999700000190126, method=GET
+[2026-12-29 10:27:44.319] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:44.321] [sepp_app] [info] PRINS: Received HTTP response status: 200
+[2026-12-29 10:27:44.321] [sepp_app] [debug] PRINS: Decrypted JOSE response: {"nfInstances":[{"capacity":100,"fqdn":"udm.5gc.mnc70.mcc999.3gppnetwork.org","heartBeatTimer":10,"ipv4Addresses":["192.168.73.135"],"json_data":null,"nfInstanceId":"2e49d134-c3c3-4407-9eb4-a89842c40602","nfInstanceName":"OAI-UDM","nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-sdm-1","serviceName":"nudm-sdm","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-uecm-1","serviceName":"nudm-uecm","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-ueau-1","serviceName":"nudm-ueau","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.73.135","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"nudm-ee-1","serviceName":"nudm-ee","versions":[{"apiFullVersion":"1.2.3","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"UDM","priority":1,"udmInfo":{"externalGroupIdentifiersRanges":[],"gpsiRanges":[],"groupId":"","internalGroupIdentifiersRanges":[],"routingIndicators":[],"supiRanges":[]}}],"searchId":"10","validityPeriod":100000}
+[2026-12-29 10:27:44.322] [sepp_app] [info] Forwarding NF service request: authority=udm.5gc.mnc70.mcc999.3gppnetwork.org:8080, path=/nudm-uecm/v1/imsi-999700000190126/registrations/smf-registrations/6, method=PUT
+[2026-12-29 10:27:44.322] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:44.323] [sepp_app] [info] PRINS: Received HTTP response status: 200
+[2026-12-29 10:27:48.743] [sepp_sbi] [info] Sending NF heartbeat request
+[2026-12-29 10:27:48.743] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:48.744] [sepp_sbi] [debug] NF heartbeat request successful
+[2026-12-29 10:27:58.744] [sepp_sbi] [info] Sending NF heartbeat request
+[2026-12-29 10:27:58.744] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:27:58.745] [sepp_sbi] [debug] NF heartbeat request successful
+[2026-12-29 10:28:08.744] [sepp_sbi] [info] Sending NF heartbeat request
+[2026-12-29 10:28:08.744] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:28:08.745] [sepp_sbi] [debug] NF heartbeat request successful
+[2026-12-29 10:28:18.744] [sepp_sbi] [info] Sending NF heartbeat request
+[2026-12-29 10:28:18.744] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:28:18.745] [sepp_sbi] [debug] NF heartbeat request successful
+[2026-12-29 10:28:28.744] [sepp_sbi] [info] Sending NF heartbeat request
+[2026-12-29 10:28:28.744] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:28:28.745] [sepp_sbi] [debug] NF heartbeat request successful
+[2026-12-29 10:28:38.747] [sepp_sbi] [info] Sending NF heartbeat request
+[2026-12-29 10:28:38.747] [sepp_client] [debug] Send a simple HTTP request
+[2026-12-29 10:28:38.748] [sepp_sbi] [debug] NF heartbeat request successful

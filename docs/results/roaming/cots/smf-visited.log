@@ -1,0 +1,1965 @@
+Trying to read .yaml configuration file: /openair-smf/etc/config.yaml
+LTTNG Tracing disabled at build-time!
+[2026-12-29 10:27:10.399] [smf_app] [start] Options parsed
+[2026-12-29 10:27:10.400] [config ] [info] Reading NF configuration from /openair-smf/etc/config.yaml
+[2026-12-29 10:27:10.402] [config ] [debug] Unknown NF upf in configuration. Ignored
+[2026-12-29 10:27:10.402] [config ] [debug] Unknown NF udr in configuration. Ignored
+[2026-12-29 10:27:10.402] [config ] [debug] Unknown NF ausf in configuration. Ignored
+[2026-12-29 10:27:10.402] [config ] [debug] Unknown NF sepp in configuration. Ignored
+[2026-12-29 10:27:10.403] [config ] [warning] UDM NRF discovery not supported. Using the provided values
+[2026-12-29 10:27:10.403] [config ] [debug] Validating configuration of log_level
+[2026-12-29 10:27:10.403] [config ] [debug] Validating configuration of register_nf
+[2026-12-29 10:27:10.403] [config ] [debug] Validating configuration of http_version
+[2026-12-29 10:27:10.403] [config ] [debug] Validating configuration of http_request_timeout
+[2026-12-29 10:27:10.403] [config ] [debug] Validating configuration of nrf
+[2026-12-29 10:27:10.403] [config ] [debug] Validating configuration of pcf
+[2026-12-29 10:27:10.403] [config ] [debug] Validating configuration of udm
+[2026-12-29 10:27:10.403] [config ] [debug] Validating configuration of amf
+[2026-12-29 10:27:10.403] [config ] [debug] Validating configuration of SMF Config
+[2026-12-29 10:27:10.404] [config ] [debug] Validating configuration of DNN
+[2026-12-29 10:27:10.404] [config ] [debug] Validating configuration of DNN
+[2026-12-29 10:27:10.404] [config ] [debug] Validating configuration of database
+[2026-12-29 10:27:10.404] [config ] [debug] DNN oai-hr: -- First UE IPv4: 12.1.1.130 -- Last UE IPv4: 12.1.1.254
+[2026-12-29 10:27:10.404] [config ] [debug] DNN oai-lbo: -- First UE IPv4: 12.1.1.2 -- Last UE IPv4: 12.1.1.126
+[2026-12-29 10:27:10.407] [config ] [info] ==== OPENAIRINTERFACE smf vBranch: HEAD Abrev. Hash: 32a13f7 Date: Mon Dec 7 02:07:25 2026 +0100 ====
+[2026-12-29 10:27:10.407] [config ] [info] Basic Configuration:
+[2026-12-29 10:27:10.407] [config ] [info]   - log_level..................................: debug
+[2026-12-29 10:27:10.407] [config ] [info]   - register_nf................................: Yes
+[2026-12-29 10:27:10.407] [config ] [info]   - http_version...............................: 2
+[2026-12-29 10:27:10.407] [config ] [info]   TLS:
+[2026-12-29 10:27:10.407] [config ] [info]     - Enable TLS.................................: No
+[2026-12-29 10:27:10.407] [config ] [info]   - HTTP Request Timeout.......................: 3000 (ms)
+[2026-12-29 10:27:10.407] [config ] [info] SMF Config:
+[2026-12-29 10:27:10.407] [config ] [info]   - host.......................................: smf.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:10.407] [config ] [info]   - sbi
+[2026-12-29 10:27:10.407] [config ] [info]     + URL......................................: smf.5gc.mnc20.mcc999.3gppnetwork.org:8080
+[2026-12-29 10:27:10.407] [config ] [info]     + API Version..............................: v1
+[2026-12-29 10:27:10.407] [config ] [info]     + IPv4 Address ............................: 192.168.71.138
+[2026-12-29 10:27:10.407] [config ] [info]   - n4
+[2026-12-29 10:27:10.407] [config ] [info]     + Port.....................................: 8805
+[2026-12-29 10:27:10.407] [config ] [info]     + IPv4 Address ............................: 192.168.71.138
+[2026-12-29 10:27:10.407] [config ] [info]     + MTU......................................: 1500
+[2026-12-29 10:27:10.407] [config ] [info]     + Interface name: .........................: eth0
+[2026-12-29 10:27:10.407] [config ] [info]   supported_features:
+[2026-12-29 10:27:10.407] [config ] [info]     + use_local_subscription_info..............: No
+[2026-12-29 10:27:10.407] [config ] [info]     + use_local_pcc_rules......................: Yes
+[2026-12-29 10:27:10.407] [config ] [info]     + use_external_nssf........................: No
+[2026-12-29 10:27:10.407] [config ] [info]   - ue_mtu.....................................: 1500
+[2026-12-29 10:27:10.407] [config ] [info]   - p-cscf_ipv4................................: 127.0.0.1
+[2026-12-29 10:27:10.407] [config ] [info]   - p-cscf_ipv6................................: fe80::7915:f408:1787:db8b
+[2026-12-29 10:27:10.407] [config ] [info]   - ngap_config
+[2026-12-29 10:27:10.407] [config ] [info]     + send_default_qos_characteristics...........: No
+[2026-12-29 10:27:10.407] [config ] [info]   UPF List:
+[2026-12-29 10:27:10.407] [config ] [info]     + upf.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:10.407] [config ] [info]       + host...................................: upf.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:10.407] [config ] [info]       + port...................................: 8805
+[2026-12-29 10:27:10.407] [config ] [info]       + enable_usage_reporting.................: No
+[2026-12-29 10:27:10.407] [config ] [info]       + enable_qers............................: Yes
+[2026-12-29 10:27:10.407] [config ] [info]       + enable_upf_wo_nf_discovery.............: No
+[2026-12-29 10:27:10.407] [config ] [info]       + enable_dl_pdr_in_session_establishment.: No
+[2026-12-29 10:27:10.407] [config ] [info]   + smf_info:
+[2026-12-29 10:27:10.407] [config ] [info]     - snssai_smf_info_item:
+[2026-12-29 10:27:10.407] [config ] [info]       + snssai:
+[2026-12-29 10:27:10.407] [config ] [info]         - sst..................................: 1
+[2026-12-29 10:27:10.407] [config ] [info]         - sd...................................: ffffff
+[2026-12-29 10:27:10.407] [config ] [info]       + dnns:
+[2026-12-29 10:27:10.407] [config ] [info]         - dnn..................................: oai-hr
+[2026-12-29 10:27:10.407] [config ] [info]         - dnn..................................: oai-lbo
+[2026-12-29 10:27:10.407] [config ] [info] Peer NF Configuration:
+[2026-12-29 10:27:10.407] [config ] [info]   nrf:
+[2026-12-29 10:27:10.407] [config ] [info]     - host.....................................: nrf.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:10.407] [config ] [info]     - sbi
+[2026-12-29 10:27:10.407] [config ] [info]       + URL....................................: nrf.5gc.mnc20.mcc999.3gppnetwork.org:8080
+[2026-12-29 10:27:10.407] [config ] [info]       + API Version............................: v1
+[2026-12-29 10:27:10.407] [config ] [info]   udm:
+[2026-12-29 10:27:10.407] [config ] [info]     - host.....................................: udm.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:10.407] [config ] [info]     - sbi
+[2026-12-29 10:27:10.407] [config ] [info]       + URL....................................: udm.5gc.mnc20.mcc999.3gppnetwork.org:8080
+[2026-12-29 10:27:10.407] [config ] [info]       + API Version............................: v1
+[2026-12-29 10:27:10.407] [config ] [info] DNNs:
+[2026-12-29 10:27:10.407] [config ] [info] - DNN:
+[2026-12-29 10:27:10.407] [config ] [info]     + DNN......................................: oai-hr
+[2026-12-29 10:27:10.407] [config ] [info]     + PDU session type.........................: IPV4
+[2026-12-29 10:27:10.407] [config ] [info]     + IPv4 subnet..............................: 12.1.1.128/25
+[2026-12-29 10:27:10.407] [config ] [info]     + DNS Settings:
+[2026-12-29 10:27:10.407] [config ] [info]       - primary_dns_ipv4.......................: 8.8.8.8
+[2026-12-29 10:27:10.407] [config ] [info]       - primary_dns_ipv6.......................: 2001:4860:4860::8888
+[2026-12-29 10:27:10.407] [config ] [info]       - secondary_dns_ipv4.....................: 1.1.1.1
+[2026-12-29 10:27:10.407] [config ] [info]       - secondary_dns_ipv6.....................: 2001:4860:4860::8888
+[2026-12-29 10:27:10.407] [config ] [info] - DNN:
+[2026-12-29 10:27:10.407] [config ] [info]     + DNN......................................: oai-lbo
+[2026-12-29 10:27:10.407] [config ] [info]     + PDU session type.........................: IPV4
+[2026-12-29 10:27:10.407] [config ] [info]     + IPv4 subnet..............................: 12.1.1.0/25
+[2026-12-29 10:27:10.407] [config ] [info]     + DNS Settings:
+[2026-12-29 10:27:10.407] [config ] [info]       - primary_dns_ipv4.......................: 8.8.8.8
+[2026-12-29 10:27:10.407] [config ] [info]       - primary_dns_ipv6.......................: 2001:4860:4860::8888
+[2026-12-29 10:27:10.407] [config ] [info]       - secondary_dns_ipv4.....................: 1.1.1.1
+[2026-12-29 10:27:10.407] [config ] [info]       - secondary_dns_ipv6.....................: 2001:4860:4860::8888
+[2026-12-29 10:27:10.407] [common] [start] Starting...
+[2026-12-29 10:27:10.407] [common] [start] Started
+[2026-12-29 10:27:10.407] [smf_sbi] [info] HTTP Client successfully initiated on interface eth0 with timeout 3000 ms, HTTP version 2
+[2026-12-29 10:27:10.407] [smf_app] [start] Starting...
+[2026-12-29 10:27:10.407] [smf_app] [info] Apply config...
+[2026-12-29 10:27:10.407] [smf_app] [info] Applied config oai-hr
+[2026-12-29 10:27:10.407] [smf_app] [info] PAA Ipv4: 12.1.1.130
+[2026-12-29 10:27:10.407] [smf_app] [info] Applied config oai-lbo
+[2026-12-29 10:27:10.407] [smf_app] [info] PAA Ipv4: 12.1.1.2
+[2026-12-29 10:27:10.407] [smf_app] [info] Applied config
+[2026-12-29 10:27:10.407] [common] [info] Starting timer_manager_task
+[2026-12-29 10:27:10.407] [common] [warning] Could not set schedparam to ITTI task 0, err=1
+[2026-12-29 10:27:10.408] [udp    ] [debug] Creating new listen socket on address 192.168.71.138 and port 8805 
+[2026-12-29 10:27:10.408] [udp    ] [debug] udp_server::udp_server(192.168.71.138:8805)
+[2026-12-29 10:27:10.408] [udp    ] [debug] Creating new listen socket on address 192.168.71.138 and port 0 
+[2026-12-29 10:27:10.408] [udp    ] [debug] udp_server::udp_server(192.168.71.138:0)
+[2026-12-29 10:27:10.408] [pfcp   ] [info] pfcp_l4_stack created listening to 192.168.71.138:8805
+[2026-12-29 10:27:10.409] [smf_n4 ] [start] Starting...
+[2026-12-29 10:27:10.409] [udp    ] [warning] Could not set schedparam to ITTI task 17, err=1
+[2026-12-29 10:27:10.409] [udp    ] [warning] Could not set schedparam to ITTI task 17, err=1
+[2026-12-29 10:27:10.410] [smf_n4 ] [start] Started
+[2026-12-29 10:27:10.410] [smf_sbi] [start] Starting...
+[2026-12-29 10:27:10.411] [smf_sbi] [start] Started
+[2026-12-29 10:27:10.411] [smf_app] [debug] NF instance info
+[2026-12-29 10:27:10.411] [smf_app] [debug] 	Instance ID: a4d81c66-d623-4390-b696-293ff839daaf
+[2026-12-29 10:27:10.411] [smf_app] [debug] 	Instance name: OAI-SMF
+[2026-12-29 10:27:10.411] [smf_app] [debug] 	Instance type: SMF
+[2026-12-29 10:27:10.411] [smf_app] [debug] 	Status: REGISTERED
+[2026-12-29 10:27:10.411] [smf_app] [debug] 	HeartBeat timer: 50
+[2026-12-29 10:27:10.411] [smf_app] [debug] 	Priority: 1
+[2026-12-29 10:27:10.411] [smf_app] [debug] 	Capacity: 100
+[2026-12-29 10:27:10.411] [smf_app] [debug] 	SNSSAIs:
+[2026-12-29 10:27:10.411] [smf_app] [debug] 
+- snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:10.411] [smf_app] [debug] 	FQDN: smf.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:10.411] [smf_app] [debug] 	IPv4 Addr:
+[2026-12-29 10:27:10.411] [smf_app] [debug] 		 192.168.71.138
+[2026-12-29 10:27:10.411] [smf_app] [debug] 	NF Service
+[2026-12-29 10:27:10.411] [smf_app] [debug] 		Service Instance ID: a4d81c66-d623-4390-b696-293ff839daaf-nsmf-pdusession, Service name: nsmf-pdusession, Version (apiVersionInUri: v1, apiFullVersion: 1.0.0 ), Scheme: http, Service status: REGISTERED,  IpEndPoints: Ipv4 Address: 192.168.71.138, TransportProtocol: TCP, Port: 8080
+[2026-12-29 10:27:10.411] [smf_app] [debug] 		Service Instance ID: a4d81c66-d623-4390-b696-293ff839daaf-nsmf-event-exposure, Service name: nsmf-event-exposure, Version (apiVersionInUri: v1, apiFullVersion: 1.0.0 ), Scheme: http, Service status: REGISTERED,  IpEndPoints: Ipv4 Address: 192.168.71.138, TransportProtocol: TCP, Port: 8080
+[2026-12-29 10:27:10.411] [smf_app] [debug] 	NF Service List
+[2026-12-29 10:27:10.411] [smf_app] [debug] 		a4d81c66-d623-4390-b696-293ff839daaf-nsmf-pdusession
+[2026-12-29 10:27:10.411] [smf_app] [debug] 			Service Instance ID: a4d81c66-d623-4390-b696-293ff839daaf-nsmf-pdusession, Service name: nsmf-pdusession, Version (apiVersionInUri: v1, apiFullVersion: 1.0.0 ), Scheme: http, Service status: REGISTERED,  IpEndPoints: Ipv4 Address: 192.168.71.138, TransportProtocol: TCP, Port: 8080
+[2026-12-29 10:27:10.411] [smf_app] [debug] 	SMF Info:
+[2026-12-29 10:27:10.411] [smf_app] [debug] 		Parameters supported by the SMF:
+[2026-12-29 10:27:10.411] [smf_app] [debug]   + snssai_smf_info_item:
+    - snssai:
+      + sst....................................: 1
+      + sd.....................................: ffffff
+    - dnns:
+      + dnn....................................: oai-hr
+      + dnn....................................: oai-lbo
+
+[2026-12-29 10:27:10.411] [smf_app] [start] Started
+[2026-12-29 10:27:10.411] [smf_app] [debug] Register SMF with NRF
+[2026-12-29 10:27:10.411] [smf_app] [debug] Send ITTI msg to N11 task to trigger the registration request to NRF
+[2026-12-29 10:27:10.411] [smf_sbi] [debug] Send NF Instance Registration to NRF (HTTP version 2)
+[2026-12-29 10:27:10.411] [smf_app] [debug] SMF profile to json:
+ {"allowedNfTypes":["AMF"],"capacity":100,"custom_info":null,"fqdn":"smf.5gc.mnc20.mcc999.3gppnetwork.org","heartBeatTimer":50,"ipv4Addresses":["192.168.71.138"],"nfInstanceId":"a4d81c66-d623-4390-b696-293ff839daaf","nfInstanceName":"OAI-SMF","nfServiceList":{"a4d81c66-d623-4390-b696-293ff839daaf-nsmf-pdusession":{"allowedNfTypes":["AMF"],"capacity":100,"fqdn":"smf.5gc.mnc20.mcc999.3gppnetwork.org","load":0,"nfServiceStatus":"REGISTERED","priority":0,"scheme":"http","serviceInstanceId":"a4d81c66-d623-4390-b696-293ff839daaf-nsmf-pdusession","serviceName":"nsmf-pdusession","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}},"nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.71.138","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"a4d81c66-d623-4390-b696-293ff839daaf-nsmf-pdusession","serviceName":"nsmf-pdusession","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.71.138","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"a4d81c66-d623-4390-b696-293ff839daaf-nsmf-event-exposure","serviceName":"nsmf-event-exposure","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"SMF","plmnList":[{"mcc":"999","mnc":"20"}],"priority":1,"sNssais":[{"sd":"ffffff","sst":1}],"smfInfo":{"sNssaiSmfInfoList":[{"dnnSmfInfoList":[{"dnn":"oai-hr"},{"dnn":"oai-lbo"}],"sNssai":{"sd":"ffffff","sst":1}}]}}
+[2026-12-29 10:27:10.411] [smf_sbi] [debug] Send NF Instance Registration to NRF, NRF URL http://nrf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/a4d81c66-d623-4390-b696-293ff839daaf
+[2026-12-29 10:27:10.411] [smf_sbi] [debug] Send NF Instance Registration to NRF, msg body: 
+ {"allowedNfTypes":["AMF"],"capacity":100,"custom_info":null,"fqdn":"smf.5gc.mnc20.mcc999.3gppnetwork.org","heartBeatTimer":50,"ipv4Addresses":["192.168.71.138"],"nfInstanceId":"a4d81c66-d623-4390-b696-293ff839daaf","nfInstanceName":"OAI-SMF","nfServiceList":{"a4d81c66-d623-4390-b696-293ff839daaf-nsmf-pdusession":{"allowedNfTypes":["AMF"],"capacity":100,"fqdn":"smf.5gc.mnc20.mcc999.3gppnetwork.org","load":0,"nfServiceStatus":"REGISTERED","priority":0,"scheme":"http","serviceInstanceId":"a4d81c66-d623-4390-b696-293ff839daaf-nsmf-pdusession","serviceName":"nsmf-pdusession","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}},"nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.71.138","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"a4d81c66-d623-4390-b696-293ff839daaf-nsmf-pdusession","serviceName":"nsmf-pdusession","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.71.138","port":8080,"transport":"TCP"}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"a4d81c66-d623-4390-b696-293ff839daaf-nsmf-event-exposure","serviceName":"nsmf-event-exposure","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"SMF","plmnList":[{"mcc":"999","mnc":"20"}],"priority":1,"sNssais":[{"sd":"ffffff","sst":1}],"smfInfo":{"sNssaiSmfInfoList":[{"dnnSmfInfoList":[{"dnn":"oai-hr"},{"dnn":"oai-lbo"}],"sNssai":{"sd":"ffffff","sst":1}}]}} (bytes 1510)
+[2026-12-29 10:27:10.411] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:10.413] [smf_api] [info] HTTP2 server being started
+[2026-12-29 10:27:10.413] [smf_sbi] [debug] Response data {"capacity":100,"fqdn":"smf.5gc.mnc20.mcc999.3gppnetwork.org","heartBeatTimer":10,"ipv4Addresses":["192.168.71.138"],"json_data":null,"nfInstanceId":"a4d81c66-d623-4390-b696-293ff839daaf","nfInstanceName":"OAI-SMF","nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.71.138","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"a4d81c66-d623-4390-b696-293ff839daaf-nsmf-pdusession","serviceName":"nsmf-pdusession","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.71.138","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"a4d81c66-d623-4390-b696-293ff839daaf-nsmf-event-exposure","serviceName":"nsmf-event-exposure","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"SMF","plmnList":[{"mcc":"999","mnc":"20"}],"priority":1,"sNssais":[{"sd":"ffffff","sst":1}],"smfInfo":{"sNssaiSmfInfoList":[{"dnnSmfInfoList":[{"dnn":"oai-hr"},{"dnn":"oai-lbo"}],"sNssai":{"sd":"ffffff","sst":1}}]}}
+[2026-12-29 10:27:10.413] [smf_sbi] [debug] NF Instance Registration, response from NRF, HTTP Code: 201
+[2026-12-29 10:27:10.413] [smf_app] [debug] Registered SMF profile (from NRF)
+[2026-12-29 10:27:10.414] [smf_sbi] [debug] NF Instance Registration, response from NRF, json data: 
+ {"capacity":100,"fqdn":"smf.5gc.mnc20.mcc999.3gppnetwork.org","heartBeatTimer":10,"ipv4Addresses":["192.168.71.138"],"json_data":null,"nfInstanceId":"a4d81c66-d623-4390-b696-293ff839daaf","nfInstanceName":"OAI-SMF","nfServices":[{"ipEndPoints":[{"ipv4Address":"192.168.71.138","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"a4d81c66-d623-4390-b696-293ff839daaf-nsmf-pdusession","serviceName":"nsmf-pdusession","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]},{"ipEndPoints":[{"ipv4Address":"192.168.71.138","port":8080,"transport":""}],"nfServiceStatus":"REGISTERED","scheme":"http","serviceInstanceId":"a4d81c66-d623-4390-b696-293ff839daaf-nsmf-event-exposure","serviceName":"nsmf-event-exposure","versions":[{"apiFullVersion":"1.0.0","apiVersionInUri":"v1"}]}],"nfStatus":"REGISTERED","nfType":"SMF","plmnList":[{"mcc":"999","mnc":"20"}],"priority":1,"sNssais":[{"sd":"ffffff","sst":1}],"smfInfo":{"sNssaiSmfInfoList":[{"dnnSmfInfoList":[{"dnn":"oai-hr"},{"dnn":"oai-lbo"}],"sNssai":{"sd":"ffffff","sst":1}}]}}
+[2026-12-29 10:27:10.414] [smf_app] [debug] NF instance info
+[2026-12-29 10:27:10.414] [smf_app] [debug] 	Instance ID: a4d81c66-d623-4390-b696-293ff839daaf
+[2026-12-29 10:27:10.414] [smf_app] [debug] 	Instance name: OAI-SMF
+[2026-12-29 10:27:10.414] [smf_app] [debug] 	Instance type: SMF
+[2026-12-29 10:27:10.414] [smf_app] [debug] 	Status: REGISTERED
+[2026-12-29 10:27:10.414] [smf_app] [debug] 	HeartBeat timer: 10
+[2026-12-29 10:27:10.414] [smf_app] [debug] 	Priority: 1
+[2026-12-29 10:27:10.414] [smf_app] [debug] 	Capacity: 100
+[2026-12-29 10:27:10.414] [smf_app] [debug] 	SNSSAIs:
+[2026-12-29 10:27:10.414] [smf_app] [debug] 
+- snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:10.414] [smf_app] [debug] 	FQDN: smf.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:10.414] [smf_app] [debug] 	IPv4 Addr:
+[2026-12-29 10:27:10.414] [smf_app] [debug] 		 192.168.71.138
+[2026-12-29 10:27:10.414] [smf_app] [debug] 	SMF Info:
+[2026-12-29 10:27:10.414] [smf_app] [debug] 		Parameters supported by the SMF:
+[2026-12-29 10:27:10.414] [smf_app] [debug]   + snssai_smf_info_item:
+    - snssai:
+      + sst....................................: 1
+      + sd.....................................: ffffff
+    - dnns:
+      + dnn....................................: oai-hr
+      + dnn....................................: oai-lbo
+
+[2026-12-29 10:27:10.414] [smf_app] [debug] Handle NF Instance Registration response
+[2026-12-29 10:27:10.414] [smf_app] [debug] Set value of NRF Heartbeat timer to 10
+[2026-12-29 10:27:11.411] [smf_app] [debug] Send ITTI msg to N11 task to trigger UPF discovery from NRF
+[2026-12-29 10:27:11.411] [smf_app] [debug] Default DNN: oai-hr
+[2026-12-29 10:27:11.411] [smf_app] [debug] Send ITTI msg to N11 task to subscribe to UPF status notification from NRF
+[2026-12-29 10:27:11.411] [smf_sbi] [debug] Discover UPF with the PCF
+[2026-12-29 10:27:11.411] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:11.413] [smf_sbi] [debug] Discover UPF with NRF, response from NRF
+[2026-12-29 10:27:11.413] [smf_sbi] [debug] Response data {"nfInstances":[{"capacity":100,"heartBeatTimer":10,"ipv4Addresses":["192.168.71.139"],"json_data":null,"nfInstanceId":"42b8cbdb-e74f-4da8-865e-445aad53fd70","nfInstanceName":"OAI-UPF","nfServices":[],"nfStatus":"REGISTERED","nfType":"UPF","priority":1,"sNssais":[{"sd":"FFFFFF","sst":1}],"upfInfo":{"sNssaiUpfInfoList":[{"dnnUpfInfoList":[{"dnn":"oai-hr"},{"dnn":"oai-lbo"}],"sNssai":{"sd":"ffffff","sst":1}}]}}],"searchId":"1","validityPeriod":100000}
+[2026-12-29 10:27:11.413] [smf_sbi] [debug] HTTP Response Code: 200
+[2026-12-29 10:27:11.413] [smf_app] [debug] Process UPF Discovery response
+[2026-12-29 10:27:11.413] [smf_sbi] [debug] Send NFSubscribeNotify to NRF to be notified when a new UPF becomes available (HTTP version 2)
+[2026-12-29 10:27:11.413] [smf_sbi] [debug] NRF's URL: http://nrf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/subscriptions
+[2026-12-29 10:27:11.413] [smf_sbi] [debug] Message body: {"nfStatusNotificationUri":"http://192.168.71.138:8080/nsmf-nfstatus-notify/v1/subscriptions","reqNotifEvents":["NF_REGISTERED","NF_DEREGISTERED"],"subscrCond":{"nfType":"UPF"},"validityTime":"20390531T235959"}
+[2026-12-29 10:27:11.413] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:11.413] [smf_app] [debug] Process UPF Profile
+[2026-12-29 10:27:11.413] [common] [debug] Resolving a DNS (name upf.5gc.mnc20.mcc999.3gppnetwork.org)
+[2026-12-29 10:27:11.413] [common] [debug] Resolving DNS Try #0
+[2026-12-29 10:27:11.413] [common] [debug] Resolved a DNS (name upf.5gc.mnc20.mcc999.3gppnetwork.org, protocol http): Ip Addr 192.168.71.139, port 80
+[2026-12-29 10:27:11.413] [smf_app] [debug] Found UPF 192.168.71.139 in configuration (configured as upf.5gc.mnc20.mcc999.3gppnetwork.org), take config from there
+[2026-12-29 10:27:11.414] [smf_app] [debug] Start a PFCP Association procedure with an UPF
+[2026-12-29 10:27:11.414] [common] [debug] Resolving an FQDN/IP Addr for an UPF node
+[2026-12-29 10:27:11.414] [common] [debug] FQDN upf.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:11.414] [common] [debug] Resolving a DNS (name upf.5gc.mnc20.mcc999.3gppnetwork.org)
+[2026-12-29 10:27:11.414] [common] [debug] Resolving DNS Try #0
+[2026-12-29 10:27:11.414] [common] [debug] Resolved a DNS (name upf.5gc.mnc20.mcc999.3gppnetwork.org, protocol http): Ip Addr 192.168.71.139, port 80
+[2026-12-29 10:27:11.414] [common] [debug] Resolve FQDN upf.5gc.mnc20.mcc999.3gppnetwork.org, IP Addr 192.168.71.139
+[2026-12-29 10:27:11.414] [common] [debug] Resolving an FQDN/IP Addr for an UPF node
+[2026-12-29 10:27:11.414] [smf_n4 ] [info] handle_receive(42 bytes)
+[2026-12-29 10:27:11.414] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 6 length 38
+[2026-12-29 10:27:11.414] [smf_n4 ] [info] Received N4 ASSOCIATION SETUP RESPONSE from an UPF
+[2026-12-29 10:27:11.414] [smf_n4 ] [warning] Received N4 ASSOCIATION SETUP RESPONSE with message content: 
+:   
+200600266067D900003C000500C0A8478B001300010100600004EEDD12FE002B00081000000000000000
+[2026-12-29 10:27:11.414] [smf_n4 ] [info] Received N4 ASSOCIATION SETUP RESPONSE
+[2026-12-29 10:27:11.414] [smf_n4 ] [info] Received N4 ASSOCIATION SETUP RESPONSE with UP function features, FTUP supported
+[2026-12-29 10:27:11.414] [common] [debug] Resolving an FQDN/IP Addr for an UPF node
+[2026-12-29 10:27:11.414] [common] [debug] Resolving an IP address (name 192.168.71.139)
+[2026-12-29 10:27:11.414] [common] [debug] Reverse Resolving Try #0
+[2026-12-29 10:27:11.414] [common] [debug] Resolve IP Addr 192.168.71.139, FQDN upf.5gc.mnc20.mcc999.3gppnetwork.org.oai-public-net-visited
+[2026-12-29 10:27:11.414] [smf_app] [debug] Found UPF config for pending PFCP association 192.168.71.139
+[2026-12-29 10:27:11.414] [common] [debug] Resolving an FQDN/IP Addr for an UPF node
+[2026-12-29 10:27:11.414] [smf_app] [debug] UPF Interface list is empty: Assume that the UPF has an N3 interface.
+[2026-12-29 10:27:11.414] [smf_app] [debug] UPF Interface list is empty: Assume that the UPF has an N6 interface.
+[2026-12-29 10:27:11.414] [smf_app] [info] Successfully added UPF node: upf.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:11.414] [smf_app] [debug] Successfully added UPF graph edge for upf.5gc.mnc20.mcc999.3gppnetwork.org: - UPF Graph Edge
+  + Interface Type.............................: N3
+  + NWI........................................: 
+  + Uplink.....................................: No
+
+[2026-12-29 10:27:11.414] [smf_app] [debug] Successfully added UPF graph edge for upf.5gc.mnc20.mcc999.3gppnetwork.org: - UPF Graph Edge
+  + Interface Type.............................: N6
+  + NWI........................................: 
+  + Uplink.....................................: No
+
+[2026-12-29 10:27:11.414] [smf_app] [debug] UPF graph
+[2026-12-29 10:27:11.414] [smf_app] [debug] 
+ - Node.........................................: upf.5gc.mnc20.mcc999.3gppnetwork.org
+  + Edges
+    - UPF Graph Edge
+      + Interface Type.........................: N3
+      + NWI....................................: 
+      + Uplink.................................: No
+    - UPF Graph Edge
+      + Interface Type.........................: N6
+      + NWI....................................: 
+      + Uplink.................................: No
+
+[2026-12-29 10:27:11.414] [smf_app] [debug] Added PFCP association with UPF config: 
+ + upf.5gc.mnc20.mcc999.3gppnetwork.org
+      + host...................................: upf.5gc.mnc20.mcc999.3gppnetwork.org
+      + port...................................: 8805
+      + enable_usage_reporting.................: No
+      + enable_qers............................: Yes
+      + enable_upf_wo_nf_discovery.............: No
+      + enable_dl_pdr_in_session_establishment.: No
+      + upf_info:
+        - snssai_upf_info_item:
+          + snssai:
+            - sst..............................: 1
+            - sd...............................: ffffff
+          + dnns:
+            - dnn..............................: oai-hr
+            - dnn..............................: oai-lbo
+
+[2026-12-29 10:27:11.415] [smf_api] [info] NFStatusNotifyApiImpl, received a NF status notification...
+[2026-12-29 10:27:11.415] [smf_app] [info] Handle a NF status notification from NRF (HTTP version 2)
+[2026-12-29 10:27:11.415] [smf_app] [debug] Process UPF Profile
+[2026-12-29 10:27:11.415] [common] [debug] Resolving a DNS (name upf.5gc.mnc20.mcc999.3gppnetwork.org)
+[2026-12-29 10:27:11.415] [common] [debug] Resolving DNS Try #0
+[2026-12-29 10:27:11.415] [common] [debug] Resolved a DNS (name upf.5gc.mnc20.mcc999.3gppnetwork.org, protocol http): Ip Addr 192.168.71.139, port 80
+[2026-12-29 10:27:11.415] [smf_app] [debug] Found UPF 192.168.71.139 in configuration (configured as upf.5gc.mnc20.mcc999.3gppnetwork.org), take config from there
+[2026-12-29 10:27:11.415] [smf_sbi] [debug] Response data {"nfStatusNotificationUri":"http://192.168.71.138:8080/nsmf-nfstatus-notify/v1/subscriptions","reqNotifEvents":["NF_REGISTERED","NF_DEREGISTERED"],"subscrCond":{"nfType":"UPF"},"subscriptionId":"1","validityTime":"20390531T235959"}
+[2026-12-29 10:27:11.415] [smf_sbi] [debug] NFSubscribeNotify, response from NRF, HTTP Code: 201
+[2026-12-29 10:27:11.415] [smf_sbi] [debug] NFSubscribeNotify, got successful response from NRF
+[2026-12-29 10:27:13.414] [common] [debug] Resolving an FQDN/IP Addr for an UPF node
+[2026-12-29 10:27:13.414] [smf_app] [debug] Start a PFCP Association procedure with an UPF
+[2026-12-29 10:27:13.414] [common] [debug] Resolving an FQDN/IP Addr for an UPF node
+[2026-12-29 10:27:13.414] [common] [debug] FQDN upf.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:13.414] [common] [debug] Resolving a DNS (name upf.5gc.mnc20.mcc999.3gppnetwork.org)
+[2026-12-29 10:27:13.414] [common] [debug] Resolving DNS Try #0
+[2026-12-29 10:27:13.415] [common] [debug] Resolved a DNS (name upf.5gc.mnc20.mcc999.3gppnetwork.org, protocol http): Ip Addr 192.168.71.139, port 80
+[2026-12-29 10:27:13.415] [common] [debug] Resolve FQDN upf.5gc.mnc20.mcc999.3gppnetwork.org, IP Addr 192.168.71.139
+[2026-12-29 10:27:13.415] [smf_app] [debug] UPF upf.5gc.mnc20.mcc999.3gppnetwork.org already exists on pending associations.
+[2026-12-29 10:27:13.415] [smf_n4 ] [info] handle_receive(42 bytes)
+[2026-12-29 10:27:13.415] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 6 length 38
+[2026-12-29 10:27:13.415] [smf_n4 ] [info] Received N4 ASSOCIATION SETUP RESPONSE from an UPF
+[2026-12-29 10:27:13.415] [smf_n4 ] [warning] Received N4 ASSOCIATION SETUP RESPONSE with message content: 
+:   
+200600266067DA00003C000500C0A8478B001300010100600004EEDD12FE002B00081000000000000000
+[2026-12-29 10:27:13.415] [smf_n4 ] [info] Received N4 ASSOCIATION SETUP RESPONSE
+[2026-12-29 10:27:13.415] [smf_n4 ] [info] Received N4 ASSOCIATION SETUP RESPONSE with UP function features, FTUP supported
+[2026-12-29 10:27:13.415] [common] [debug] Resolving an FQDN/IP Addr for an UPF node
+[2026-12-29 10:27:13.415] [common] [debug] Resolving an IP address (name 192.168.71.139)
+[2026-12-29 10:27:13.415] [common] [debug] Reverse Resolving Try #0
+[2026-12-29 10:27:13.416] [common] [debug] Resolve IP Addr 192.168.71.139, FQDN upf.5gc.mnc20.mcc999.3gppnetwork.org.oai-public-net-visited
+[2026-12-29 10:27:13.416] [smf_app] [debug] Found UPF config for pending PFCP association 192.168.71.139
+[2026-12-29 10:27:13.416] [common] [debug] Resolving an FQDN/IP Addr for an UPF node
+[2026-12-29 10:27:13.416] [smf_app] [debug] UPF Interface list is empty: Assume that the UPF has an N3 interface.
+[2026-12-29 10:27:13.416] [smf_app] [debug] UPF Interface list is empty: Assume that the UPF has an N6 interface.
+[2026-12-29 10:27:13.416] [smf_app] [info] Successfully added UPF node: upf.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:13.416] [smf_app] [debug] Successfully added UPF graph edge for upf.5gc.mnc20.mcc999.3gppnetwork.org: - UPF Graph Edge
+  + Interface Type.............................: N3
+  + NWI........................................: 
+  + Uplink.....................................: No
+
+[2026-12-29 10:27:13.416] [smf_app] [debug] Successfully added UPF graph edge for upf.5gc.mnc20.mcc999.3gppnetwork.org: - UPF Graph Edge
+  + Interface Type.............................: N6
+  + NWI........................................: 
+  + Uplink.....................................: No
+
+[2026-12-29 10:27:13.416] [smf_app] [debug] UPF graph
+[2026-12-29 10:27:13.416] [smf_app] [debug] 
+ - Node.........................................: upf.5gc.mnc20.mcc999.3gppnetwork.org
+  + Edges
+    - UPF Graph Edge
+      + Interface Type.........................: N3
+      + NWI....................................: 
+      + Uplink.................................: No
+    - UPF Graph Edge
+      + Interface Type.........................: N6
+      + NWI....................................: 
+      + Uplink.................................: No
+- Node.........................................: upf.5gc.mnc20.mcc999.3gppnetwork.org
+  + Edges
+    - UPF Graph Edge
+      + Interface Type.........................: N3
+      + NWI....................................: 
+      + Uplink.................................: No
+    - UPF Graph Edge
+      + Interface Type.........................: N6
+      + NWI....................................: 
+      + Uplink.................................: No
+
+[2026-12-29 10:27:13.416] [smf_app] [debug] Added PFCP association with UPF config: 
+ + upf.5gc.mnc20.mcc999.3gppnetwork.org
+      + host...................................: upf.5gc.mnc20.mcc999.3gppnetwork.org
+      + port...................................: 8805
+      + enable_usage_reporting.................: No
+      + enable_qers............................: Yes
+      + enable_upf_wo_nf_discovery.............: No
+      + enable_dl_pdr_in_session_establishment.: No
+      + upf_info:
+        - snssai_upf_info_item:
+          + snssai:
+            - sst..............................: 1
+            - sd...............................: ffffff
+          + dnns:
+            - dnn..............................: oai-hr
+            - dnn..............................: oai-lbo
+
+[2026-12-29 10:27:15.415] [common] [debug] Resolving an FQDN/IP Addr for an UPF node
+[2026-12-29 10:27:15.415] [smf_app] [debug] NFSubscribeNotify response
+[2026-12-29 10:27:16.414] [smf_n4 ] [info] TIME-OUT event timer id 3
+[2026-12-29 10:27:18.415] [smf_n4 ] [info] TIME-OUT event timer id 6
+[2026-12-29 10:27:20.414] [smf_app] [info] TIME-OUT event timer id 1
+[2026-12-29 10:27:20.414] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+[2026-12-29 10:27:20.414] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+[2026-12-29 10:27:20.414] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+[2026-12-29 10:27:20.414] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/a4d81c66-d623-4390-b696-293ff839daaf
+[2026-12-29 10:27:20.414] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:20.465] [smf_sbi] [debug] Response data 
+[2026-12-29 10:27:20.465] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+[2026-12-29 10:27:20.465] [smf_sbi] [debug] NF Update, response from NRF: 
+ 
+[2026-12-29 10:27:20.465] [smf_app] [debug] NF Update NF response
+[2026-12-29 10:27:20.465] [smf_app] [debug] SMF has successfully registered to NRF.
+[2026-12-29 10:27:20.465] [smf_app] [debug] Set NRF Heartbeat timer (10)
+[2026-12-29 10:27:21.415] [smf_n4 ] [info] TIME-OUT event timer id 4
+[2026-12-29 10:27:21.415] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9398732145197715671 starting
+[2026-12-29 10:27:21.415] [smf_n4 ] [info] handle_receive(16 bytes)
+[2026-12-29 10:27:21.415] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+[2026-12-29 10:27:26.415] [smf_n4 ] [info] TIME-OUT event timer id 11
+[2026-12-29 10:27:29.378] [smf_api] [debug] 
+[2026-12-29 10:27:29.378] [smf_api] [info] Received a SM context create request from AMF.
+[2026-12-29 10:27:29.378] [smf_api] [debug] Message content 
+ ------Boundary
+Content-Type: application/json
+
+{"anType":"3GPP_ACCESS","dnn":"oai-hr","epsInterworkingInd":"NONE","guami":{"amfId":"010041","plmnId":{"mcc":"999","mnc":"20"}},"hSmfUri":"http://smf.5gc.mnc70.mcc999.3gppnetwork.org:8080/nsmf-pdusession/v1","n1SmMsg":{"contentId":"n1SmMsg"},"pduSessionId":5,"ratType":"NR","requestType":"INITIAL_REQUEST","sNssai":{"sd":"FFFFFF","sst":1},"selMode":"VERIFIED","servingNetwork":{"mcc":"999","mnc":"20"},"servingNfId":"298880bc-dbf1-423d-9353-7a616a5732a4","smContextStatusUri":"http://192.168.71.137:8080/namf-status-notify/v1/pdu-session-release/callback/imsi-999700000190126/5","supi":"imsi-999700000190126","ueLocation":{"nrLocation":{"ncgi":{"nrCellId":"0000e014e","plmnId":{"mcc":"999","mnc":"20"}},"tai":{"plmnId":{"mcc":"999","mnc":"20"},"tac":"1"}}}}
+------Boundary
+Content-Type: application/vnd.3gpp.5gnas
+Content-Id: n1SmMsg
+
+.!����(
+[2026-12-29 10:27:29.378] [common] [debug] Parsing the message with the Simple Parser
+[2026-12-29 10:27:29.378] [common] [debug] Boundary: ----Boundary
+[2026-12-29 10:27:29.378] [common] [debug] Content Type: application/json
+[2026-12-29 10:27:29.378] [common] [debug] Content Id: root
+[2026-12-29 10:27:29.378] [common] [debug] Body: {"anType":"3GPP_ACCESS","dnn":"oai-hr","epsInterworkingInd":"NONE","guami":{"amfId":"010041","plmnId":{"mcc":"999","mnc":"20"}},"hSmfUri":"http://smf.5gc.mnc70.mcc999.3gppnetwork.org:8080/nsmf-pdusession/v1","n1SmMsg":{"contentId":"n1SmMsg"},"pduSessionId":5,"ratType":"NR","requestType":"INITIAL_REQUEST","sNssai":{"sd":"FFFFFF","sst":1},"selMode":"VERIFIED","servingNetwork":{"mcc":"999","mnc":"20"},"servingNfId":"298880bc-dbf1-423d-9353-7a616a5732a4","smContextStatusUri":"http://192.168.71.137:8080/namf-status-notify/v1/pdu-session-release/callback/imsi-999700000190126/5","supi":"imsi-999700000190126","ueLocation":{"nrLocation":{"ncgi":{"nrCellId":"0000e014e","plmnId":{"mcc":"999","mnc":"20"}},"tai":{"plmnId":{"mcc":"999","mnc":"20"},"tac":"1"}}}}
+[2026-12-29 10:27:29.378] [common] [debug] Content Type: application/vnd.3gpp.5gnas
+[2026-12-29 10:27:29.378] [common] [debug] Content Id: n1SmMsg
+[2026-12-29 10:27:29.378] [common] [debug] Body: .!����(
+[2026-12-29 10:27:29.378] [smf_api] [debug] Number of MIME parts 2
+[2026-12-29 10:27:29.378] [smf_api] [debug] N1 SM message is set
+[2026-12-29 10:27:29.378] [smf_api] [info] Handle PDU Session Create SM Context Request.
+[2026-12-29 10:27:29.378] [smf_api] [debug] N1 SM message: .!����(
+[2026-12-29 10:27:29.378] [smf_api] [debug] Create a pdu_session_create_sm_context_request message and store the necessary information
+[2026-12-29 10:27:29.378] [smf_app] [debug] Convert SmContextMessage (OpenAPI) to PDUSession_CreateSMContext
+[2026-12-29 10:27:29.378] [smf_app] [debug] N1 SM message: .!����(
+[2026-12-29 10:27:29.378] [smf_app] [debug] SUPI imsi-999700000190126
+[2026-12-29 10:27:29.378] [smf_app] [debug] DNN oai-hr
+[2026-12-29 10:27:29.378] [smf_app] [debug] S-NSSAI SST 1, SD ffffff
+[2026-12-29 10:27:29.378] [smf_app] [debug] PDU Session ID 5
+[2026-12-29 10:27:29.378] [smf_app] [debug] ServingNfId 298880bc-dbf1-423d-9353-7a616a5732a4
+[2026-12-29 10:27:29.378] [smf_app] [debug] RequestType INITIAL_REQUEST
+[2026-12-29 10:27:29.378] [smf_app] [debug] Home-routed PDU session, H-SMF URI http://smf.5gc.mnc70.mcc999.3gppnetwork.org:8080/nsmf-pdusession/v1
+[2026-12-29 10:27:29.378] [smf_app] [debug] SMContextStatusUri http://192.168.71.137:8080/namf-status-notify/v1/pdu-session-release/callback/imsi-999700000190126/5
+[2026-12-29 10:27:29.378] [smf_app] [debug] SelMode VERIFIED
+[2026-12-29 10:27:29.378] [smf_app] [debug] Serving Network (MCC 999, MNC 20)
+[2026-12-29 10:27:29.378] [smf_app] [debug] AN Type 3GPP_ACCESS
+[2026-12-29 10:27:29.378] [smf_api] [debug] Promise ID generated 4
+[2026-12-29 10:27:29.378] [smf_app] [info] Handle a PDU Session Create SM Context Request from an AMF (HTTP version 2)
+[2026-12-29 10:27:29.378] [smf_n1 ] [info] Decode NAS message from N1 SM Container.
+Content:  2e  05  21  c1  ff  ff  91  28  01  00  55  10  00  7b  00  29  80  80  21  10  01  01  00  10  81  06  00  00  00  00  83  06  00  00  00  00  00  0a  00  00  0d  00  00  05  00  00  11  00  00  10  00  00  23  00  00  24  00 
+[2026-12-29 10:27:29.378] [nas] [debug] Decoding Nas5gsmMessage
+[2026-12-29 10:27:29.378] [nas] [debug] Decoding Nas5gsmHeader
+[2026-12-29 10:27:29.378] [nas] [debug] Decoding PDU Session Identity
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded value 0x5
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded PDU Session Identity, len (1)
+[2026-12-29 10:27:29.378] [nas] [debug] Decoding Procedure Transaction Identity
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded value 0x21
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded Procedure Transaction Identity, len (1)
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded Nas5gsmHeader len (4 octets)
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded Nas5gsmMessage len (4 octets)
+[2026-12-29 10:27:29.378] [nas] [debug] Decoding PduSessionEstablishmentRequest message
+[2026-12-29 10:27:29.378] [nas] [debug] Decoding Nas5gsmMessage
+[2026-12-29 10:27:29.378] [nas] [debug] Decoding Nas5gsmHeader
+[2026-12-29 10:27:29.378] [nas] [debug] Decoding PDU Session Identity
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded value 0x5
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded PDU Session Identity, len (1)
+[2026-12-29 10:27:29.378] [nas] [debug] Decoding Procedure Transaction Identity
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded value 0x21
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded Procedure Transaction Identity, len (1)
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded Nas5gsmHeader len (4 octets)
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded Nas5gsmMessage len (4 octets)
+[2026-12-29 10:27:29.378] [nas] [debug] Decoding Integrity Protection Maximum Data Rate
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded Maximum data rate per UE for user-plane integrity protection for uplink 0xff
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded Maximum data rate per UE for user-plane integrity protection for downlink 0xff
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded Integrity Protection Maximum Data Rate, len (2)
+[2026-12-29 10:27:29.378] [nas] [debug] First option IEI (0x91)
+[2026-12-29 10:27:29.378] [nas] [debug] Decoding IEI 0x9
+[2026-12-29 10:27:29.378] [nas] [debug] Next IEI (0x28)
+[2026-12-29 10:27:29.378] [nas] [debug] Decoding IEI 0x28
+[2026-12-29 10:27:29.378] [nas] [debug] Decoding 5GSM Capability
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded 5GSM Capability, Octet3 value (0x0)
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded 5GSM Capability, len (3)
+[2026-12-29 10:27:29.378] [nas] [debug] Next IEI (0x55)
+[2026-12-29 10:27:29.378] [nas] [debug] Decoding IEI 0x55
+[2026-12-29 10:27:29.378] [nas] [debug] Decoding Maximum Number Of Supported Packet Filters
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded value 0x1000
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded Maximum Number Of Supported Packet Filters, len (3)
+[2026-12-29 10:27:29.378] [nas] [debug] Next IEI (0x7b)
+[2026-12-29 10:27:29.378] [nas] [debug] Decoding IEI 0x7b
+[2026-12-29 10:27:29.378] [nas] [debug] Decoding Extended Protocol Configuration Options
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded PCO ID 0x8021
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded PCO ID 0xa
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded PCO ID 0xd
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded PCO ID 0x5
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded PCO ID 0x11
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded PCO ID 0x10
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded PCO ID 0x23
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded PCO ID 0x24
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded Extended Protocol Configuration Options, len (44)
+[2026-12-29 10:27:29.378] [nas] [debug] Next IEI (0x0)
+[2026-12-29 10:27:29.378] [nas] [debug] Decoded PduSessionEstablishmentRequest message len (57)
+[2026-12-29 10:27:29.378] [smf_app] [debug] PDU Session Type 1
+[2026-12-29 10:27:29.378] [smf_app] [info] Handle a PDU Session Create SM Context Request message from AMF, SUPI imsi-999700000190126, SNSSAI - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:29.378] [smf_app] [debug] Requested DNN: oai-hr
+[2026-12-29 10:27:29.378] [smf_app] [debug] DNN label: , dnn: oai-hr
+[2026-12-29 10:27:29.378] [smf_app] [debug] DNN matched!
+[2026-12-29 10:27:29.378] [smf_app] [debug] PDU Session Type 1, PDN Type 1
+[2026-12-29 10:27:29.378] [smf_app] [debug] Create a new SMF context with SUPI imsi-999700000190126
+[2026-12-29 10:27:29.378] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:29.378] [smf_app] [info] Home-routed PDU session (H-SMF http://smf.5gc.mnc70.mcc999.3gppnetwork.org:8080/nsmf-pdusession/v1), SUPI imsi-999700000190126, DNN oai-hr
+[2026-12-29 10:27:29.378] [smf_app] [debug] Generated a SMF Context ID 0x12e8545e 
+[2026-12-29 10:27:29.378] [smf_app] [info] Handle a PDU Session Create SM Context Request message from AMF (HTTP version 2)
+[2026-12-29 10:27:29.378] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:29.378] [smf_app] [debug] Create a new PDU session
+[2026-12-29 10:27:29.378] [smf_app] [info] Add PDU Session with Id 5
+[2026-12-29 10:27:29.378] [smf_app] [debug] PDU Session Id (5) has been added successfully
+[2026-12-29 10:27:29.378] [smf_app] [info] Inserted DNN Subscription, key: 4294967041 dnn oai-hr 
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:29.378] [smf_app] [debug] PCO: Protocol identifier IPCP length 16
+
+[2026-12-29 10:27:29.378] [smf_app] [debug] PCO: Protocol identifier IPCP option SECONDARY_DNS_SERVER_IP_ADDRESS ipcp_dns_prim_ipv4_addr 0x0
+[2026-12-29 10:27:29.378] [smf_app] [debug] PCO: Protocol identifier IPCP option SECONDARY_DNS_SERVER_IP_ADDRESS ipcp_out_dns_prim_ipv4_addr 0x8080808
+[2026-12-29 10:27:29.378] [smf_app] [debug] PCO: Allocation via NAS signaling requested
+[2026-12-29 10:27:29.378] [smf_app] [debug] PCO: Protocol identifier IPCP option DNS Server Request
+[2026-12-29 10:27:29.378] [smf_app] [debug] PCO: Protocol identifier Selected Bearer Control Mode
+[2026-12-29 10:27:29.378] [smf_app] [warning] PCO: Protocol/container identifier 0x0011 not supported now
+[2026-12-29 10:27:29.378] [smf_app] [debug] PCO: Protocol identifier IPCP option Link MTU Request
+[2026-12-29 10:27:29.378] [smf_app] [warning] PCO: Protocol/container identifier 0x0023 not supported now
+[2026-12-29 10:27:29.378] [smf_app] [warning] PCO: Protocol/container identifier 0x0024 not supported now
+[2026-12-29 10:27:29.378] [smf_app] [debug] UE Address Allocation
+[2026-12-29 10:27:29.378] [smf_app] [info] Find a DNN Subscription with key: 4294967041, map size 1 and 
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:29.378] [smf_app] [info] Find DNN configuration with DNN oai-hr
+[2026-12-29 10:27:29.378] [smf_app] [debug] PDU Session Type IPv4
+[2026-12-29 10:27:29.378] [smf_app] [info] Home-routed PDU session: UE address to be allocated by the H-SMF
+[2026-12-29 10:27:29.378] [common] [debug] Resolving a DNS (name 192.168.71.137)
+[2026-12-29 10:27:29.378] [common] [debug] Resolving DNS Try #0
+[2026-12-29 10:27:29.378] [common] [debug] Resolved a DNS (name 192.168.71.137, protocol http): Ip Addr 192.168.71.137, port 80
+[2026-12-29 10:27:29.378] [smf_api] [debug] AMF IP Addr http://192.168.71.137:8080
+[2026-12-29 10:27:29.378] [smf_app] [info] Get default QoS for a PDU Session, key 1
+[2026-12-29 10:27:29.378] [smf_app] [info] Find a DNN Subscription with key: 4294967041, map size 1 and 
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:29.378] [smf_app] [info] Find DNN configuration with DNN oai-hr
+[2026-12-29 10:27:29.378] [smf_app] [debug] Get AMBR info from the subscription information (DNN oai-hr)
+[2026-12-29 10:27:29.378] [smf_app] [info] Find a DNN Subscription with key: 4294967041, map size 1 and 
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:29.378] [smf_app] [info] Find DNN configuration with DNN oai-hr
+[2026-12-29 10:27:29.378] [smf_app] [debug] Set the notification URI http://smf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nsmf-callback/v1/317215838/sm-policy-control-notify for the PCF to use to notify the SMF of 
+[2026-12-29 10:27:29.378] [smf_n7 ] [warning] Local PCC rules are not supported yet
+[2026-12-29 10:27:29.378] [smf_n7 ] [info] PCF SM Policy Association Creation was not successful. Continue using default rules
+[2026-12-29 10:27:29.378] [smf_app] [debug] PDU Session Type IPv4
+[2026-12-29 10:27:29.378] [smf_app] [info] Allocated UE IPv4 Addr: 0.0.0.0
+[2026-12-29 10:27:29.378] [smf_app] [debug] Send ITTI msg to SMF APP to trigger the response of Server
+[2026-12-29 10:27:29.378] [smf_app] [debug] Trigger PDU Session Create SM Context Response: Set promise with ID 4 to ready
+[2026-12-29 10:27:29.378] [smf_app] [debug] Trigger the response from SMF: Set promise with ID 4 to ready
+[2026-12-29 10:27:29.378] [smf_app] [info] Create a procedure to process this message.
+[2026-12-29 10:27:29.378] [smf_app] [info] Perform a procedure - Create SM Context Request
+[2026-12-29 10:27:29.378] [smf_app] [info] Get default QoS for a PDU Session, key 1
+[2026-12-29 10:27:29.378] [smf_app] [info] Find a DNN Subscription with key: 4294967041, map size 1 and 
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:29.378] [smf_app] [info] Find DNN configuration with DNN oai-hr
+[2026-12-29 10:27:29.378] [smf_app] [debug] Get AMBR info from the subscription information (DNN oai-hr)
+[2026-12-29 10:27:29.378] [smf_app] [info] Find a DNN Subscription with key: 4294967041, map size 1 and 
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:29.378] [smf_app] [info] Find DNN configuration with DNN oai-hr
+[2026-12-29 10:27:29.378] [smf_app] [debug] Session AMBR for the QER: ul=unset dl=unset
+[2026-12-29 10:27:29.378] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:29.378] [smf_app] [debug] UPF selection DFS: Handle UPF upf.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:29.378] [smf_app] [info] Verifying if UPF edge serves network
+[2026-12-29 10:27:29.378] [smf_app] [debug] UPF Edge: - UPF Graph Edge
+  + Interface Type.............................: N3
+  + NWI........................................: 
+  + Uplink.....................................: No
+
+[2026-12-29 10:27:29.378] [smf_app] [debug] Selection Criteria: - UPF Selection Criteria
+  + snssai:
+    - sst......................................: 1
+    - sd.......................................: ffffff
+  + DNN........................................: oai-hr
+
+[2026-12-29 10:27:29.378] [smf_app] [debug] UPF upf.5gc.mnc20.mcc999.3gppnetwork.org serves SNSSAI
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:29.378] [smf_app] [info] Successfully added UPF node: upf.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:29.378] [smf_app] [debug] Successfully added UPF graph edge for upf.5gc.mnc20.mcc999.3gppnetwork.org: - UPF Graph Edge
+  + Interface Type.............................: N3
+  + NWI........................................: 
+  + Uplink.....................................: No
+
+[2026-12-29 10:27:29.378] [smf_app] [info] Verifying if UPF edge serves network
+[2026-12-29 10:27:29.378] [smf_app] [debug] UPF Edge: - UPF Graph Edge
+  + Interface Type.............................: N6
+  + NWI........................................: 
+  + Uplink.....................................: No
+
+[2026-12-29 10:27:29.378] [smf_app] [debug] Selection Criteria: - UPF Selection Criteria
+  + snssai:
+    - sst......................................: 1
+    - sd.......................................: ffffff
+  + DNN........................................: oai-hr
+
+[2026-12-29 10:27:29.378] [smf_app] [debug] UPF upf.5gc.mnc20.mcc999.3gppnetwork.org serves SNSSAI
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:29.378] [smf_app] [debug] Successfully added UPF graph edge for upf.5gc.mnc20.mcc999.3gppnetwork.org: - UPF Graph Edge
+  + Interface Type.............................: N6
+  + NWI........................................: 
+  + Uplink.....................................: Yes
+
+[2026-12-29 10:27:29.378] [smf_app] [info] UPF selection was successful.
+[2026-12-29 10:27:29.378] [smf_app] [debug] UPF graph
+[2026-12-29 10:27:29.378] [smf_app] [debug] 
+ - Node.........................................: upf.5gc.mnc20.mcc999.3gppnetwork.org
+  + Edges
+    - UPF Graph Edge
+      + Interface Type.........................: N3
+      + NWI....................................: 
+      + Uplink.................................: No
+    - UPF Graph Edge
+      + Interface Type.........................: N6
+      + NWI....................................: 
+      + Uplink.................................: Yes
+
+[2026-12-29 10:27:29.378] [smf_app] [debug] DFS Asynch: Handle UPF upf.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:29.379] [smf_app] [info] Create PDR for FlowInfo:
+ {"flowDescription":"permit out ip from any to assigned","flowDirection":"BIDIRECTIONAL","packetFilterUsage":true}
+[2026-12-29 10:27:29.379] [smf_app] [debug] Created PDR ID, rule ID 1
+[2026-12-29 10:27:29.379] [smf_app] [debug] Created PDR ID, rule ID 2
+[2026-12-29 10:27:29.379] [smf_app] [info] Sending ITTI message 37itti_n4_session_establishment_request to task TASK_SMF_N4
+[2026-12-29 10:27:29.379] [smf_api] [debug] Got result for promise ID 4
+[2026-12-29 10:27:29.379] [smf_api] [debug] Add location header http://smf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nsmf-pdusession/v1/sm-contexts/317215838
+[2026-12-29 10:27:29.379] [smf_n4 ] [info] handle_receive(93 bytes)
+[2026-12-29 10:27:29.379] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 51 length 89
+[2026-12-29 10:27:29.379] [smf_app] [debug] Received N4 Session Establishment Response sender teid 0x1  pfcp_tx_id 5
+[2026-12-29 10:27:29.379] [smf_app] [debug] Handle N4 Session Establishment Response (PDU Session Id 5)
+[2026-12-29 10:27:29.379] [smf_app] [debug] Successfully associate PDR 1 with F-TEID ID 0x1 - IP: 192.168.71.139 (QFI: 1)
+[2026-12-29 10:27:29.379] [smf_app] [info] Home-routed PDU session: Nsmf_PDUSession_Create to H-SMF http://smf.5gc.mnc70.mcc999.3gppnetwork.org:8080/nsmf-pdusession/v1, V-UPF N9 F-TEID ID 0x2 - IP: 192.168.71.139
+[2026-12-29 10:27:29.379] [smf_sbi] [info] Send inter-PLMN request to http://smf.5gc.mnc70.mcc999.3gppnetwork.org:8080 via local SEPP http://sepp.5gc.mnc20.mcc999.3gppnetwork.org:8080
+[2026-12-29 10:27:29.379] [smf_sbi] [debug] Request body: {"anType":"3GPP_ACCESS","dnn":"oai-hr","pduSessionId":5,"ratType":"NR","requestType":"INITIAL_REQUEST","sNssai":{"sd":"ffffff","sst":1},"servingNetwork":{"mcc":"999","mnc":"20"},"supi":"imsi-999700000190126","vcnTunnelInfo":{"gtpTeid":"00000002","ipv4Addr":"192.168.71.139"},"vsmfId":"a4d81c66-d623-4390-b696-293ff839daaf","vsmfPduSessionUri":"http://smf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nsmf-pdusession/v1/vsmf-pdu-sessions/317215838"}
+[2026-12-29 10:27:29.379] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:29.387] [smf_sbi] [debug] Response code 201, body: {"hSmfInstanceId":"d5af8c9f-3a9a-4d6f-8e83-053148994e6c","hcnTunnelInfo":{"gtpTeid":"00000001","ipv4Addr":"192.168.73.139"},"pduSessionId":5,"pduSessionType":"IPV4","qosFlowsSetupList":[{"qfi":1,"qosFlowProfile":{"5qi":9,"arp":{"preemptCap":"NOT_PREEMPT","preemptVuln":"NOT_PREEMPTABLE","priorityLevel":1}}}],"sNssai":{"sd":"ffffff","sst":1},"sessionAmbr":{"downlink":"400Mbps","uplink":"200Mbps"},"sscMode":"SSC_MODE_1","ueIpv4Address":"12.2.1.130"}
+[2026-12-29 10:27:29.387] [smf_app] [info] Find DNN configuration with DNN oai-hr
+[2026-12-29 10:27:29.387] [smf_app] [info] Inserted DNN Subscription, key: 4294967041 dnn oai-hr 
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:29.387] [smf_app] [info] Home-routed PDU session created on the H-SMF: http://smf.5gc.mnc70.mcc999.3gppnetwork.org:8080/nsmf-pdusession/v1/pdu-sessions/974241685, UE IPv4 12.2.1.130, H-UPF N9 F-TEID ID 0x1 - IP: 192.168.73.139, Session AMBR UL 200Mbps DL 400Mbps, 5QI 9
+[2026-12-29 10:27:29.387] [smf_app] [info] Home-routed PDU session: UE IPv4 Address 12.2.1.130 allocated by the H-SMF
+[2026-12-29 10:27:29.387] [smf_app] [info] Get default QoS for a PDU Session, key 1
+[2026-12-29 10:27:29.387] [smf_app] [info] Find a DNN Subscription with key: 4294967041, map size 1 and 
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:29.387] [smf_app] [info] Find DNN configuration with DNN oai-hr
+[2026-12-29 10:27:29.387] [smf_app] [info] Sending ITTI message 36itti_n4_session_modification_request to task TASK_SMF_N4
+[2026-12-29 10:27:29.387] [smf_n4 ] [info] handle_receive(21 bytes)
+[2026-12-29 10:27:29.387] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 53 length 17
+[2026-12-29 10:27:29.387] [smf_app] [debug] Received N4 Session Modification Response sender teid 0x1  pfcp_tx_id 5 
+[2026-12-29 10:27:29.387] [smf_n1 ] [debug] Created new QoS rule with ID 1 and 1 packet filters
+[2026-12-29 10:27:29.387] [smf_app] [debug] Prepare a PDU Session Establishment Accept message and send to UE
+[2026-12-29 10:27:29.387] [smf_n1 ] [info] Create N1 SM Container, PDU Session Establishment Accept
+[2026-12-29 10:27:29.387] [smf_n1 ] [debug] PDU Session Establishment Accept, PDU Session Identity 0x5, Procedure Transaction Identity 0x21
+[2026-12-29 10:27:29.387] [smf_n1 ] [info] PDU_SESSION_ESTABLISHMENT_ACCEPT, encode starting...
+[2026-12-29 10:27:29.387] [smf_n1 ] [debug] PDU Session Type: 1
+[2026-12-29 10:27:29.387] [smf_n1 ] [debug] Get default values for Session-AMBR
+[2026-12-29 10:27:29.387] [smf_n1 ] [debug] Get SMF context with SUPI imsi-999700000190126
+[2026-12-29 10:27:29.387] [smf_app] [debug] Get AMBR info from the subscription information (DNN oai-hr)
+[2026-12-29 10:27:29.387] [smf_app] [info] Find a DNN Subscription with key: 4294967041, map size 1 and 
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:29.387] [smf_app] [info] Find DNN configuration with DNN oai-hr
+[2026-12-29 10:27:29.387] [common] [error] Bitrate  cannot be parsed, does not follow the specification
+[2026-12-29 10:27:29.387] [smf_app] [warning] Could not set AMBR downlink value, use default value
+[2026-12-29 10:27:29.387] [common] [error] Bitrate  cannot be parsed, does not follow the specification
+[2026-12-29 10:27:29.387] [smf_app] [warning] Could not set AMBR uplink value, use default value
+[2026-12-29 10:27:29.387] [smf_app] [error] AMBR info from the subscription information, Downlink 0x1, Uplink 0x6
+[2026-12-29 10:27:29.387] [smf_n1 ] [debug] sm_context: PDU Session Type IPV4
+[2026-12-29 10:27:29.387] [smf_n1 ] [debug] Pdu_session_type: PDU Session Type 1
+[2026-12-29 10:27:29.387] [smf_n1 ] [debug] UE IPv4 Address 12.2.1.130
+[2026-12-29 10:27:29.387] [smf_n1 ] [debug] SNSSAI SST 1, SD 16777215 (0xffffff)
+[2026-12-29 10:27:29.387] [smf_n1 ] [debug] Get SMF context with SUPI imsi-999700000190126
+[2026-12-29 10:27:29.387] [smf_n1 ] [debug] Full DNN oai-hr.mnc20.mcc999.gprs, dotted DNN oai-hrmnc20mcc999gprs
+[2026-12-29 10:27:29.387] [smf_n1 ] [debug] Size of PDU Session Establishment Accept message: 103 (octets)
+[2026-12-29 10:27:29.387] [nas] [debug] Encoding PduSessionEstablishmentAccept message
+[2026-12-29 10:27:29.387] [nas] [debug] Encoding Nas5gsmMessage
+[2026-12-29 10:27:29.387] [nas] [debug] Encoding Nas5gsmHeader
+[2026-12-29 10:27:29.387] [nas] [debug] Encoding PDU Session Identity
+[2026-12-29 10:27:29.387] [nas] [debug] Encoded PDU Session Identity, len (1)
+[2026-12-29 10:27:29.387] [nas] [debug] Encoding Procedure Transaction Identity
+[2026-12-29 10:27:29.387] [nas] [debug] Encoded Procedure Transaction Identity, len (1)
+[2026-12-29 10:27:29.387] [nas] [debug] Encoded Nas5gsmHeader (len 4 octets)
+[2026-12-29 10:27:29.387] [nas] [debug] Encoded Nas5gsmMessage (len 4 octets)
+[2026-12-29 10:27:29.387] [nas] [debug] Encoded Type1NasIeFormatTv len 0
+[2026-12-29 10:27:29.387] [nas] [debug] Encoding QoS Rules
+[2026-12-29 10:27:29.387] [nas] [debug] Encoding QosRule
+[2026-12-29 10:27:29.387] [nas] [debug] Encoded QosRule, len (9)
+[2026-12-29 10:27:29.387] [nas] [debug] Encoded QoS Rules, len (11)
+[2026-12-29 10:27:29.387] [nas] [debug] Encoding Session-AMBR
+[2026-12-29 10:27:29.387] [nas] [debug] Encoded Session-AMBR, len (7)
+[2026-12-29 10:27:29.387] [nas] [debug] IE 5GSM Cause is not available
+[2026-12-29 10:27:29.387] [nas] [debug] Encoding PDU Address
+[2026-12-29 10:27:29.387] [nas] [debug] Encoded PDU Address, len (7)
+[2026-12-29 10:27:29.387] [nas] [debug] IE GPRS Timer is not available
+[2026-12-29 10:27:29.387] [nas] [debug] Encoding S-NSSAI
+[2026-12-29 10:27:29.387] [nas] [debug] Encoded header S-NSSAI, len (2)
+[2026-12-29 10:27:29.387] [nas] [debug] Encoded S-NSSAI, len (3)
+[2026-12-29 10:27:29.387] [nas] [debug] Encoded Type1NasIeFormatTv, len (1)
+[2026-12-29 10:27:29.387] [nas] [debug] IE EAP Message is not available
+[2026-12-29 10:27:29.387] [nas] [debug] Encoding QoS Flow Descriptions
+[2026-12-29 10:27:29.387] [nas] [debug] Encoding QosFlowDescription
+[2026-12-29 10:27:29.387] [nas] [debug] Encoding QosFlowDescriptionParameter
+[2026-12-29 10:27:29.387] [nas] [debug] Encoded QosFlowDescriptionParameter, len (3)
+[2026-12-29 10:27:29.387] [nas] [debug] Encoded QosFlowDescription, len (6)
+[2026-12-29 10:27:29.387] [nas] [debug] Encoded QoS Flow Descriptions, len (9)
+[2026-12-29 10:27:29.387] [nas] [debug] Encoding Extended Protocol Configuration Options
+[2026-12-29 10:27:29.387] [nas] [debug] Encoded Extended Protocol Configuration Options, len (33)
+[2026-12-29 10:27:29.387] [nas] [debug] Encoding DNN
+[2026-12-29 10:27:29.387] [nas] [debug] Encoded DNN, len (27)
+[2026-12-29 10:27:29.387] [nas] [debug] Encoded PduSessionEstablishmentAccept message len (103)
+[2026-12-29 10:27:29.387] [common] [debug] Buffer Data:
+2e 05 21 c2 11 00 09 01 00 06 31 21 01 01 ff 01 06 06 00 01 06 00 01 29 05 01 0c 02 01 82 22 01 01 81 79 00 06 01 20 41 01 01 09 7b 00 1e 80 80 21 0a 03 01 00 0a 81 06 08 08 08 08 00 0d 04 08 08 08 08 00 05 01 02 00 10 02 05 dc 25 19 06 6f 61 69 2d 68 72 05 6d 6e 63 32 30 06 6d 63 63 39 39 39 04 67 70 72 73 
+[2026-12-29 10:27:29.387] [common] [debug] Data input
+2e 05 21 c2 11 00 09 01 00 06 31 21 01 01 ff 01 06 06 00 01 06 00 01 29 05 01 0c 02 01 82 22 01 01 81 79 00 06 01 20 41 01 01 09 7b 00 1e 80 80 21 0a 03 01 00 0a 81 06 08 08 08 08 00 0d 04 08 08 08 08 00 05 01 02 00 10 02 05 dc 25 19 06 6f 61 69 2d 68 72 05 6d 6e 63 32 30 06 6d 63 63 39 39 39 04 67 70 72 73 
+[2026-12-29 10:27:29.387] [smf_n2 ] [info] Create N2 SM Information, PDU Session Resource Setup Request Transfer
+[2026-12-29 10:27:29.387] [smf_n2 ] [info] Create N2 SM Information, PDU Session Resource Setup Request Transfer
+[2026-12-29 10:27:29.387] [smf_n2 ] [debug] UL F-TEID, TEID 0x1, IP Address 192.168.71.139
+[2026-12-29 10:27:29.387] [smf_n2 ] [info] QoS parameters: QFI 1, 5QI: 9, Priority level 0, ARP priority level 1
+[2026-12-29 10:27:29.387] [smf_n2 ] [debug] Get SMF context with SUPI imsi-999700000190126
+[2026-12-29 10:27:29.387] [smf_app] [debug] Get AMBR info from the subscription information (DNN oai-hr)
+[2026-12-29 10:27:29.387] [smf_app] [info] Find a DNN Subscription with key: 4294967041, map size 1 and 
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:29.387] [smf_app] [info] Find DNN configuration with DNN oai-hr
+[2026-12-29 10:27:29.387] [common] [error] Bitrate  cannot be parsed, does not follow the specification
+[2026-12-29 10:27:29.387] [smf_app] [warning] Could not set AMBR downlink value, use default value
+[2026-12-29 10:27:29.387] [common] [error] Bitrate  cannot be parsed, does not follow the specification
+[2026-12-29 10:27:29.387] [smf_app] [warning] Could not set AMBR uplink value, use default value
+[2026-12-29 10:27:29.387] [smf_app] [error] AMBR info from the subscription information, Downlink 0x1, Uplink 0x6
+[2026-12-29 10:27:29.387] [smf_n2 ] [debug] PDU Session Type: 1 
+[2026-12-29 10:27:29.387] [smf_n2 ] [info] QoS parameters: QFI 1, ARP priority level 1, qos_flow.qos_profile.arp.preempt_cap NOT_PREEMPT, qos_flow.qos_profile.arp.preempt_vuln NOT_PREEMPTABLE
+PDUSessionResourceSetupRequestTransfer ::= {
+    protocolIEs: ProtocolIE-Container ::= {
+        PDUSessionResourceSetupRequestTransferIEs ::= {
+            id: 130
+            criticality: 0 (reject)
+            value: PDUSessionAggregateMaximumBitRate ::= {
+                pDUSessionAggregateMaximumBitRateDL: 1048576
+                pDUSessionAggregateMaximumBitRateUL: 1048576
+            }
+        }
+        PDUSessionResourceSetupRequestTransferIEs ::= {
+            id: 139
+            criticality: 0 (reject)
+            value: GTPTunnel ::= {
+                transportLayerAddress: C0 A8 47 8B
+                gTP-TEID: 00 00 00 01
+            }
+        }
+        PDUSessionResourceSetupRequestTransferIEs ::= {
+            id: 134
+            criticality: 0 (reject)
+            value: 0 (ipv4)
+        }
+        PDUSessionResourceSetupRequestTransferIEs ::= {
+            id: 136
+            criticality: 0 (reject)
+            value: QosFlowSetupRequestList ::= {
+                QosFlowSetupRequestItem ::= {
+                    qosFlowIdentifier: 1
+                    qosFlowLevelQosParameters: QosFlowLevelQosParameters ::= {
+                        qosCharacteristics: NonDynamic5QIDescriptor ::= {
+                            fiveQI: 9
+                        }
+                        allocationAndRetentionPriority: AllocationAndRetentionPriority ::= {
+                            priorityLevelARP: 1
+                            pre-emptionCapability: 0 (shall-not-trigger-pre-emption)
+                            pre-emptionVulnerability: 0 (not-pre-emptable)
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+[2026-12-29 10:27:29.387] [ngap] [debug] Decoded ASN.1 message PDUSessionResourceSetupRequestTransfer
+[2026-12-29 10:27:29.388] [ngap] [debug] Encoded message size ( 45 )
+[2026-12-29 10:27:29.388] [common] [debug] N2 SM Buffer Data:
+00 00 04 00 82 00 08 08 10 00 00 20 10 00 00 00 8b 00 0a 01 f0 c0 a8 47 8b 00 00 00 01 00 86 00 01 00 00 88 00 07 00 01 00 00 09 00 00 
+[2026-12-29 10:27:29.388] [common] [debug] Data input
+00 00 04 00 82 00 08 08 10 00 00 20 10 00 00 00 8b 00 0a 01 f0 c0 a8 47 8b 00 00 00 01 00 86 00 01 00 00 88 00 07 00 01 00 00 09 00 00 
+[2026-12-29 10:27:29.388] [smf_app] [debug] N1N2MessageTransfer will be sent to AMF with URL: http://192.168.71.137:8080/namf-comm/v1/ue-contexts/imsi-999700000190126/n1-n2-messages
+[2026-12-29 10:27:29.388] [smf_app] [info] Sending ITTI message N11_SESSION_CREATE_SM_CONTEXT_RESPONSE to task TASK_SMF_APP
+[2026-12-29 10:27:29.388] [smf_app] [info] Handle N4 Session Modification Response
+[2026-12-29 10:27:29.388] [smf_sbi] [debug] Send Communication_N1N2MessageTransfer to AMF (HTTP version 2)
+[2026-12-29 10:27:29.388] [common] [debug] Input string (206 bytes): 2e0521c211000901000631210101ff01060600010600012905010c020182220101817900060120410101097b001e8080210a0301000a810608080808000d04080808080005010200100205dc2519066f61692d6872056d6e633230066d63633939390467707273 
+[2026-12-29 10:27:29.388] [common] [debug] Data (formatted):
+ 2e  05  21  c2  11  00  09  01  00  06  31  21  01  01  ff  01  06  06  00  01  06  00  01  29  05  01  0c  02  01  82  22  01  01  81  79  00  06  01  20  41  01  01  09  7b  00  1e  80  80  21  0a  03  01  00  0a  81  06  08  08  08  08  00  0d  04  08  08  08  08  00  05  01  02  00  10  02  05  dc  25  19  06  6f  61  69  2d  68  72  05  6d  6e  63  32  30  06  6d  63  63  39  39  39  04  67  70  72  73 
+[2026-12-29 10:27:29.388] [common] [debug] Input string (90 bytes): 000004008200080810000020100000008b000a01f0c0a8478b0000000100860001000088000700010000090000 
+[2026-12-29 10:27:29.388] [common] [debug] Data (formatted):
+ 00  00  04  00  82  00  08  08  10  00  00  20  10  00  00  00  8b  00  0a  01  f0  c0  a8  47  8b  00  00  00  01  00  86  00  01  00  00  88  00  07  00  01  00  00  09  00  00 
+[2026-12-29 10:27:29.388] [smf_sbi] [debug] Send Communication_N1N2MessageTransfer to AMF, body ------Boundary
+Content-Type: application/json
+
+{"n1MessageContainer":{"n1MessageClass":"SM","n1MessageContent":{"contentId":"n1SmMsg"}},"n1n2FailureTxfNotifURI":"http://smf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nsmf-pdusession/v1/callback/N1N2MsgTxfrFailureNotification/imsi-999700000190126","n2InfoContainer":{"n2InformationClass":"SM","smInfo":{"n2InfoContent":{"ngapData":{"contentId":"n2msg"},"ngapIeType":"PDU_RES_SETUP_REQ"},"pduSessionId":5,"sNssai":{"sd":"ffffff","sst":1}}},"pduSessionId":5}
+------Boundary
+Content-Type: application/vnd.3gpp.5gnas
+Content-Id: n1SmMsg
+
+.!�
+[2026-12-29 10:27:29.388] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:29.388] [smf_sbi] [debug] Response data {"cause":"N1_N2_TRANSFER_INITIATED"}
+[2026-12-29 10:27:29.388] [smf_sbi] [debug] Response from AMF, Http Code: 200, cause "N1_N2_TRANSFER_INITIATED"
+[2026-12-29 10:27:29.388] [smf_app] [info] Process N1N2MessageTransfer Response
+[2026-12-29 10:27:29.388] [smf_app] [info] PDU_SESSION_ESTABLISHMENT_UE_REQUESTED
+[2026-12-29 10:27:29.388] [smf_app] [info] Update PDU Session Status
+[2026-12-29 10:27:29.388] [smf_app] [debug] Retrieve SMF context with SUPI imsi-999700000190126
+[2026-12-29 10:27:29.388] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:29.388] [smf_app] [info] Set PDU Session Status to PDU Session Status Establishment Pending
+[2026-12-29 10:27:29.388] [smf_app] [info] Set PDU Session Status to PDU Session Status Establishment Pending
+[2026-12-29 10:27:29.388] [smf_app] [info] Update UpCnx_State
+[2026-12-29 10:27:29.388] [smf_app] [debug] Retrieve SMF context with SUPI imsi-999700000190126
+[2026-12-29 10:27:29.388] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:29.388] [smf_app] [info] Set upCnxState to UPCNX_STATE_DEACTIVATED
+[2026-12-29 10:27:29.388] [smf_app] [info] Set PDU Session UpCnxState to UPCNX_STATE_DEACTIVATED
+[2026-12-29 10:27:29.388] [smf_app] [debug] Got successful response from AMF (response code 200), set session status to PDU Session Status Establishment Pending
+[2026-12-29 10:27:29.410] [smf_api] [debug] 
+[2026-12-29 10:27:29.410] [smf_api] [info] Received a SM context update request from AMF.
+[2026-12-29 10:27:29.410] [smf_api] [debug] Message content 
+ ------Boundary
+Content-Type: application/json
+
+{"n2SmInfo":{"contentId":"n2msg"},"n2SmInfoType":"PDU_RES_SETUP_RSP"}
+------Boundary
+Content-Type: application/vnd.3gpp.ngap
+Content-Id: n2msg
+
+
+[2026-12-29 10:27:29.410] [smf_api] [info] smf_ref 317215838, method modify
+[2026-12-29 10:27:29.410] [smf_api] [info] Handle Update SM Context Request from AMF
+[2026-12-29 10:27:29.410] [common] [debug] Parsing the message with the Simple Parser
+[2026-12-29 10:27:29.410] [common] [debug] Boundary: ----Boundary
+[2026-12-29 10:27:29.410] [common] [debug] Content Type: application/json
+[2026-12-29 10:27:29.410] [common] [debug] Content Id: root
+[2026-12-29 10:27:29.410] [common] [debug] Body: {"n2SmInfo":{"contentId":"n2msg"},"n2SmInfoType":"PDU_RES_SETUP_RSP"}
+[2026-12-29 10:27:29.410] [common] [debug] Content Type: application/vnd.3gpp.ngap
+[2026-12-29 10:27:29.410] [common] [debug] Content Id: n2msg
+[2026-12-29 10:27:29.410] [common] [debug] Body: 
+[2026-12-29 10:27:29.410] [smf_api] [debug] Number of MIME parts 2
+[2026-12-29 10:27:29.410] [smf_api] [debug] N2 SM information is set
+[2026-12-29 10:27:29.410] [smf_api] [info] Handle PDU Session Update SM Context Request.
+[2026-12-29 10:27:29.410] [smf_api] [info] Received a PDUSession_UpdateSMContext Request from AMF.
+[2026-12-29 10:27:29.410] [smf_app] [debug] Convert SmContextUpdateMessage (OpenAPI) to PDUSession_UpdateSMContext
+[2026-12-29 10:27:29.410] [smf_app] [debug] N2 SM Information 
+[2026-12-29 10:27:29.410] [smf_api] [debug] Promise ID generated 6
+[2026-12-29 10:27:29.410] [smf_app] [info] Handle a PDU Session Update SM Context Request (HTTP version 2)
+[2026-12-29 10:27:29.410] [smf_app] [debug] Retrieve SMF context with SUPI imsi-999700000190126
+[2026-12-29 10:27:29.410] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:29.410] [smf_app] [info] Handle a PDU Session Update SM Context Request message from an AMF (HTTP version 2)
+[2026-12-29 10:27:29.410] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:29.410] [smf_app] [info] PDU Session Resource Setup Response Transfer
+[2026-12-29 10:27:29.410] [smf_n2 ] [info] Decode NGAP message (PDUSessionResourceSetupResponseTransfer) from N2 SM Information
+[2026-12-29 10:27:29.410] [common] [debug] Content:
+00 03 e0 c0 a8 47 8c 6e 81 da 4a 00 01 
+[2026-12-29 10:27:29.410] [ngap] [debug] Decoded successfully
+[2026-12-29 10:27:29.410] [ngap] [debug] rc.consumed to decode 13
+[2026-12-29 10:27:29.410] [smf_app] [debug] DL GTP F-TEID (AN F-TEID) 0x6e81da4a 
+[2026-12-29 10:27:29.410] [smf_app] [debug] uPTransportLayerInformation (AN IP Addr) 192.168.71.140
+[2026-12-29 10:27:29.410] [smf_app] [debug] QoSFlowPerTNLInformation, AssociatedQosFlowList, QFI 1
+[2026-12-29 10:27:29.410] [smf_app] [info] PDU Session Establishment Request, processing N2 SM Information
+[2026-12-29 10:27:29.410] [smf_app] [info] Perform a procedure - Update SM Context Request
+[2026-12-29 10:27:29.410] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:29.410] [smf_app] [debug] DFS Asynch: Handle UPF upf.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:29.410] [smf_app] [debug] Checking if QFI 1 is served in edges
+[2026-12-29 10:27:29.410] [smf_app] [debug] Checking if QFI 1 is served in edges
+[2026-12-29 10:27:29.410] [smf_app] [debug] Session procedure type: PDU_SESSION_ESTABLISHMENT_UE_REQUESTED
+[2026-12-29 10:27:29.410] [smf_app] [debug] Send N4 Session Modification Request
+[2026-12-29 10:27:29.410] [smf_app] [debug] Checking if QFI 1 is served in edges
+[2026-12-29 10:27:29.410] [smf_app] [debug] Checking if QFI 1 is served in edges
+[2026-12-29 10:27:29.410] [smf_app] [info] Sending ITTI message 36itti_n4_session_modification_request to task TASK_SMF_N4
+[2026-12-29 10:27:29.410] [smf_n4 ] [info] handle_receive(21 bytes)
+[2026-12-29 10:27:29.410] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 53 length 17
+[2026-12-29 10:27:29.410] [smf_app] [debug] Received N4 Session Modification Response sender teid 0x1  pfcp_tx_id 7 
+[2026-12-29 10:27:29.410] [smf_app] [info] Handle N4 Session Modification Response (PDU Session Id 5)
+[2026-12-29 10:27:29.410] [smf_app] [debug] Checking if QFI 1 is served in edges
+[2026-12-29 10:27:29.410] [smf_app] [debug] Checking if QFI 1 is served in edges
+[2026-12-29 10:27:29.410] [smf_app] [debug] Session procedure type: PDU_SESSION_ESTABLISHMENT_UE_REQUESTED
+[2026-12-29 10:27:29.410] [smf_app] [debug] UPF graph in SMF finished
+[2026-12-29 10:27:29.410] [smf_n1 ] [debug] Created new QoS rule with ID 1 and 1 packet filters
+[2026-12-29 10:27:29.410] [smf_app] [info] PDU Session Establishment Request (UE-Initiated)
+[2026-12-29 10:27:29.410] [smf_app] [info] Set PDU Session Status to PDU Session Status Active
+[2026-12-29 10:27:29.410] [smf_app] [info] Set upCnxState to UPCNX_STATE_ACTIVATED
+[2026-12-29 10:27:29.410] [smf_app] [info] SMF context: 
+ 
+SMF CONTEXT:
+SUPI:				imsi-999700000190126
+PDU SESSION:				
+	PDU Session ID:			5
+	DNN:			oai-hr
+	S-NSSAI:			sst, sd: 1, ffffff
+	PDN type:		IPV4
+	PAA IPv4:		12.2.1.130
+	Default QFI:		No QFI available
+	SEID:			1
+	N3:
+- UPF Graph Edge
+  + Interface Type.............................: N3
+  + NWI........................................: 
+  + Uplink.....................................: No
+  + PDR ID.....................................: 1
+  + FAR ID.....................................: 2
+
+
+[2026-12-29 10:27:29.410] [smf_app] [debug] Send request to N11 to triger FlexCN, SMF Context ID 0x12e8545e 
+[2026-12-29 10:27:29.410] [smf_app] [debug] Get PDU Session information related to SMF Context ID 0x12e8545e 
+[2026-12-29 10:27:29.410] [smf_app] [debug] Get PDU Session information related to SMF Context ID 0x12e8545e 
+[2026-12-29 10:27:29.410] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:29.410] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:29.410] [smf_app] [debug] Send request to N11 to triger FlexCN (Event Exposure), SUPI imsi-999700000190126 , PDU Session ID 5, HTTP version 1
+[2026-12-29 10:27:29.410] [smf_app] [debug] No subscription available for this event
+[2026-12-29 10:27:29.410] [smf_app] [debug] Send request to N11 to triger FlexCN, SMF Context ID 0x12e8545e 
+[2026-12-29 10:27:29.410] [smf_app] [debug] Get PDU Session information related to SMF Context ID 0x12e8545e 
+[2026-12-29 10:27:29.410] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:29.410] [smf_app] [debug] No subscription available for this event
+[2026-12-29 10:27:29.410] [smf_app] [debug] Send request to N11 to triger FlexCN, SMF Context ID 0x12e8545e 
+[2026-12-29 10:27:29.410] [smf_app] [debug] Get PDU Session information related to SMF Context ID 0x12e8545e 
+[2026-12-29 10:27:29.410] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:29.410] [smf_app] [debug] No subscription available for this event
+[2026-12-29 10:27:29.410] [smf_app] [debug] Send request to N11 to triger pdusesest, SMF Context ID 0x12e8545e 
+[2026-12-29 10:27:29.410] [smf_app] [debug] Get PDU Session information related to SMF Context ID 0x12e8545e 
+[2026-12-29 10:27:29.410] [smf_app] [debug] Get PDU Session information related to SMF Context ID 0x12e8545e 
+[2026-12-29 10:27:29.410] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:29.410] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:29.410] [smf_app] [debug] Send request to N11 to triger PDU_SES_EST (Event Exposure), SUPI imsi-999700000190126, PDU Session ID 5, HTTP version 1
+[2026-12-29 10:27:29.410] [smf_app] [debug] No subscription available for this event
+[2026-12-29 10:27:29.410] [smf_app] [debug] Send request to N11 to triger FlexCN, SMF Context ID 0x12e8545e 
+[2026-12-29 10:27:29.410] [smf_app] [debug] Get PDU Session information related to SMF Context ID 0x12e8545e 
+[2026-12-29 10:27:29.410] [smf_app] [debug] Get PDU Session information related to SMF Context ID 0x12e8545e 
+[2026-12-29 10:27:29.410] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:29.410] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:29.410] [smf_app] [debug] Send request to N11 to triger FlexCN (Event Exposure), SUPI imsi-999700000190126, PDU Session ID 5, HTTP version  1
+[2026-12-29 10:27:29.410] [smf_app] [debug] No subscription available for this event
+[2026-12-29 10:27:29.410] [smf_app] [info] Sending ITTI message N11_SESSION_UPDATE_SM_CONTEXT_RESPONSE to task TASK_SMF_APP
+[2026-12-29 10:27:29.410] [smf_app] [info] Handle N4 Session Modification Response
+[2026-12-29 10:27:29.410] [smf_app] [debug] PDU Session Update SM Context: Set promise with ID 6 to ready
+[2026-12-29 10:27:29.410] [smf_app] [debug] Trigger the response from SMF: Set promise with ID 6 to ready
+[2026-12-29 10:27:29.410] [smf_api] [debug] Got result for promise ID 6
+[2026-12-29 10:27:29.410] [smf_api] [debug] Json data {"cause":255}
+[2026-12-29 10:27:30.465] [smf_app] [info] TIME-OUT event timer id 8
+[2026-12-29 10:27:30.465] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+[2026-12-29 10:27:30.465] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+[2026-12-29 10:27:30.465] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+[2026-12-29 10:27:30.465] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/a4d81c66-d623-4390-b696-293ff839daaf
+[2026-12-29 10:27:30.465] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:30.467] [smf_sbi] [debug] Response data 
+[2026-12-29 10:27:30.467] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+[2026-12-29 10:27:30.467] [smf_sbi] [debug] NF Update, response from NRF: 
+ 
+[2026-12-29 10:27:30.467] [smf_app] [debug] NF Update NF response
+[2026-12-29 10:27:30.467] [smf_app] [debug] SMF has successfully registered to NRF.
+[2026-12-29 10:27:30.467] [smf_app] [debug] Set NRF Heartbeat timer (10)
+[2026-12-29 10:27:31.415] [smf_n4 ] [info] TIME-OUT event timer id 12
+[2026-12-29 10:27:31.415] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9398732145197715671 starting
+[2026-12-29 10:27:31.415] [smf_n4 ] [info] handle_receive(16 bytes)
+[2026-12-29 10:27:31.415] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+[2026-12-29 10:27:34.379] [smf_n4 ] [info] TIME-OUT event timer id 14
+[2026-12-29 10:27:34.387] [smf_n4 ] [info] TIME-OUT event timer id 16
+[2026-12-29 10:27:34.410] [smf_n4 ] [info] TIME-OUT event timer id 18
+[2026-12-29 10:27:36.415] [smf_n4 ] [info] TIME-OUT event timer id 22
+[2026-12-29 10:27:40.467] [smf_app] [info] TIME-OUT event timer id 19
+[2026-12-29 10:27:40.467] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+[2026-12-29 10:27:40.467] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+[2026-12-29 10:27:40.467] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+[2026-12-29 10:27:40.467] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/a4d81c66-d623-4390-b696-293ff839daaf
+[2026-12-29 10:27:40.467] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:40.468] [smf_sbi] [debug] Response data 
+[2026-12-29 10:27:40.468] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+[2026-12-29 10:27:40.468] [smf_sbi] [debug] NF Update, response from NRF: 
+ 
+[2026-12-29 10:27:40.468] [smf_app] [debug] NF Update NF response
+[2026-12-29 10:27:40.468] [smf_app] [debug] SMF has successfully registered to NRF.
+[2026-12-29 10:27:40.468] [smf_app] [debug] Set NRF Heartbeat timer (10)
+[2026-12-29 10:27:40.775] [smf_api] [debug] 
+[2026-12-29 10:27:40.775] [smf_api] [info] Received a SM context update request from AMF.
+[2026-12-29 10:27:40.775] [smf_api] [debug] Message content 
+ ------Boundary
+Content-Type: application/json
+
+{"n1SmMsg":{"contentId":"n1SmMsg"}}
+------Boundary
+Content-Type: application/vnd.3gpp.5gnas
+Content-Id: n1SmMsg
+
+."�
+------Boundary--
+
+[2026-12-29 10:27:40.775] [smf_api] [info] smf_ref 317215838, method modify
+[2026-12-29 10:27:40.775] [smf_api] [info] Handle Update SM Context Request from AMF
+[2026-12-29 10:27:40.775] [common] [debug] Parsing the message with the Simple Parser
+[2026-12-29 10:27:40.775] [common] [debug] Boundary: ----Boundary
+[2026-12-29 10:27:40.775] [common] [debug] Content Type: application/json
+[2026-12-29 10:27:40.775] [common] [debug] Content Id: root
+[2026-12-29 10:27:40.775] [common] [debug] Body: {"n1SmMsg":{"contentId":"n1SmMsg"}}
+[2026-12-29 10:27:40.775] [common] [debug] Content Type: application/vnd.3gpp.5gnas
+[2026-12-29 10:27:40.775] [common] [debug] Content Id: n1SmMsg
+[2026-12-29 10:27:40.775] [common] [debug] Body: ."�
+[2026-12-29 10:27:40.775] [smf_api] [debug] Number of MIME parts 2
+[2026-12-29 10:27:40.775] [smf_api] [debug] N1 SM message is set
+[2026-12-29 10:27:40.775] [smf_api] [info] Handle PDU Session Update SM Context Request.
+[2026-12-29 10:27:40.775] [smf_api] [info] Received a PDUSession_UpdateSMContext Request from AMF.
+[2026-12-29 10:27:40.775] [smf_app] [debug] Convert SmContextUpdateMessage (OpenAPI) to PDUSession_UpdateSMContext
+[2026-12-29 10:27:40.775] [smf_app] [debug] N1 SM message ."�
+[2026-12-29 10:27:40.775] [smf_api] [debug] Promise ID generated 9
+[2026-12-29 10:27:40.775] [smf_app] [info] Handle a PDU Session Update SM Context Request (HTTP version 2)
+[2026-12-29 10:27:40.775] [smf_app] [debug] Retrieve SMF context with SUPI imsi-999700000190126
+[2026-12-29 10:27:40.775] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:40.775] [smf_app] [info] Handle a PDU Session Update SM Context Request message from an AMF (HTTP version 2)
+[2026-12-29 10:27:40.775] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:40.775] [smf_n1 ] [info] Decode NAS message from N1 SM Container.
+Content:  2e  05  22  d1 
+[2026-12-29 10:27:40.775] [nas] [debug] Decoding Nas5gsmMessage
+[2026-12-29 10:27:40.775] [nas] [debug] Decoding Nas5gsmHeader
+[2026-12-29 10:27:40.775] [nas] [debug] Decoding PDU Session Identity
+[2026-12-29 10:27:40.775] [nas] [debug] Decoded value 0x5
+[2026-12-29 10:27:40.775] [nas] [debug] Decoded PDU Session Identity, len (1)
+[2026-12-29 10:27:40.775] [nas] [debug] Decoding Procedure Transaction Identity
+[2026-12-29 10:27:40.775] [nas] [debug] Decoded value 0x22
+[2026-12-29 10:27:40.775] [nas] [debug] Decoded Procedure Transaction Identity, len (1)
+[2026-12-29 10:27:40.775] [nas] [debug] Decoded Nas5gsmHeader len (4 octets)
+[2026-12-29 10:27:40.775] [nas] [debug] Decoded Nas5gsmMessage len (4 octets)
+[2026-12-29 10:27:40.775] [nas] [debug] Decoding PduSessionReleaseRequest message
+[2026-12-29 10:27:40.775] [nas] [debug] Decoding Nas5gsmMessage
+[2026-12-29 10:27:40.775] [nas] [debug] Decoding Nas5gsmHeader
+[2026-12-29 10:27:40.775] [nas] [debug] Decoding PDU Session Identity
+[2026-12-29 10:27:40.775] [nas] [debug] Decoded value 0x5
+[2026-12-29 10:27:40.775] [nas] [debug] Decoded PDU Session Identity, len (1)
+[2026-12-29 10:27:40.775] [nas] [debug] Decoding Procedure Transaction Identity
+[2026-12-29 10:27:40.775] [nas] [debug] Decoded value 0x22
+[2026-12-29 10:27:40.775] [nas] [debug] Decoded Procedure Transaction Identity, len (1)
+[2026-12-29 10:27:40.775] [nas] [debug] Decoded Nas5gsmHeader len (4 octets)
+[2026-12-29 10:27:40.775] [nas] [debug] Decoded Nas5gsmMessage len (4 octets)
+[2026-12-29 10:27:40.775] [nas] [debug] First option IEI (0x0)
+[2026-12-29 10:27:40.775] [nas] [debug] Decoded PduSessionReleaseRequest message len (4)
+[2026-12-29 10:27:40.775] [smf_app] [debug] PDU_SESSION_RELEASE_REQUEST
+[2026-12-29 10:27:40.775] [smf_app] [info] PDU Session Release (UE-Initiated), processing N1 SM Information
+[2026-12-29 10:27:40.775] [smf_app] [info] PTI 34
+[2026-12-29 10:27:40.775] [smf_app] [info] Release SM Context Request
+[2026-12-29 10:27:40.775] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:40.775] [smf_app] [debug] DFS Asynch: Handle UPF upf.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:40.775] [smf_app] [info] Sending ITTI message 32itti_n4_session_deletion_request to task TASK_SMF_N4
+[2026-12-29 10:27:40.775] [smf_n4 ] [info] handle_receive(21 bytes)
+[2026-12-29 10:27:40.775] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 55 length 17
+[2026-12-29 10:27:40.775] [smf_app] [debug] Received N4 Session Deletion Response sender teid 0x1  pfcp_tx_id A 
+[2026-12-29 10:27:40.775] [smf_app] [info] Handle itti_n4_session_deletion_response (Release SM Context Request): pdu-session-id 5
+[2026-12-29 10:27:40.775] [smf_app] [debug] UPF graph in SMF finished
+[2026-12-29 10:27:40.775] [smf_app] [info] PDU Session Release SM Context accepted by UPFs
+[2026-12-29 10:27:40.775] [smf_app] [info] PDU Session Release UE-initiated (Step 1))
+[2026-12-29 10:27:40.775] [smf_n1 ] [info] Create N1 SM Container, PDU Session Release Command
+[2026-12-29 10:27:40.775] [smf_n1 ] [debug] PDU Session Release Command, PDU Session Identity 0x5, Procedure Transaction Identity 0x22
+[2026-12-29 10:27:40.775] [smf_n1 ] [debug] Size of PDU Session Release Command message: 5 (octets)
+[2026-12-29 10:27:40.775] [nas] [debug] Encoding PduSessionReleaseCommand message
+[2026-12-29 10:27:40.775] [nas] [debug] Encoding Nas5gsmMessage
+[2026-12-29 10:27:40.775] [nas] [debug] Encoding Nas5gsmHeader
+[2026-12-29 10:27:40.775] [nas] [debug] Encoding PDU Session Identity
+[2026-12-29 10:27:40.775] [nas] [debug] Encoded PDU Session Identity, len (1)
+[2026-12-29 10:27:40.775] [nas] [debug] Encoding Procedure Transaction Identity
+[2026-12-29 10:27:40.775] [nas] [debug] Encoded Procedure Transaction Identity, len (1)
+[2026-12-29 10:27:40.775] [nas] [debug] Encoded Nas5gsmHeader (len 4 octets)
+[2026-12-29 10:27:40.775] [nas] [debug] Encoded Nas5gsmMessage (len 4 octets)
+[2026-12-29 10:27:40.775] [nas] [debug] Encoding 5GSM Cause
+[2026-12-29 10:27:40.775] [nas] [debug] Encoded 5GSM Cause, len (1)
+[2026-12-29 10:27:40.775] [nas] [debug] IE GPRS Timer 3 is not available
+[2026-12-29 10:27:40.775] [nas] [debug] IE EAP Message is not available
+[2026-12-29 10:27:40.775] [nas] [debug] IE 5GSM congestion re-attempt indicator is not available
+[2026-12-29 10:27:40.775] [nas] [debug] IE Extended Protocol Configuration Options is not available
+[2026-12-29 10:27:40.775] [nas] [debug] Encoded PduSessionReleaseCommand message len (5)
+[2026-12-29 10:27:40.775] [common] [debug] Buffer Data:
+2e 05 22 d3 24 
+[2026-12-29 10:27:40.775] [common] [debug] Data input
+2e 05 22 d3 24 
+[2026-12-29 10:27:40.775] [smf_n2 ] [debug] Create N2 SM Information: NGAP PDU Session Resource Release Command Transfer
+PDUSessionResourceReleaseCommandTransfer ::= {
+    cause: 1 (txnrelocoverall-expiry)
+}
+[2026-12-29 10:27:40.776] [ngap] [debug] Decoded ASN.1 message PDUSessionResourceReleaseCommandTransfer
+[2026-12-29 10:27:40.776] [ngap] [debug] Encoded message size ( 2 )
+[2026-12-29 10:27:40.776] [common] [debug] N2 SM Buffer Data:
+00 10 
+[2026-12-29 10:27:40.776] [common] [debug] Data input
+00 10 
+[2026-12-29 10:27:40.776] [smf_app] [info] Set PDU Session Status to PDU Session Status Inactive Pending
+[2026-12-29 10:27:40.776] [smf_app] [info] Set upCnxState to UPCNX_STATE_DEACTIVATED
+[2026-12-29 10:27:40.776] [smf_app] [info] Sending ITTI message N11_SESSION_RELEASE_SM_CONTEXT_RESPONSE to task TASK_SMF_APP
+[2026-12-29 10:27:40.776] [smf_app] [info] Handle N4 Session Deletion Response
+[2026-12-29 10:27:40.776] [smf_app] [debug] PDU Session Release SM Context: Set promise with ID 9 to ready
+[2026-12-29 10:27:40.776] [smf_app] [debug] Trigger the response from SMF: Set promise with ID 9 to ready
+[2026-12-29 10:27:40.776] [smf_api] [debug] Got result for promise ID 9
+[2026-12-29 10:27:40.776] [smf_api] [debug] Json data {"n1SmMsg":{"contentId":"n1SmMsg"},"n2SmInfo":{"contentId":"n2msg"},"n2SmInfoType":"PDU_RES_REL_CMD"}
+[2026-12-29 10:27:40.776] [common] [debug] Input string (10 bytes): 2e0522d324 
+[2026-12-29 10:27:40.776] [common] [debug] Data (formatted):
+ 2e  05  22  d3  24 
+[2026-12-29 10:27:40.776] [common] [debug] Input string (4 bytes): 0010 
+[2026-12-29 10:27:40.776] [common] [debug] Data (formatted):
+ 00  10 
+[2026-12-29 10:27:40.875] [smf_api] [debug] 
+[2026-12-29 10:27:40.875] [smf_api] [info] Received a SM context update request from AMF.
+[2026-12-29 10:27:40.875] [smf_api] [debug] Message content 
+ ------Boundary
+Content-Type: application/json
+
+{"n2SmInfo":{"contentId":"n2msg"},"n2SmInfoType":"PDU_RES_REL_RSP"}
+------Boundary
+Content-Type: application/vnd.3gpp.ngap
+Content-Id: n2msg
+
+
+[2026-12-29 10:27:40.875] [smf_api] [info] smf_ref 317215838, method modify
+[2026-12-29 10:27:40.875] [smf_api] [info] Handle Update SM Context Request from AMF
+[2026-12-29 10:27:40.875] [common] [debug] Parsing the message with the Simple Parser
+[2026-12-29 10:27:40.875] [common] [debug] Boundary: ----Boundary
+[2026-12-29 10:27:40.875] [common] [debug] Content Type: application/json
+[2026-12-29 10:27:40.875] [common] [debug] Content Id: root
+[2026-12-29 10:27:40.875] [common] [debug] Body: {"n2SmInfo":{"contentId":"n2msg"},"n2SmInfoType":"PDU_RES_REL_RSP"}
+[2026-12-29 10:27:40.875] [common] [debug] Content Type: application/vnd.3gpp.ngap
+[2026-12-29 10:27:40.875] [common] [debug] Content Id: n2msg
+[2026-12-29 10:27:40.875] [common] [debug] Body: 
+[2026-12-29 10:27:40.875] [smf_api] [debug] Number of MIME parts 2
+[2026-12-29 10:27:40.875] [smf_api] [debug] N2 SM information is set
+[2026-12-29 10:27:40.875] [smf_api] [info] Handle PDU Session Update SM Context Request.
+[2026-12-29 10:27:40.875] [smf_api] [info] Received a PDUSession_UpdateSMContext Request from AMF.
+[2026-12-29 10:27:40.875] [smf_app] [debug] Convert SmContextUpdateMessage (OpenAPI) to PDUSession_UpdateSMContext
+[2026-12-29 10:27:40.875] [smf_app] [debug] N2 SM Information 
+[2026-12-29 10:27:40.875] [smf_api] [debug] Promise ID generated 11
+[2026-12-29 10:27:40.875] [smf_app] [info] Handle a PDU Session Update SM Context Request (HTTP version 2)
+[2026-12-29 10:27:40.876] [smf_app] [debug] Retrieve SMF context with SUPI imsi-999700000190126
+[2026-12-29 10:27:40.876] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:40.876] [smf_app] [info] Handle a PDU Session Update SM Context Request message from an AMF (HTTP version 2)
+[2026-12-29 10:27:40.876] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:40.876] [smf_app] [info] PDU Session Release (UE-initiated), processing N2 SM Information
+[2026-12-29 10:27:40.876] [smf_n2 ] [info] Decode NGAP message (PDUSessionResourceReleaseResponseTransfer) from N2 SM Information
+[2026-12-29 10:27:40.876] [ngap] [debug] Decoded successfully
+[2026-12-29 10:27:40.876] [ngap] [debug] rc.consumed to decode 1
+[2026-12-29 10:27:40.876] [smf_app] [debug] Send ITTI msg to SMF APP to trigger the response of HTTP Server
+[2026-12-29 10:27:40.876] [smf_app] [debug] Trigger the response from SMF: Set promise with ID 11 to ready
+[2026-12-29 10:27:40.876] [smf_app] [info] Set PDU Session Status to PDU Session Status Inactive
+[2026-12-29 10:27:40.876] [smf_app] [info] Sending ITTI message N11_SESSION_UPDATE_SM_CONTEXT_RESPONSE to task TASK_SMF_APP to trigger response
+[2026-12-29 10:27:40.876] [smf_api] [debug] Got result for promise ID 11
+[2026-12-29 10:27:40.876] [smf_api] [debug] Json data null
+[2026-12-29 10:27:40.876] [smf_app] [debug] PDU Session Update SM Context: Set promise with ID 11 to ready
+[2026-12-29 10:27:40.876] [smf_app] [debug] Trigger the response from SMF: Set promise with ID 11 to ready
+[2026-12-29 10:27:40.876] [smf_api] [debug] 
+[2026-12-29 10:27:40.876] [smf_api] [info] Received a SM context update request from AMF.
+[2026-12-29 10:27:40.876] [smf_api] [debug] Message content 
+ ------Boundary
+Content-Type: application/json
+
+{"n1SmMsg":{"contentId":"n1SmMsg"}}
+------Boundary
+Content-Type: application/vnd.3gpp.5gnas
+Content-Id: n1SmMsg
+
+."�
+------Boundary--
+
+[2026-12-29 10:27:40.876] [smf_api] [info] smf_ref 317215838, method modify
+[2026-12-29 10:27:40.876] [smf_api] [info] Handle Update SM Context Request from AMF
+[2026-12-29 10:27:40.876] [common] [debug] Parsing the message with the Simple Parser
+[2026-12-29 10:27:40.876] [common] [debug] Boundary: ----Boundary
+[2026-12-29 10:27:40.876] [common] [debug] Content Type: application/json
+[2026-12-29 10:27:40.876] [common] [debug] Content Id: root
+[2026-12-29 10:27:40.876] [common] [debug] Body: {"n1SmMsg":{"contentId":"n1SmMsg"}}
+[2026-12-29 10:27:40.876] [common] [debug] Content Type: application/vnd.3gpp.5gnas
+[2026-12-29 10:27:40.876] [common] [debug] Content Id: n1SmMsg
+[2026-12-29 10:27:40.876] [common] [debug] Body: ."�
+[2026-12-29 10:27:40.876] [smf_api] [debug] Number of MIME parts 2
+[2026-12-29 10:27:40.876] [smf_api] [debug] N1 SM message is set
+[2026-12-29 10:27:40.876] [smf_api] [info] Handle PDU Session Update SM Context Request.
+[2026-12-29 10:27:40.876] [smf_api] [info] Received a PDUSession_UpdateSMContext Request from AMF.
+[2026-12-29 10:27:40.876] [smf_app] [debug] Convert SmContextUpdateMessage (OpenAPI) to PDUSession_UpdateSMContext
+[2026-12-29 10:27:40.876] [smf_app] [debug] N1 SM message ."�
+[2026-12-29 10:27:40.876] [smf_api] [debug] Promise ID generated 12
+[2026-12-29 10:27:40.876] [smf_app] [info] Handle a PDU Session Update SM Context Request (HTTP version 2)
+[2026-12-29 10:27:40.876] [smf_app] [debug] Retrieve SMF context with SUPI imsi-999700000190126
+[2026-12-29 10:27:40.876] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:40.876] [smf_app] [info] Handle a PDU Session Update SM Context Request message from an AMF (HTTP version 2)
+[2026-12-29 10:27:40.876] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:40.876] [smf_n1 ] [info] Decode NAS message from N1 SM Container.
+Content:  2e  05  22  d4 
+[2026-12-29 10:27:40.876] [nas] [debug] Decoding Nas5gsmMessage
+[2026-12-29 10:27:40.876] [nas] [debug] Decoding Nas5gsmHeader
+[2026-12-29 10:27:40.876] [nas] [debug] Decoding PDU Session Identity
+[2026-12-29 10:27:40.876] [nas] [debug] Decoded value 0x5
+[2026-12-29 10:27:40.876] [nas] [debug] Decoded PDU Session Identity, len (1)
+[2026-12-29 10:27:40.876] [nas] [debug] Decoding Procedure Transaction Identity
+[2026-12-29 10:27:40.876] [nas] [debug] Decoded value 0x22
+[2026-12-29 10:27:40.876] [nas] [debug] Decoded Procedure Transaction Identity, len (1)
+[2026-12-29 10:27:40.876] [nas] [debug] Decoded Nas5gsmHeader len (4 octets)
+[2026-12-29 10:27:40.876] [nas] [debug] Decoded Nas5gsmMessage len (4 octets)
+[2026-12-29 10:27:40.876] [nas] [debug] Decoding PduSessionReleaseComplete message
+[2026-12-29 10:27:40.876] [nas] [debug] Decoding Nas5gsmMessage
+[2026-12-29 10:27:40.876] [nas] [debug] Decoding Nas5gsmHeader
+[2026-12-29 10:27:40.876] [nas] [debug] Decoding PDU Session Identity
+[2026-12-29 10:27:40.876] [nas] [debug] Decoded value 0x5
+[2026-12-29 10:27:40.876] [nas] [debug] Decoded PDU Session Identity, len (1)
+[2026-12-29 10:27:40.876] [nas] [debug] Decoding Procedure Transaction Identity
+[2026-12-29 10:27:40.876] [nas] [debug] Decoded value 0x22
+[2026-12-29 10:27:40.876] [nas] [debug] Decoded Procedure Transaction Identity, len (1)
+[2026-12-29 10:27:40.876] [nas] [debug] Decoded Nas5gsmHeader len (4 octets)
+[2026-12-29 10:27:40.876] [nas] [debug] Decoded Nas5gsmMessage len (4 octets)
+[2026-12-29 10:27:40.876] [nas] [debug] First option IEI (0x0)
+[2026-12-29 10:27:40.876] [nas] [debug] Decoded PduSessionReleaseComplete message len (4)
+[2026-12-29 10:27:40.876] [smf_app] [debug] PDU_SESSION_RELEASE_COMPLETE
+[2026-12-29 10:27:40.876] [smf_app] [info] PDU Session Release Complete (UE-Initiated), processing N1 SM Information
+[2026-12-29 10:27:40.876] [smf_app] [info] PTI 34
+[2026-12-29 10:27:40.876] [smf_app] [info] Home-routed PDU session: Nsmf_PDUSession_Release to H-SMF http://smf.5gc.mnc70.mcc999.3gppnetwork.org:8080/nsmf-pdusession/v1/pdu-sessions/974241685/release
+[2026-12-29 10:27:40.876] [smf_sbi] [info] Send inter-PLMN request to http://smf.5gc.mnc70.mcc999.3gppnetwork.org:8080 via local SEPP http://sepp.5gc.mnc20.mcc999.3gppnetwork.org:8080
+[2026-12-29 10:27:40.876] [smf_sbi] [debug] Request body: {}
+[2026-12-29 10:27:40.876] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:40.879] [smf_sbi] [debug] Response code 204, body: 
+[2026-12-29 10:27:40.879] [smf_app] [debug] Signal the SM Context Status Change
+[2026-12-29 10:27:40.879] [smf_app] [debug] Send request to N11 to triger SM Context Status Notification to AMF, SMF Context ID 0x12e8545e 
+[2026-12-29 10:27:40.879] [smf_app] [info] Find PDU Session with ID 5
+[2026-12-29 10:27:40.879] [smf_app] [debug] Send ITTI msg to SMF N11 to trigger the status notification
+[2026-12-29 10:27:40.879] [smf_sbi] [debug] Send SM Context Status Notification to AMF
+[2026-12-29 10:27:40.879] [smf_sbi] [debug] AMF URI: http://192.168.71.137:8080/namf-status-notify/v1/pdu-session-release/callback/imsi-999700000190126/5
+[2026-12-29 10:27:40.879] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:40.879] [smf_sbi] [debug] Response code 204
+[2026-12-29 10:27:40.879] [smf_app] [info] Set PDU Session Status to PDU Session Status Inactive
+[2026-12-29 10:27:40.879] [smf_app] [info] Resources associated with this PDU Session have been released
+[2026-12-29 10:27:40.879] [smf_app] [info] SMF context: 
+ 
+SMF CONTEXT:
+SUPI:				imsi-999700000190126
+PDU SESSION:				
+	Default QFI:		No QFI available
+	N3:
+- UPF Graph Edge
+  + Interface Type.............................: N3
+  + NWI........................................: 
+  + Uplink.....................................: No
+
+
+[2026-12-29 10:27:40.879] [smf_app] [info] Sending ITTI message N11_SESSION_UPDATE_SM_CONTEXT_RESPONSE to task TASK_SMF_APP to trigger response
+[2026-12-29 10:27:40.879] [smf_app] [debug] PDU Session Update SM Context: Set promise with ID 12 to ready
+[2026-12-29 10:27:40.879] [smf_app] [debug] Trigger the response from SMF: Set promise with ID 12 to ready
+[2026-12-29 10:27:40.879] [smf_api] [debug] Got result for promise ID 12
+[2026-12-29 10:27:40.879] [smf_api] [debug] Json data null
+[2026-12-29 10:27:41.415] [smf_n4 ] [info] TIME-OUT event timer id 23
+[2026-12-29 10:27:41.415] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9398732145197715671 starting
+[2026-12-29 10:27:41.415] [smf_n4 ] [info] handle_receive(16 bytes)
+[2026-12-29 10:27:41.415] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+[2026-12-29 10:27:44.223] [smf_api] [debug] 
+[2026-12-29 10:27:44.223] [smf_api] [info] Received a SM context create request from AMF.
+[2026-12-29 10:27:44.223] [smf_api] [debug] Message content 
+ ------Boundary
+Content-Type: application/json
+
+{"anType":"3GPP_ACCESS","dnn":"oai-lbo","epsInterworkingInd":"NONE","guami":{"amfId":"010041","plmnId":{"mcc":"999","mnc":"20"}},"n1SmMsg":{"contentId":"n1SmMsg"},"pduSessionId":6,"ratType":"NR","requestType":"INITIAL_REQUEST","sNssai":{"sd":"FFFFFF","sst":1},"selMode":"VERIFIED","servingNetwork":{"mcc":"999","mnc":"20"},"servingNfId":"298880bc-dbf1-423d-9353-7a616a5732a4","smContextStatusUri":"http://192.168.71.137:8080/namf-status-notify/v1/pdu-session-release/callback/imsi-999700000190126/6","supi":"imsi-999700000190126","ueLocation":{"nrLocation":{"ncgi":{"nrCellId":"0000e014e","plmnId":{"mcc":"999","mnc":"20"}},"tai":{"plmnId":{"mcc":"999","mnc":"20"},"tac":"1"}}}}
+------Boundary
+Content-Type: application/vnd.3gpp.5gnas
+Content-Id: n1SmMsg
+
+.#����(
+[2026-12-29 10:27:44.223] [common] [debug] Parsing the message with the Simple Parser
+[2026-12-29 10:27:44.223] [common] [debug] Boundary: ----Boundary
+[2026-12-29 10:27:44.223] [common] [debug] Content Type: application/json
+[2026-12-29 10:27:44.223] [common] [debug] Content Id: root
+[2026-12-29 10:27:44.223] [common] [debug] Body: {"anType":"3GPP_ACCESS","dnn":"oai-lbo","epsInterworkingInd":"NONE","guami":{"amfId":"010041","plmnId":{"mcc":"999","mnc":"20"}},"n1SmMsg":{"contentId":"n1SmMsg"},"pduSessionId":6,"ratType":"NR","requestType":"INITIAL_REQUEST","sNssai":{"sd":"FFFFFF","sst":1},"selMode":"VERIFIED","servingNetwork":{"mcc":"999","mnc":"20"},"servingNfId":"298880bc-dbf1-423d-9353-7a616a5732a4","smContextStatusUri":"http://192.168.71.137:8080/namf-status-notify/v1/pdu-session-release/callback/imsi-999700000190126/6","supi":"imsi-999700000190126","ueLocation":{"nrLocation":{"ncgi":{"nrCellId":"0000e014e","plmnId":{"mcc":"999","mnc":"20"}},"tai":{"plmnId":{"mcc":"999","mnc":"20"},"tac":"1"}}}}
+[2026-12-29 10:27:44.223] [common] [debug] Content Type: application/vnd.3gpp.5gnas
+[2026-12-29 10:27:44.223] [common] [debug] Content Id: n1SmMsg
+[2026-12-29 10:27:44.223] [common] [debug] Body: .#����(
+[2026-12-29 10:27:44.223] [smf_api] [debug] Number of MIME parts 2
+[2026-12-29 10:27:44.223] [smf_api] [debug] N1 SM message is set
+[2026-12-29 10:27:44.223] [smf_api] [info] Handle PDU Session Create SM Context Request.
+[2026-12-29 10:27:44.223] [smf_api] [debug] N1 SM message: .#����(
+[2026-12-29 10:27:44.223] [smf_api] [debug] Create a pdu_session_create_sm_context_request message and store the necessary information
+[2026-12-29 10:27:44.223] [smf_app] [debug] Convert SmContextMessage (OpenAPI) to PDUSession_CreateSMContext
+[2026-12-29 10:27:44.224] [smf_app] [debug] N1 SM message: .#����(
+[2026-12-29 10:27:44.224] [smf_app] [debug] SUPI imsi-999700000190126
+[2026-12-29 10:27:44.224] [smf_app] [debug] DNN oai-lbo
+[2026-12-29 10:27:44.224] [smf_app] [debug] S-NSSAI SST 1, SD ffffff
+[2026-12-29 10:27:44.224] [smf_app] [debug] PDU Session ID 6
+[2026-12-29 10:27:44.224] [smf_app] [debug] ServingNfId 298880bc-dbf1-423d-9353-7a616a5732a4
+[2026-12-29 10:27:44.224] [smf_app] [debug] RequestType INITIAL_REQUEST
+[2026-12-29 10:27:44.224] [smf_app] [debug] SMContextStatusUri http://192.168.71.137:8080/namf-status-notify/v1/pdu-session-release/callback/imsi-999700000190126/6
+[2026-12-29 10:27:44.224] [smf_app] [debug] SelMode VERIFIED
+[2026-12-29 10:27:44.224] [smf_app] [debug] Serving Network (MCC 999, MNC 20)
+[2026-12-29 10:27:44.224] [smf_app] [debug] AN Type 3GPP_ACCESS
+[2026-12-29 10:27:44.224] [smf_api] [debug] Promise ID generated 14
+[2026-12-29 10:27:44.224] [smf_app] [info] Handle a PDU Session Create SM Context Request from an AMF (HTTP version 2)
+[2026-12-29 10:27:44.224] [smf_n1 ] [info] Decode NAS message from N1 SM Container.
+Content:  2e  06  23  c1  ff  ff  91  28  01  00  55  10  00  7b  00  29  80  80  21  10  01  01  00  10  81  06  00  00  00  00  83  06  00  00  00  00  00  0a  00  00  0d  00  00  05  00  00  11  00  00  10  00  00  23  00  00  24  00 
+[2026-12-29 10:27:44.224] [nas] [debug] Decoding Nas5gsmMessage
+[2026-12-29 10:27:44.224] [nas] [debug] Decoding Nas5gsmHeader
+[2026-12-29 10:27:44.224] [nas] [debug] Decoding PDU Session Identity
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded value 0x6
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded PDU Session Identity, len (1)
+[2026-12-29 10:27:44.224] [nas] [debug] Decoding Procedure Transaction Identity
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded value 0x23
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded Procedure Transaction Identity, len (1)
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded Nas5gsmHeader len (4 octets)
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded Nas5gsmMessage len (4 octets)
+[2026-12-29 10:27:44.224] [nas] [debug] Decoding PduSessionEstablishmentRequest message
+[2026-12-29 10:27:44.224] [nas] [debug] Decoding Nas5gsmMessage
+[2026-12-29 10:27:44.224] [nas] [debug] Decoding Nas5gsmHeader
+[2026-12-29 10:27:44.224] [nas] [debug] Decoding PDU Session Identity
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded value 0x6
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded PDU Session Identity, len (1)
+[2026-12-29 10:27:44.224] [nas] [debug] Decoding Procedure Transaction Identity
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded value 0x23
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded Procedure Transaction Identity, len (1)
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded Nas5gsmHeader len (4 octets)
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded Nas5gsmMessage len (4 octets)
+[2026-12-29 10:27:44.224] [nas] [debug] Decoding Integrity Protection Maximum Data Rate
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded Maximum data rate per UE for user-plane integrity protection for uplink 0xff
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded Maximum data rate per UE for user-plane integrity protection for downlink 0xff
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded Integrity Protection Maximum Data Rate, len (2)
+[2026-12-29 10:27:44.224] [nas] [debug] First option IEI (0x91)
+[2026-12-29 10:27:44.224] [nas] [debug] Decoding IEI 0x9
+[2026-12-29 10:27:44.224] [nas] [debug] Next IEI (0x28)
+[2026-12-29 10:27:44.224] [nas] [debug] Decoding IEI 0x28
+[2026-12-29 10:27:44.224] [nas] [debug] Decoding 5GSM Capability
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded 5GSM Capability, Octet3 value (0x0)
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded 5GSM Capability, len (3)
+[2026-12-29 10:27:44.224] [nas] [debug] Next IEI (0x55)
+[2026-12-29 10:27:44.224] [nas] [debug] Decoding IEI 0x55
+[2026-12-29 10:27:44.224] [nas] [debug] Decoding Maximum Number Of Supported Packet Filters
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded value 0x1000
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded Maximum Number Of Supported Packet Filters, len (3)
+[2026-12-29 10:27:44.224] [nas] [debug] Next IEI (0x7b)
+[2026-12-29 10:27:44.224] [nas] [debug] Decoding IEI 0x7b
+[2026-12-29 10:27:44.224] [nas] [debug] Decoding Extended Protocol Configuration Options
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded PCO ID 0x8021
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded PCO ID 0xa
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded PCO ID 0xd
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded PCO ID 0x5
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded PCO ID 0x11
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded PCO ID 0x10
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded PCO ID 0x23
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded PCO ID 0x24
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded Extended Protocol Configuration Options, len (44)
+[2026-12-29 10:27:44.224] [nas] [debug] Next IEI (0x0)
+[2026-12-29 10:27:44.224] [nas] [debug] Decoded PduSessionEstablishmentRequest message len (57)
+[2026-12-29 10:27:44.224] [smf_app] [debug] PDU Session Type 1
+[2026-12-29 10:27:44.224] [smf_app] [info] Handle a PDU Session Create SM Context Request message from AMF, SUPI imsi-999700000190126, SNSSAI - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:44.224] [smf_app] [debug] Requested DNN: oai-lbo
+[2026-12-29 10:27:44.224] [smf_app] [debug] DNN label: , dnn: oai-hr
+[2026-12-29 10:27:44.224] [smf_app] [debug] DNN label: , dnn: oai-lbo
+[2026-12-29 10:27:44.224] [smf_app] [debug] DNN matched!
+[2026-12-29 10:27:44.224] [smf_app] [debug] PDU Session Type 1, PDN Type 1
+[2026-12-29 10:27:44.224] [smf_app] [debug] Update SMF context with SUPI imsi-999700000190126
+[2026-12-29 10:27:44.224] [smf_app] [info] Find PDU Session with ID 6
+[2026-12-29 10:27:44.224] [smf_app] [debug] The Session Management Subscription data is not available
+[2026-12-29 10:27:44.224] [smf_app] [debug] Retrieve Session Management Subscription data from the UDM
+[2026-12-29 10:27:44.224] [smf_app] [debug] Promise ID generated 15
+[2026-12-29 10:27:44.224] [smf_sbi] [debug] UDM's URL: http://udm.5gc.mnc20.mcc999.3gppnetwork.org:8080/nudm-sdm/v1/imsi-999700000190126/sm-data?single-nssai={"sst":1,"sd":"ffffff"}&dnn=oai-lbo&plmn-id={"mcc":"999","mnc":"20"} 
+[2026-12-29 10:27:44.224] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:44.227] [smf_sbi] [info] Selected home UDM http://udm.5gc.mnc70.mcc999.3gppnetwork.org:8080 via local NRF/SEPP; serving PLMN 99920
+[2026-12-29 10:27:44.227] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:44.231] [smf_sbi] [debug] Response data [{"dnnConfigurations":{"oai-hr":{"5gQosProfile":{"5qi":9,"arp":{"preemptCap":"NOT_PREEMPT","preemptVuln":"NOT_PREEMPTABLE","priorityLevel":1},"priorityLevel":1},"pduSessionTypes":{"defaultSessionType":"IPV4"},"sessionAmbr":{"downlink":"400Mbps","uplink":"200Mbps"},"sscModes":{"defaultSscMode":"SSC_MODE_1"}},"oai-lbo":{"5gQosProfile":{"5qi":9,"arp":{"preemptCap":"NOT_PREEMPT","preemptVuln":"NOT_PREEMPTABLE","priorityLevel":1},"priorityLevel":1},"pduSessionTypes":{"defaultSessionType":"IPV4"},"sessionAmbr":{"downlink":"400Mbps","uplink":"200Mbps"},"sscModes":{"defaultSscMode":"SSC_MODE_1"}}},"singleNssai":{"sd":"ffffff","sst":1}}]
+[2026-12-29 10:27:44.231] [smf_sbi] [debug] Session Management Subscription Data Retrieval, response from UDM, HTTP Code: 200
+[2026-12-29 10:27:44.231] [smf_sbi] [debug] Got successful response from UDM, URL: http://udm.5gc.mnc20.mcc999.3gppnetwork.org:8080/nudm-sdm/v1/imsi-999700000190126/sm-data?single-nssai={"sst":1,"sd":"ffffff"}&dnn=oai-lbo&plmn-id={"mcc":"999","mnc":"20"} 
+[2026-12-29 10:27:44.231] [smf_sbi] [debug] Response from UDM [{"dnnConfigurations":{"oai-hr":{"5gQosProfile":{"5qi":9,"arp":{"preemptCap":"NOT_PREEMPT","preemptVuln":"NOT_PREEMPTABLE","priorityLevel":1},"priorityLevel":1},"pduSessionTypes":{"defaultSessionType":"IPV4"},"sessionAmbr":{"downlink":"400Mbps","uplink":"200Mbps"},"sscModes":{"defaultSscMode":"SSC_MODE_1"}},"oai-lbo":{"5gQosProfile":{"5qi":9,"arp":{"preemptCap":"NOT_PREEMPT","preemptVuln":"NOT_PREEMPTABLE","priorityLevel":1},"priorityLevel":1},"pduSessionTypes":{"defaultSessionType":"IPV4"},"sessionAmbr":{"downlink":"400Mbps","uplink":"200Mbps"},"sscModes":{"defaultSscMode":"SSC_MODE_1"}}},"singleNssai":{"sd":"ffffff","sst":1}}]
+[2026-12-29 10:27:44.231] [smf_app] [debug] Trigger the response from SMF: Set promise with ID 15 to ready
+[2026-12-29 10:27:44.231] [smf_app] [debug] Got result for promise ID 15
+[2026-12-29 10:27:44.231] [smf_app] [debug] Response from UDM {"dnnConfigurations":{"oai-hr":{"5gQosProfile":{"5qi":9,"arp":{"preemptCap":"NOT_PREEMPT","preemptVuln":"NOT_PREEMPTABLE","priorityLevel":1},"priorityLevel":1},"pduSessionTypes":{"defaultSessionType":"IPV4"},"sessionAmbr":{"downlink":"400Mbps","uplink":"200Mbps"},"sscModes":{"defaultSscMode":"SSC_MODE_1"}},"oai-lbo":{"5gQosProfile":{"5qi":9,"arp":{"preemptCap":"NOT_PREEMPT","preemptVuln":"NOT_PREEMPTABLE","priorityLevel":1},"priorityLevel":1},"pduSessionTypes":{"defaultSessionType":"IPV4"},"sessionAmbr":{"downlink":"400Mbps","uplink":"200Mbps"},"sscModes":{"defaultSscMode":"SSC_MODE_1"}}},"singleNssai":{"sd":"ffffff","sst":1}}
+[2026-12-29 10:27:44.231] [smf_app] [debug] DNN Configurations {"oai-hr":{"5gQosProfile":{"5qi":9,"arp":{"preemptCap":"NOT_PREEMPT","preemptVuln":"NOT_PREEMPTABLE","priorityLevel":1},"priorityLevel":1},"pduSessionTypes":{"defaultSessionType":"IPV4"},"sessionAmbr":{"downlink":"400Mbps","uplink":"200Mbps"},"sscModes":{"defaultSscMode":"SSC_MODE_1"}},"oai-lbo":{"5gQosProfile":{"5qi":9,"arp":{"preemptCap":"NOT_PREEMPT","preemptVuln":"NOT_PREEMPTABLE","priorityLevel":1},"priorityLevel":1},"pduSessionTypes":{"defaultSessionType":"IPV4"},"sessionAmbr":{"downlink":"400Mbps","uplink":"200Mbps"},"sscModes":{"defaultSscMode":"SSC_MODE_1"}}}
+[2026-12-29 10:27:44.231] [smf_app] [debug] DNN oai-hr
+[2026-12-29 10:27:44.231] [smf_app] [debug] DNN oai-lbo
+[2026-12-29 10:27:44.231] [smf_app] [debug] Default session type IPV4
+[2026-12-29 10:27:44.231] [smf_app] [debug] Default SSC Mode SSC_MODE_1
+[2026-12-29 10:27:44.231] [smf_app] [debug] Session AMBR Uplink 200Mbps, Downlink 400Mbps
+[2026-12-29 10:27:44.231] [smf_app] [info] Find DNN configuration with DNN oai-lbo
+[2026-12-29 10:27:44.231] [smf_app] [info] Inserted DNN Subscription, key: 4294967041 dnn oai-lbo 
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:44.231] [smf_sbi] [debug] Subscribe SDM Subscriptions with the UDM
+[2026-12-29 10:27:44.231] [smf_app] [debug] Generated a SMF Context ID 0x12e8545f 
+[2026-12-29 10:27:44.231] [smf_app] [info] Handle a PDU Session Create SM Context Request message from AMF (HTTP version 2)
+[2026-12-29 10:27:44.231] [smf_app] [info] Find PDU Session with ID 6
+[2026-12-29 10:27:44.231] [smf_app] [debug] Create a new PDU session
+[2026-12-29 10:27:44.231] [smf_sbi] [debug] UDM's URI: http://udm.5gc.mnc20.mcc999.3gppnetwork.org:8080/nudm-sdm/v1/imsi-999700000190126/sdm-subscriptions 
+[2026-12-29 10:27:44.231] [smf_app] [info] Add PDU Session with Id 6
+[2026-12-29 10:27:44.231] [smf_app] [debug] PDU Session Id (6) has been added successfully
+[2026-12-29 10:27:44.231] [smf_app] [debug] PCO: Protocol identifier IPCP length 16
+
+[2026-12-29 10:27:44.231] [smf_app] [debug] PCO: Protocol identifier IPCP option SECONDARY_DNS_SERVER_IP_ADDRESS ipcp_dns_prim_ipv4_addr 0x0
+[2026-12-29 10:27:44.231] [smf_app] [debug] PCO: Protocol identifier IPCP option SECONDARY_DNS_SERVER_IP_ADDRESS ipcp_out_dns_prim_ipv4_addr 0x8080808
+[2026-12-29 10:27:44.231] [smf_app] [debug] PCO: Allocation via NAS signaling requested
+[2026-12-29 10:27:44.231] [smf_app] [debug] PCO: Protocol identifier IPCP option DNS Server Request
+[2026-12-29 10:27:44.231] [smf_app] [debug] PCO: Protocol identifier Selected Bearer Control Mode
+[2026-12-29 10:27:44.231] [smf_app] [warning] PCO: Protocol/container identifier 0x0011 not supported now
+[2026-12-29 10:27:44.231] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:44.231] [smf_app] [debug] PCO: Protocol identifier IPCP option Link MTU Request
+[2026-12-29 10:27:44.231] [smf_app] [warning] PCO: Protocol/container identifier 0x0023 not supported now
+[2026-12-29 10:27:44.231] [smf_app] [warning] PCO: Protocol/container identifier 0x0024 not supported now
+[2026-12-29 10:27:44.231] [smf_app] [debug] UE Address Allocation
+[2026-12-29 10:27:44.231] [smf_app] [info] Find a DNN Subscription with key: 4294967041, map size 1 and 
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:44.231] [smf_app] [info] Find DNN configuration with DNN oai-lbo
+[2026-12-29 10:27:44.231] [smf_app] [debug] PDU Session Type IPv4
+[2026-12-29 10:27:44.231] [smf_app] [info] PAA, Ipv4 Address: 12.1.1.2
+[2026-12-29 10:27:44.231] [common] [debug] Resolving a DNS (name 192.168.71.137)
+[2026-12-29 10:27:44.231] [common] [debug] Resolving DNS Try #0
+[2026-12-29 10:27:44.231] [common] [debug] Resolved a DNS (name 192.168.71.137, protocol http): Ip Addr 192.168.71.137, port 80
+[2026-12-29 10:27:44.231] [smf_api] [debug] AMF IP Addr http://192.168.71.137:8080
+[2026-12-29 10:27:44.231] [smf_app] [info] Get default QoS for a PDU Session, key 1
+[2026-12-29 10:27:44.231] [smf_app] [info] Find a DNN Subscription with key: 4294967041, map size 1 and 
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:44.231] [smf_app] [info] Find DNN configuration with DNN oai-lbo
+[2026-12-29 10:27:44.231] [smf_app] [debug] Get AMBR info from the subscription information (DNN oai-lbo)
+[2026-12-29 10:27:44.231] [smf_app] [info] Find a DNN Subscription with key: 4294967041, map size 1 and 
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:44.231] [smf_app] [info] Find DNN configuration with DNN oai-lbo
+[2026-12-29 10:27:44.231] [smf_app] [debug] Set the notification URI http://smf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nsmf-callback/v1/317215839/sm-policy-control-notify for the PCF to use to notify the SMF of 
+[2026-12-29 10:27:44.231] [smf_n7 ] [warning] Local PCC rules are not supported yet
+[2026-12-29 10:27:44.231] [smf_n7 ] [info] PCF SM Policy Association Creation was not successful. Continue using default rules
+[2026-12-29 10:27:44.231] [smf_app] [debug] Send ITTI msg to SMF APP to trigger the response of Server
+[2026-12-29 10:27:44.231] [smf_app] [debug] Trigger PDU Session Create SM Context Response: Set promise with ID 14 to ready
+[2026-12-29 10:27:44.231] [smf_app] [debug] Trigger the response from SMF: Set promise with ID 14 to ready
+[2026-12-29 10:27:44.231] [smf_app] [info] Create a procedure to process this message.
+[2026-12-29 10:27:44.231] [smf_app] [info] Perform a procedure - Create SM Context Request
+[2026-12-29 10:27:44.231] [smf_app] [info] Get default QoS for a PDU Session, key 1
+[2026-12-29 10:27:44.231] [smf_app] [info] Find a DNN Subscription with key: 4294967041, map size 1 and 
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:44.231] [smf_app] [info] Find DNN configuration with DNN oai-lbo
+[2026-12-29 10:27:44.231] [smf_app] [debug] Get AMBR info from the subscription information (DNN oai-lbo)
+[2026-12-29 10:27:44.231] [smf_app] [info] Find a DNN Subscription with key: 4294967041, map size 1 and 
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:44.231] [smf_app] [info] Find DNN configuration with DNN oai-lbo
+[2026-12-29 10:27:44.231] [smf_app] [debug] Session AMBR for the QER: ul=200Mbps dl=400Mbps
+[2026-12-29 10:27:44.231] [smf_app] [info] Find PDU Session with ID 6
+[2026-12-29 10:27:44.231] [smf_app] [debug] UPF selection DFS: Handle UPF upf.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:44.231] [smf_app] [info] Verifying if UPF edge serves network
+[2026-12-29 10:27:44.231] [smf_app] [debug] UPF Edge: - UPF Graph Edge
+  + Interface Type.............................: N3
+  + NWI........................................: 
+  + Uplink.....................................: No
+
+[2026-12-29 10:27:44.231] [smf_app] [debug] Selection Criteria: - UPF Selection Criteria
+  + snssai:
+    - sst......................................: 1
+    - sd.......................................: ffffff
+  + DNN........................................: oai-lbo
+
+[2026-12-29 10:27:44.231] [smf_app] [debug] UPF upf.5gc.mnc20.mcc999.3gppnetwork.org serves SNSSAI
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:44.231] [smf_app] [debug] UPF upf.5gc.mnc20.mcc999.3gppnetwork.org does NOT serve DNN oai-lbo
+[2026-12-29 10:27:44.231] [smf_app] [info] Successfully added UPF node: upf.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:44.231] [smf_app] [debug] Successfully added UPF graph edge for upf.5gc.mnc20.mcc999.3gppnetwork.org: - UPF Graph Edge
+  + Interface Type.............................: N3
+  + NWI........................................: 
+  + Uplink.....................................: No
+
+[2026-12-29 10:27:44.231] [smf_app] [info] Verifying if UPF edge serves network
+[2026-12-29 10:27:44.231] [smf_app] [debug] UPF Edge: - UPF Graph Edge
+  + Interface Type.............................: N6
+  + NWI........................................: 
+  + Uplink.....................................: No
+
+[2026-12-29 10:27:44.231] [smf_app] [debug] Selection Criteria: - UPF Selection Criteria
+  + snssai:
+    - sst......................................: 1
+    - sd.......................................: ffffff
+  + DNN........................................: oai-lbo
+
+[2026-12-29 10:27:44.231] [smf_app] [debug] UPF upf.5gc.mnc20.mcc999.3gppnetwork.org serves SNSSAI
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:44.231] [smf_app] [debug] UPF upf.5gc.mnc20.mcc999.3gppnetwork.org does NOT serve DNN oai-lbo
+[2026-12-29 10:27:44.231] [smf_app] [debug] Successfully added UPF graph edge for upf.5gc.mnc20.mcc999.3gppnetwork.org: - UPF Graph Edge
+  + Interface Type.............................: N6
+  + NWI........................................: 
+  + Uplink.....................................: Yes
+
+[2026-12-29 10:27:44.231] [smf_app] [info] UPF selection was successful.
+[2026-12-29 10:27:44.231] [smf_app] [debug] UPF graph
+[2026-12-29 10:27:44.231] [smf_app] [debug] 
+ - Node.........................................: upf.5gc.mnc20.mcc999.3gppnetwork.org
+  + Edges
+    - UPF Graph Edge
+      + Interface Type.........................: N3
+      + NWI....................................: 
+      + Uplink.................................: No
+    - UPF Graph Edge
+      + Interface Type.........................: N6
+      + NWI....................................: 
+      + Uplink.................................: Yes
+
+[2026-12-29 10:27:44.231] [smf_app] [debug] DFS Asynch: Handle UPF upf.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:44.232] [smf_app] [info] Create PDR for FlowInfo:
+ {"flowDescription":"permit out ip from any to assigned","flowDirection":"BIDIRECTIONAL","packetFilterUsage":true}
+[2026-12-29 10:27:44.232] [smf_app] [debug] Created PDR ID, rule ID 1
+[2026-12-29 10:27:44.232] [smf_app] [info] Sending ITTI message 37itti_n4_session_establishment_request to task TASK_SMF_N4
+[2026-12-29 10:27:44.232] [smf_api] [debug] Got result for promise ID 14
+[2026-12-29 10:27:44.232] [smf_api] [debug] Add location header http://smf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nsmf-pdusession/v1/sm-contexts/317215839
+[2026-12-29 10:27:44.232] [smf_n4 ] [info] handle_receive(70 bytes)
+[2026-12-29 10:27:44.232] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 51 length 66
+[2026-12-29 10:27:44.232] [smf_app] [debug] Received N4 Session Establishment Response sender teid 0x2  pfcp_tx_id 10
+[2026-12-29 10:27:44.232] [smf_app] [debug] Handle N4 Session Establishment Response (PDU Session Id 6)
+[2026-12-29 10:27:44.232] [smf_app] [debug] Successfully associate PDR 1 with F-TEID ID 0x3 - IP: 192.168.71.139 (QFI: 1)
+[2026-12-29 10:27:44.232] [smf_app] [debug] UPF graph in SMF finished
+[2026-12-29 10:27:44.232] [smf_n1 ] [debug] Created new QoS rule with ID 1 and 1 packet filters
+[2026-12-29 10:27:44.232] [smf_app] [debug] Prepare a PDU Session Establishment Accept message and send to UE
+[2026-12-29 10:27:44.232] [smf_n1 ] [info] Create N1 SM Container, PDU Session Establishment Accept
+[2026-12-29 10:27:44.232] [smf_n1 ] [debug] PDU Session Establishment Accept, PDU Session Identity 0x6, Procedure Transaction Identity 0x23
+[2026-12-29 10:27:44.232] [smf_n1 ] [info] PDU_SESSION_ESTABLISHMENT_ACCEPT, encode starting...
+[2026-12-29 10:27:44.232] [smf_n1 ] [debug] PDU Session Type: 1
+[2026-12-29 10:27:44.232] [smf_n1 ] [debug] Get default values for Session-AMBR
+[2026-12-29 10:27:44.232] [smf_n1 ] [debug] Get SMF context with SUPI imsi-999700000190126
+[2026-12-29 10:27:44.232] [smf_app] [debug] Get AMBR info from the subscription information (DNN oai-lbo)
+[2026-12-29 10:27:44.232] [smf_app] [info] Find a DNN Subscription with key: 4294967041, map size 1 and 
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:44.232] [smf_app] [info] Find DNN configuration with DNN oai-lbo
+[2026-12-29 10:27:44.232] [smf_app] [error] AMBR info from the subscription information, Downlink 0x190, Uplink 0x6
+[2026-12-29 10:27:44.232] [smf_n1 ] [debug] sm_context: PDU Session Type IPV4
+[2026-12-29 10:27:44.232] [smf_n1 ] [debug] Pdu_session_type: PDU Session Type 1
+[2026-12-29 10:27:44.232] [smf_n1 ] [debug] UE IPv4 Address 12.1.1.2
+[2026-12-29 10:27:44.232] [smf_n1 ] [debug] SNSSAI SST 1, SD 16777215 (0xffffff)
+[2026-12-29 10:27:44.232] [smf_n1 ] [debug] Get SMF context with SUPI imsi-999700000190126
+[2026-12-29 10:27:44.232] [smf_n1 ] [debug] Full DNN oai-lbo.mnc20.mcc999.gprs, dotted DNN oai-lbomnc20mcc999gprs
+[2026-12-29 10:27:44.232] [smf_n1 ] [debug] Size of PDU Session Establishment Accept message: 104 (octets)
+[2026-12-29 10:27:44.232] [nas] [debug] Encoding PduSessionEstablishmentAccept message
+[2026-12-29 10:27:44.232] [nas] [debug] Encoding Nas5gsmMessage
+[2026-12-29 10:27:44.232] [nas] [debug] Encoding Nas5gsmHeader
+[2026-12-29 10:27:44.232] [nas] [debug] Encoding PDU Session Identity
+[2026-12-29 10:27:44.232] [nas] [debug] Encoded PDU Session Identity, len (1)
+[2026-12-29 10:27:44.232] [nas] [debug] Encoding Procedure Transaction Identity
+[2026-12-29 10:27:44.232] [nas] [debug] Encoded Procedure Transaction Identity, len (1)
+[2026-12-29 10:27:44.232] [nas] [debug] Encoded Nas5gsmHeader (len 4 octets)
+[2026-12-29 10:27:44.232] [nas] [debug] Encoded Nas5gsmMessage (len 4 octets)
+[2026-12-29 10:27:44.232] [nas] [debug] Encoded Type1NasIeFormatTv len 0
+[2026-12-29 10:27:44.232] [nas] [debug] Encoding QoS Rules
+[2026-12-29 10:27:44.232] [nas] [debug] Encoding QosRule
+[2026-12-29 10:27:44.232] [nas] [debug] Encoded QosRule, len (9)
+[2026-12-29 10:27:44.232] [nas] [debug] Encoded QoS Rules, len (11)
+[2026-12-29 10:27:44.232] [nas] [debug] Encoding Session-AMBR
+[2026-12-29 10:27:44.232] [nas] [debug] Encoded Session-AMBR, len (7)
+[2026-12-29 10:27:44.232] [nas] [debug] IE 5GSM Cause is not available
+[2026-12-29 10:27:44.232] [nas] [debug] Encoding PDU Address
+[2026-12-29 10:27:44.232] [nas] [debug] Encoded PDU Address, len (7)
+[2026-12-29 10:27:44.232] [nas] [debug] IE GPRS Timer is not available
+[2026-12-29 10:27:44.232] [nas] [debug] Encoding S-NSSAI
+[2026-12-29 10:27:44.232] [nas] [debug] Encoded header S-NSSAI, len (2)
+[2026-12-29 10:27:44.232] [nas] [debug] Encoded S-NSSAI, len (3)
+[2026-12-29 10:27:44.232] [nas] [debug] Encoded Type1NasIeFormatTv, len (1)
+[2026-12-29 10:27:44.232] [nas] [debug] IE EAP Message is not available
+[2026-12-29 10:27:44.232] [nas] [debug] Encoding QoS Flow Descriptions
+[2026-12-29 10:27:44.232] [nas] [debug] Encoding QosFlowDescription
+[2026-12-29 10:27:44.232] [nas] [debug] Encoding QosFlowDescriptionParameter
+[2026-12-29 10:27:44.232] [nas] [debug] Encoded QosFlowDescriptionParameter, len (3)
+[2026-12-29 10:27:44.232] [nas] [debug] Encoded QosFlowDescription, len (6)
+[2026-12-29 10:27:44.232] [nas] [debug] Encoded QoS Flow Descriptions, len (9)
+[2026-12-29 10:27:44.232] [nas] [debug] Encoding Extended Protocol Configuration Options
+[2026-12-29 10:27:44.232] [nas] [debug] Encoded Extended Protocol Configuration Options, len (33)
+[2026-12-29 10:27:44.232] [nas] [debug] Encoding DNN
+[2026-12-29 10:27:44.232] [nas] [debug] Encoded DNN, len (28)
+[2026-12-29 10:27:44.232] [nas] [debug] Encoded PduSessionEstablishmentAccept message len (104)
+[2026-12-29 10:27:44.232] [common] [debug] Buffer Data:
+2e 06 23 c2 11 00 09 01 00 06 31 21 01 01 ff 01 06 06 01 90 06 00 c8 29 05 01 0c 01 01 02 22 01 01 81 79 00 06 01 20 41 01 01 09 7b 00 1e 80 80 21 0a 03 01 00 0a 81 06 08 08 08 08 00 0d 04 08 08 08 08 00 05 01 02 00 10 02 05 dc 25 1a 07 6f 61 69 2d 6c 62 6f 05 6d 6e 63 32 30 06 6d 63 63 39 39 39 04 67 70 72 73 
+[2026-12-29 10:27:44.232] [common] [debug] Data input
+2e 06 23 c2 11 00 09 01 00 06 31 21 01 01 ff 01 06 06 01 90 06 00 c8 29 05 01 0c 01 01 02 22 01 01 81 79 00 06 01 20 41 01 01 09 7b 00 1e 80 80 21 0a 03 01 00 0a 81 06 08 08 08 08 00 0d 04 08 08 08 08 00 05 01 02 00 10 02 05 dc 25 1a 07 6f 61 69 2d 6c 62 6f 05 6d 6e 63 32 30 06 6d 63 63 39 39 39 04 67 70 72 73 
+[2026-12-29 10:27:44.232] [smf_n2 ] [info] Create N2 SM Information, PDU Session Resource Setup Request Transfer
+[2026-12-29 10:27:44.232] [smf_n2 ] [info] Create N2 SM Information, PDU Session Resource Setup Request Transfer
+[2026-12-29 10:27:44.232] [smf_n2 ] [debug] UL F-TEID, TEID 0x3, IP Address 192.168.71.139
+[2026-12-29 10:27:44.232] [smf_n2 ] [info] QoS parameters: QFI 1, 5QI: 9, Priority level 1, ARP priority level 1
+[2026-12-29 10:27:44.232] [smf_n2 ] [debug] Get SMF context with SUPI imsi-999700000190126
+[2026-12-29 10:27:44.232] [smf_app] [debug] Get AMBR info from the subscription information (DNN oai-lbo)
+[2026-12-29 10:27:44.232] [smf_app] [info] Find a DNN Subscription with key: 4294967041, map size 1 and 
+ - snssai:
+  + sst........................................: 1
+  + sd.........................................: ffffff
+
+[2026-12-29 10:27:44.232] [smf_app] [info] Find DNN configuration with DNN oai-lbo
+[2026-12-29 10:27:44.232] [smf_app] [error] AMBR info from the subscription information, Downlink 0x190, Uplink 0x6
+[2026-12-29 10:27:44.232] [smf_n2 ] [debug] PDU Session Type: 1 
+[2026-12-29 10:27:44.232] [smf_n2 ] [info] QoS parameters: QFI 1, ARP priority level 1, qos_flow.qos_profile.arp.preempt_cap NOT_PREEMPT, qos_flow.qos_profile.arp.preempt_vuln NOT_PREEMPTABLE
+PDUSessionResourceSetupRequestTransfer ::= {
+    protocolIEs: ProtocolIE-Container ::= {
+        PDUSessionResourceSetupRequestTransferIEs ::= {
+            id: 130
+            criticality: 0 (reject)
+            value: PDUSessionAggregateMaximumBitRate ::= {
+                pDUSessionAggregateMaximumBitRateDL: 419430400
+                pDUSessionAggregateMaximumBitRateUL: 209715200
+            }
+        }
+        PDUSessionResourceSetupRequestTransferIEs ::= {
+            id: 139
+            criticality: 0 (reject)
+            value: GTPTunnel ::= {
+                transportLayerAddress: C0 A8 47 8B
+                gTP-TEID: 00 00 00 03
+            }
+        }
+        PDUSessionResourceSetupRequestTransferIEs ::= {
+            id: 134
+            criticality: 0 (reject)
+            value: 0 (ipv4)
+        }
+        PDUSessionResourceSetupRequestTransferIEs ::= {
+            id: 136
+            criticality: 0 (reject)
+            value: QosFlowSetupRequestList ::= {
+                QosFlowSetupRequestItem ::= {
+                    qosFlowIdentifier: 1
+                    qosFlowLevelQosParameters: QosFlowLevelQosParameters ::= {
+                        qosCharacteristics: NonDynamic5QIDescriptor ::= {
+                            fiveQI: 9
+                            priorityLevelQos: 1
+                        }
+                        allocationAndRetentionPriority: AllocationAndRetentionPriority ::= {
+                            priorityLevelARP: 1
+                            pre-emptionCapability: 0 (shall-not-trigger-pre-emption)
+                            pre-emptionVulnerability: 0 (not-pre-emptable)
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+[2026-12-29 10:27:44.232] [ngap] [debug] Decoded ASN.1 message PDUSessionResourceSetupRequestTransfer
+[2026-12-29 10:27:44.232] [ngap] [debug] Encoded message size ( 48 )
+[2026-12-29 10:27:44.232] [common] [debug] N2 SM Buffer Data:
+00 00 04 00 82 00 0a 0c 19 00 00 00 30 0c 80 00 00 00 8b 00 0a 01 f0 c0 a8 47 8b 00 00 00 03 00 86 00 01 00 00 88 00 08 00 01 00 80 09 00 00 00 
+[2026-12-29 10:27:44.232] [common] [debug] Data input
+00 00 04 00 82 00 0a 0c 19 00 00 00 30 0c 80 00 00 00 8b 00 0a 01 f0 c0 a8 47 8b 00 00 00 03 00 86 00 01 00 00 88 00 08 00 01 00 80 09 00 00 00 
+[2026-12-29 10:27:44.232] [smf_app] [debug] N1N2MessageTransfer will be sent to AMF with URL: http://192.168.71.137:8080/namf-comm/v1/ue-contexts/imsi-999700000190126/n1-n2-messages
+[2026-12-29 10:27:44.233] [smf_app] [info] Sending ITTI message N11_SESSION_CREATE_SM_CONTEXT_RESPONSE to task TASK_SMF_APP
+[2026-12-29 10:27:44.233] [smf_sbi] [info] Selected home UDM http://udm.5gc.mnc70.mcc999.3gppnetwork.org:8080 via local NRF/SEPP; serving PLMN 99920
+[2026-12-29 10:27:44.233] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:44.249] [smf_sbi] [debug] Subscribe SDM Subscriptions with UDM, response from UDM
+[2026-12-29 10:27:44.249] [smf_sbi] [debug] Response data {"callbackReference":"192.168.71.138:8080/nsmf-callback/v1imsi-999700000190126/sdm-notification","dnn":"oai-lbo","monitoredResourceUris":["http://udm.5gc.mnc70.mcc999.3gppnetwork.org:8080/nudm-sdm/v1/imsi-999700000190126/sm-data"],"nfInstanceId":"a4d81c66-d623-4390-b696-293ff839daaf","plmnId":{"mcc":"999","mnc":"20"},"singleNssai":{"sd":"ffffff","sst":1}}
+[2026-12-29 10:27:44.249] [smf_sbi] [debug] HTTP Response Code: 201
+[2026-12-29 10:27:44.249] [smf_app] [debug] Process SDM Subscription response
+[2026-12-29 10:27:44.249] [smf_sbi] [debug] Send Communication_N1N2MessageTransfer to AMF (HTTP version 2)
+[2026-12-29 10:27:44.249] [common] [debug] Input string (208 bytes): 2e0623c211000901000631210101ff01060601900600c82905010c010102220101817900060120410101097b001e8080210a0301000a810608080808000d04080808080005010200100205dc251a076f61692d6c626f056d6e633230066d63633939390467707273 
+[2026-12-29 10:27:44.249] [common] [debug] Data (formatted):
+ 2e  06  23  c2  11  00  09  01  00  06  31  21  01  01  ff  01  06  06  01  90  06  00  c8  29  05  01  0c  01  01  02  22  01  01  81  79  00  06  01  20  41  01  01  09  7b  00  1e  80  80  21  0a  03  01  00  0a  81  06  08  08  08  08  00  0d  04  08  08  08  08  00  05  01  02  00  10  02  05  dc  25  1a  07  6f  61  69  2d  6c  62  6f  05  6d  6e  63  32  30  06  6d  63  63  39  39  39  04  67  70  72  73 
+[2026-12-29 10:27:44.249] [common] [debug] Input string (96 bytes): 0000040082000a0c19000000300c800000008b000a01f0c0a8478b000000030086000100008800080001008009000000 
+[2026-12-29 10:27:44.249] [common] [debug] Data (formatted):
+ 00  00  04  00  82  00  0a  0c  19  00  00  00  30  0c  80  00  00  00  8b  00  0a  01  f0  c0  a8  47  8b  00  00  00  03  00  86  00  01  00  00  88  00  08  00  01  00  80  09  00  00  00 
+[2026-12-29 10:27:44.249] [smf_sbi] [debug] Send Communication_N1N2MessageTransfer to AMF, body ------Boundary
+Content-Type: application/json
+
+{"n1MessageContainer":{"n1MessageClass":"SM","n1MessageContent":{"contentId":"n1SmMsg"}},"n1n2FailureTxfNotifURI":"http://smf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nsmf-pdusession/v1/callback/N1N2MsgTxfrFailureNotification/imsi-999700000190126","n2InfoContainer":{"n2InformationClass":"SM","smInfo":{"n2InfoContent":{"ngapData":{"contentId":"n2msg"},"ngapIeType":"PDU_RES_SETUP_REQ"},"pduSessionId":6,"sNssai":{"sd":"ffffff","sst":1}}},"pduSessionId":6}
+------Boundary
+Content-Type: application/vnd.3gpp.5gnas
+Content-Id: n1SmMsg
+
+.#�
+[2026-12-29 10:27:44.249] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:44.249] [smf_app] [debug] Key for DNN, SNSSAI: oai-lbo1ffffff
+[2026-12-29 10:27:44.249] [smf_app] [info] Add SDM Subscription with key oai-lbo1ffffff
+[2026-12-29 10:27:44.249] [smf_app] [debug] SDM Subscription with key oai-lbo1ffffff has been added successfully
+[2026-12-29 10:27:44.249] [smf_sbi] [debug] Response data {"cause":"N1_N2_TRANSFER_INITIATED"}
+[2026-12-29 10:27:44.249] [smf_sbi] [debug] Response from AMF, Http Code: 200, cause "N1_N2_TRANSFER_INITIATED"
+[2026-12-29 10:27:44.249] [smf_app] [info] Process N1N2MessageTransfer Response
+[2026-12-29 10:27:44.249] [smf_app] [info] PDU_SESSION_ESTABLISHMENT_UE_REQUESTED
+[2026-12-29 10:27:44.249] [smf_app] [info] Update PDU Session Status
+[2026-12-29 10:27:44.250] [smf_app] [debug] Retrieve SMF context with SUPI imsi-999700000190126
+[2026-12-29 10:27:44.250] [smf_app] [info] Find PDU Session with ID 6
+[2026-12-29 10:27:44.250] [smf_app] [info] Set PDU Session Status to PDU Session Status Establishment Pending
+[2026-12-29 10:27:44.250] [smf_app] [info] Set PDU Session Status to PDU Session Status Establishment Pending
+[2026-12-29 10:27:44.250] [smf_app] [info] Update UpCnx_State
+[2026-12-29 10:27:44.250] [smf_app] [debug] Retrieve SMF context with SUPI imsi-999700000190126
+[2026-12-29 10:27:44.250] [smf_app] [info] Find PDU Session with ID 6
+[2026-12-29 10:27:44.250] [smf_app] [info] Set upCnxState to UPCNX_STATE_DEACTIVATED
+[2026-12-29 10:27:44.250] [smf_app] [info] Set PDU Session UpCnxState to UPCNX_STATE_DEACTIVATED
+[2026-12-29 10:27:44.250] [smf_app] [debug] Got successful response from AMF (response code 200), set session status to PDU Session Status Establishment Pending
+[2026-12-29 10:27:44.316] [smf_api] [debug] 
+[2026-12-29 10:27:44.316] [smf_api] [info] Received a SM context update request from AMF.
+[2026-12-29 10:27:44.316] [smf_api] [debug] Message content 
+ ------Boundary
+Content-Type: application/json
+
+{"n2SmInfo":{"contentId":"n2msg"},"n2SmInfoType":"PDU_RES_SETUP_RSP"}
+------Boundary
+Content-Type: application/vnd.3gpp.ngap
+Content-Id: n2msg
+
+
+[2026-12-29 10:27:44.316] [smf_api] [info] smf_ref 317215839, method modify
+[2026-12-29 10:27:44.316] [smf_api] [info] Handle Update SM Context Request from AMF
+[2026-12-29 10:27:44.316] [common] [debug] Parsing the message with the Simple Parser
+[2026-12-29 10:27:44.316] [common] [debug] Boundary: ----Boundary
+[2026-12-29 10:27:44.316] [common] [debug] Content Type: application/json
+[2026-12-29 10:27:44.316] [common] [debug] Content Id: root
+[2026-12-29 10:27:44.316] [common] [debug] Body: {"n2SmInfo":{"contentId":"n2msg"},"n2SmInfoType":"PDU_RES_SETUP_RSP"}
+[2026-12-29 10:27:44.316] [common] [debug] Content Type: application/vnd.3gpp.ngap
+[2026-12-29 10:27:44.316] [common] [debug] Content Id: n2msg
+[2026-12-29 10:27:44.316] [common] [debug] Body: 
+[2026-12-29 10:27:44.316] [smf_api] [debug] Number of MIME parts 2
+[2026-12-29 10:27:44.316] [smf_api] [debug] N2 SM information is set
+[2026-12-29 10:27:44.316] [smf_api] [info] Handle PDU Session Update SM Context Request.
+[2026-12-29 10:27:44.316] [smf_api] [info] Received a PDUSession_UpdateSMContext Request from AMF.
+[2026-12-29 10:27:44.316] [smf_app] [debug] Convert SmContextUpdateMessage (OpenAPI) to PDUSession_UpdateSMContext
+[2026-12-29 10:27:44.316] [smf_app] [debug] N2 SM Information 
+[2026-12-29 10:27:44.316] [smf_api] [debug] Promise ID generated 17
+[2026-12-29 10:27:44.316] [smf_app] [info] Handle a PDU Session Update SM Context Request (HTTP version 2)
+[2026-12-29 10:27:44.316] [smf_app] [debug] Retrieve SMF context with SUPI imsi-999700000190126
+[2026-12-29 10:27:44.316] [smf_app] [info] Find PDU Session with ID 6
+[2026-12-29 10:27:44.316] [smf_app] [info] Handle a PDU Session Update SM Context Request message from an AMF (HTTP version 2)
+[2026-12-29 10:27:44.316] [smf_app] [info] Find PDU Session with ID 6
+[2026-12-29 10:27:44.316] [smf_app] [info] PDU Session Resource Setup Response Transfer
+[2026-12-29 10:27:44.316] [smf_n2 ] [info] Decode NGAP message (PDUSessionResourceSetupResponseTransfer) from N2 SM Information
+[2026-12-29 10:27:44.316] [common] [debug] Content:
+00 03 e0 c0 a8 47 8c 71 71 54 ae 00 01 
+[2026-12-29 10:27:44.316] [ngap] [debug] Decoded successfully
+[2026-12-29 10:27:44.316] [ngap] [debug] rc.consumed to decode 13
+[2026-12-29 10:27:44.316] [smf_app] [debug] DL GTP F-TEID (AN F-TEID) 0x717154ae 
+[2026-12-29 10:27:44.316] [smf_app] [debug] uPTransportLayerInformation (AN IP Addr) 192.168.71.140
+[2026-12-29 10:27:44.316] [smf_app] [debug] QoSFlowPerTNLInformation, AssociatedQosFlowList, QFI 1
+[2026-12-29 10:27:44.316] [smf_app] [info] PDU Session Establishment Request, processing N2 SM Information
+[2026-12-29 10:27:44.316] [smf_app] [info] Perform a procedure - Update SM Context Request
+[2026-12-29 10:27:44.316] [smf_app] [info] Find PDU Session with ID 6
+[2026-12-29 10:27:44.316] [smf_app] [debug] DFS Asynch: Handle UPF upf.5gc.mnc20.mcc999.3gppnetwork.org
+[2026-12-29 10:27:44.316] [smf_app] [debug] Checking if QFI 1 is served in edges
+[2026-12-29 10:27:44.316] [smf_app] [debug] Checking if QFI 1 is served in edges
+[2026-12-29 10:27:44.316] [smf_app] [debug] Session procedure type: PDU_SESSION_ESTABLISHMENT_UE_REQUESTED
+[2026-12-29 10:27:44.316] [smf_app] [debug] Send N4 Session Modification Request
+[2026-12-29 10:27:44.316] [smf_app] [debug] Checking if QFI 1 is served in edges
+[2026-12-29 10:27:44.316] [smf_app] [debug] Checking if QFI 1 is served in edges
+[2026-12-29 10:27:44.316] [smf_app] [debug] Created PDR ID, rule ID 2
+[2026-12-29 10:27:44.316] [smf_app] [info] Sending ITTI message 36itti_n4_session_modification_request to task TASK_SMF_N4
+[2026-12-29 10:27:44.317] [smf_n4 ] [info] handle_receive(31 bytes)
+[2026-12-29 10:27:44.317] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 53 length 27
+[2026-12-29 10:27:44.317] [smf_app] [debug] Received N4 Session Modification Response sender teid 0x2  pfcp_tx_id 12 
+[2026-12-29 10:27:44.317] [smf_app] [info] Handle N4 Session Modification Response (PDU Session Id 6)
+[2026-12-29 10:27:44.317] [smf_app] [debug] Checking if QFI 1 is served in edges
+[2026-12-29 10:27:44.317] [smf_app] [debug] Checking if QFI 1 is served in edges
+[2026-12-29 10:27:44.317] [smf_app] [debug] Session procedure type: PDU_SESSION_ESTABLISHMENT_UE_REQUESTED
+[2026-12-29 10:27:44.317] [smf_app] [debug] UPF graph in SMF finished
+[2026-12-29 10:27:44.317] [smf_n1 ] [debug] Created new QoS rule with ID 1 and 1 packet filters
+[2026-12-29 10:27:44.317] [smf_sbi] [debug] Register with the UDM for this PDU Session (ID 6)
+[2026-12-29 10:27:44.317] [smf_app] [debug] Promise ID generated 19
+[2026-12-29 10:27:44.317] [smf_sbi] [debug] Register with the UDM for this PDU Session (ID 6)
+[2026-12-29 10:27:44.317] [smf_sbi] [debug] UDM's URI: http://udm.5gc.mnc20.mcc999.3gppnetwork.org:8080/nudm-uecm/v1/imsi-999700000190126/registrations/smf-registrations/6 
+[2026-12-29 10:27:44.317] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:44.321] [smf_sbi] [info] Selected home UDM http://udm.5gc.mnc70.mcc999.3gppnetwork.org:8080 via local NRF/SEPP; serving PLMN 99920
+[2026-12-29 10:27:44.321] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:44.323] [smf_sbi] [debug] Register with UDM for this PDU Session, response from UDM
+[2026-12-29 10:27:44.323] [smf_sbi] [debug] Response data 
+[2026-12-29 10:27:44.323] [smf_sbi] [debug] HTTP Response Code: 400
+[2026-12-29 10:27:44.323] [smf_sbi] [warning] Could not get response from UDM, URI http://udm.5gc.mnc20.mcc999.3gppnetwork.org:8080/nudm-uecm/v1/imsi-999700000190126/registrations/smf-registrations/6
+[2026-12-29 10:27:44.323] [smf_app] [debug] Trigger the response from SMF: Set promise with ID 19 to ready
+[2026-12-29 10:27:44.323] [smf_app] [debug] Got result for promise ID 19
+[2026-12-29 10:27:44.323] [smf_app] [error] Home UDM registration failed for established PDU session
+[2026-12-29 10:27:44.323] [smf_app] [info] PDU Session Establishment Request (UE-Initiated)
+[2026-12-29 10:27:44.323] [smf_app] [info] Set PDU Session Status to PDU Session Status Active
+[2026-12-29 10:27:44.323] [smf_app] [info] Set upCnxState to UPCNX_STATE_ACTIVATED
+[2026-12-29 10:27:44.323] [smf_app] [info] SMF context: 
+ 
+SMF CONTEXT:
+SUPI:				imsi-999700000190126
+PDU SESSION:				
+	Default QFI:		No QFI available
+	N3:
+- UPF Graph Edge
+  + Interface Type.............................: N3
+  + NWI........................................: 
+  + Uplink.....................................: No
+
+	PDU Session ID:			6
+	DNN:			oai-lbo
+	S-NSSAI:			sst, sd: 1, ffffff
+	PDN type:		IPV4
+	PAA IPv4:		12.1.1.2
+	Default QFI:		No QFI available
+	SEID:			2
+	N3:
+- UPF Graph Edge
+  + Interface Type.............................: N3
+  + NWI........................................: 
+  + Uplink.....................................: No
+  + PDR ID.....................................: 1
+  + FAR ID.....................................: 2
+
+
+[2026-12-29 10:27:44.323] [smf_app] [debug] Send request to N11 to triger FlexCN, SMF Context ID 0x12e8545f 
+[2026-12-29 10:27:44.323] [smf_app] [debug] Get PDU Session information related to SMF Context ID 0x12e8545f 
+[2026-12-29 10:27:44.323] [smf_app] [debug] Get PDU Session information related to SMF Context ID 0x12e8545f 
+[2026-12-29 10:27:44.323] [smf_app] [info] Find PDU Session with ID 6
+[2026-12-29 10:27:44.323] [smf_app] [info] Find PDU Session with ID 6
+[2026-12-29 10:27:44.323] [smf_app] [debug] Send request to N11 to triger FlexCN (Event Exposure), SUPI imsi-999700000190126 , PDU Session ID 6, HTTP version 1
+[2026-12-29 10:27:44.323] [smf_app] [debug] No subscription available for this event
+[2026-12-29 10:27:44.323] [smf_app] [debug] Send request to N11 to triger FlexCN, SMF Context ID 0x12e8545f 
+[2026-12-29 10:27:44.323] [smf_app] [debug] Get PDU Session information related to SMF Context ID 0x12e8545f 
+[2026-12-29 10:27:44.323] [smf_app] [info] Find PDU Session with ID 6
+[2026-12-29 10:27:44.323] [smf_app] [debug] No subscription available for this event
+[2026-12-29 10:27:44.323] [smf_app] [debug] Send request to N11 to triger FlexCN, SMF Context ID 0x12e8545f 
+[2026-12-29 10:27:44.323] [smf_app] [debug] Get PDU Session information related to SMF Context ID 0x12e8545f 
+[2026-12-29 10:27:44.323] [smf_app] [info] Find PDU Session with ID 6
+[2026-12-29 10:27:44.323] [smf_app] [debug] No subscription available for this event
+[2026-12-29 10:27:44.323] [smf_app] [debug] Send request to N11 to triger pdusesest, SMF Context ID 0x12e8545f 
+[2026-12-29 10:27:44.323] [smf_app] [debug] Get PDU Session information related to SMF Context ID 0x12e8545f 
+[2026-12-29 10:27:44.323] [smf_app] [debug] Get PDU Session information related to SMF Context ID 0x12e8545f 
+[2026-12-29 10:27:44.323] [smf_app] [info] Find PDU Session with ID 6
+[2026-12-29 10:27:44.323] [smf_app] [info] Find PDU Session with ID 6
+[2026-12-29 10:27:44.323] [smf_app] [debug] Send request to N11 to triger PDU_SES_EST (Event Exposure), SUPI imsi-999700000190126, PDU Session ID 6, HTTP version 1
+[2026-12-29 10:27:44.323] [smf_app] [debug] No subscription available for this event
+[2026-12-29 10:27:44.323] [smf_app] [debug] Send request to N11 to triger FlexCN, SMF Context ID 0x12e8545f 
+[2026-12-29 10:27:44.323] [smf_app] [debug] Get PDU Session information related to SMF Context ID 0x12e8545f 
+[2026-12-29 10:27:44.323] [smf_app] [debug] Get PDU Session information related to SMF Context ID 0x12e8545f 
+[2026-12-29 10:27:44.323] [smf_app] [info] Find PDU Session with ID 6
+[2026-12-29 10:27:44.323] [smf_app] [info] Find PDU Session with ID 6
+[2026-12-29 10:27:44.323] [smf_app] [debug] Send request to N11 to triger FlexCN (Event Exposure), SUPI imsi-999700000190126, PDU Session ID 6, HTTP version  1
+[2026-12-29 10:27:44.323] [smf_app] [debug] No subscription available for this event
+[2026-12-29 10:27:44.323] [smf_app] [info] Sending ITTI message N11_SESSION_UPDATE_SM_CONTEXT_RESPONSE to task TASK_SMF_APP
+[2026-12-29 10:27:44.323] [smf_app] [info] Handle N4 Session Modification Response
+[2026-12-29 10:27:44.323] [smf_app] [debug] PDU Session Update SM Context: Set promise with ID 17 to ready
+[2026-12-29 10:27:44.323] [smf_app] [debug] Trigger the response from SMF: Set promise with ID 17 to ready
+[2026-12-29 10:27:44.323] [smf_api] [debug] Got result for promise ID 17
+[2026-12-29 10:27:44.323] [smf_api] [debug] Json data {"cause":255}
+[2026-12-29 10:27:45.775] [smf_n4 ] [info] TIME-OUT event timer id 26
+[2026-12-29 10:27:46.415] [smf_n4 ] [info] TIME-OUT event timer id 30
+[2026-12-29 10:27:49.232] [smf_n4 ] [info] TIME-OUT event timer id 33
+[2026-12-29 10:27:49.317] [smf_n4 ] [info] TIME-OUT event timer id 35
+[2026-12-29 10:27:50.468] [smf_app] [info] TIME-OUT event timer id 24
+[2026-12-29 10:27:50.468] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+[2026-12-29 10:27:50.468] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+[2026-12-29 10:27:50.468] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+[2026-12-29 10:27:50.468] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/a4d81c66-d623-4390-b696-293ff839daaf
+[2026-12-29 10:27:50.469] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:27:50.470] [smf_sbi] [debug] Response data 
+[2026-12-29 10:27:50.470] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+[2026-12-29 10:27:50.470] [smf_sbi] [debug] NF Update, response from NRF: 
+ 
+[2026-12-29 10:27:50.470] [smf_app] [debug] NF Update NF response
+[2026-12-29 10:27:50.470] [smf_app] [debug] SMF has successfully registered to NRF.
+[2026-12-29 10:27:50.470] [smf_app] [debug] Set NRF Heartbeat timer (10)
+[2026-12-29 10:27:51.416] [smf_n4 ] [info] TIME-OUT event timer id 31
+[2026-12-29 10:27:51.416] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9398732145197715671 starting
+[2026-12-29 10:27:51.416] [smf_n4 ] [info] handle_receive(16 bytes)
+[2026-12-29 10:27:51.416] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+[2026-12-29 10:27:56.416] [smf_n4 ] [info] TIME-OUT event timer id 39
+[2026-12-29 10:28:00.470] [smf_app] [info] TIME-OUT event timer id 36
+[2026-12-29 10:28:00.470] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+[2026-12-29 10:28:00.470] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+[2026-12-29 10:28:00.470] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+[2026-12-29 10:28:00.470] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/a4d81c66-d623-4390-b696-293ff839daaf
+[2026-12-29 10:28:00.470] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:28:00.472] [smf_sbi] [debug] Response data 
+[2026-12-29 10:28:00.472] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+[2026-12-29 10:28:00.472] [smf_sbi] [debug] NF Update, response from NRF: 
+ 
+[2026-12-29 10:28:00.472] [smf_app] [debug] NF Update NF response
+[2026-12-29 10:28:00.472] [smf_app] [debug] SMF has successfully registered to NRF.
+[2026-12-29 10:28:00.472] [smf_app] [debug] Set NRF Heartbeat timer (10)
+[2026-12-29 10:28:01.416] [smf_n4 ] [info] TIME-OUT event timer id 40
+[2026-12-29 10:28:01.416] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9398732145197715671 starting
+[2026-12-29 10:28:01.416] [smf_n4 ] [info] handle_receive(16 bytes)
+[2026-12-29 10:28:01.416] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+[2026-12-29 10:28:06.416] [smf_n4 ] [info] TIME-OUT event timer id 44
+[2026-12-29 10:28:10.472] [smf_app] [info] TIME-OUT event timer id 41
+[2026-12-29 10:28:10.472] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+[2026-12-29 10:28:10.472] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+[2026-12-29 10:28:10.472] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+[2026-12-29 10:28:10.472] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/a4d81c66-d623-4390-b696-293ff839daaf
+[2026-12-29 10:28:10.472] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:28:10.473] [smf_sbi] [debug] Response data 
+[2026-12-29 10:28:10.473] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+[2026-12-29 10:28:10.473] [smf_sbi] [debug] NF Update, response from NRF: 
+ 
+[2026-12-29 10:28:10.473] [smf_app] [debug] NF Update NF response
+[2026-12-29 10:28:10.473] [smf_app] [debug] SMF has successfully registered to NRF.
+[2026-12-29 10:28:10.473] [smf_app] [debug] Set NRF Heartbeat timer (10)
+[2026-12-29 10:28:11.416] [smf_n4 ] [info] TIME-OUT event timer id 45
+[2026-12-29 10:28:11.416] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9398732145197715671 starting
+[2026-12-29 10:28:11.416] [smf_n4 ] [info] handle_receive(16 bytes)
+[2026-12-29 10:28:11.416] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+[2026-12-29 10:28:16.416] [smf_n4 ] [info] TIME-OUT event timer id 49
+[2026-12-29 10:28:20.473] [smf_app] [info] TIME-OUT event timer id 46
+[2026-12-29 10:28:20.473] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+[2026-12-29 10:28:20.473] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+[2026-12-29 10:28:20.473] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+[2026-12-29 10:28:20.473] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/a4d81c66-d623-4390-b696-293ff839daaf
+[2026-12-29 10:28:20.473] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:28:20.475] [smf_sbi] [debug] Response data 
+[2026-12-29 10:28:20.475] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+[2026-12-29 10:28:20.475] [smf_sbi] [debug] NF Update, response from NRF: 
+ 
+[2026-12-29 10:28:20.475] [smf_app] [debug] NF Update NF response
+[2026-12-29 10:28:20.475] [smf_app] [debug] SMF has successfully registered to NRF.
+[2026-12-29 10:28:20.475] [smf_app] [debug] Set NRF Heartbeat timer (10)
+[2026-12-29 10:28:21.417] [smf_n4 ] [info] TIME-OUT event timer id 50
+[2026-12-29 10:28:21.417] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9398732145197715671 starting
+[2026-12-29 10:28:21.417] [smf_n4 ] [info] handle_receive(16 bytes)
+[2026-12-29 10:28:21.417] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+[2026-12-29 10:28:26.417] [smf_n4 ] [info] TIME-OUT event timer id 54
+[2026-12-29 10:28:30.475] [smf_app] [info] TIME-OUT event timer id 51
+[2026-12-29 10:28:30.475] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+[2026-12-29 10:28:30.475] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+[2026-12-29 10:28:30.475] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+[2026-12-29 10:28:30.475] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/a4d81c66-d623-4390-b696-293ff839daaf
+[2026-12-29 10:28:30.475] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:28:30.476] [smf_sbi] [debug] Response data 
+[2026-12-29 10:28:30.476] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+[2026-12-29 10:28:30.476] [smf_sbi] [debug] NF Update, response from NRF: 
+ 
+[2026-12-29 10:28:30.476] [smf_app] [debug] NF Update NF response
+[2026-12-29 10:28:30.476] [smf_app] [debug] SMF has successfully registered to NRF.
+[2026-12-29 10:28:30.476] [smf_app] [debug] Set NRF Heartbeat timer (10)
+[2026-12-29 10:28:31.417] [smf_n4 ] [info] TIME-OUT event timer id 55
+[2026-12-29 10:28:31.417] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9398732145197715671 starting
+[2026-12-29 10:28:31.417] [smf_n4 ] [info] handle_receive(16 bytes)
+[2026-12-29 10:28:31.417] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12
+[2026-12-29 10:28:36.417] [smf_n4 ] [info] TIME-OUT event timer id 59
+[2026-12-29 10:28:40.476] [smf_app] [info] TIME-OUT event timer id 56
+[2026-12-29 10:28:40.476] [smf_app] [debug] Send ITTI msg to N11 task to trigger NRF Heartbeat
+[2026-12-29 10:28:40.476] [smf_sbi] [debug] Send NF Update to NRF (HTTP version 2)
+[2026-12-29 10:28:40.476] [smf_sbi] [debug] Send NF Update to NRF, Msg body [{"op":"replace","path":"/nfStatus","value":"REGISTERED"}]
+[2026-12-29 10:28:40.476] [smf_sbi] [debug] Send NF Update to NRF, NRF URL http://nrf.5gc.mnc20.mcc999.3gppnetwork.org:8080/nnrf-nfm/v1/nf-instances/a4d81c66-d623-4390-b696-293ff839daaf
+[2026-12-29 10:28:40.476] [smf_sbi] [debug] Send a simple HTTP request
+[2026-12-29 10:28:40.478] [smf_sbi] [debug] Response data 
+[2026-12-29 10:28:40.478] [smf_sbi] [debug] NF Instance Update, response from NRF, HTTP Code: 204
+[2026-12-29 10:28:40.478] [smf_sbi] [debug] NF Update, response from NRF: 
+ 
+[2026-12-29 10:28:40.478] [smf_app] [debug] NF Update NF response
+[2026-12-29 10:28:40.478] [smf_app] [debug] SMF has successfully registered to NRF.
+[2026-12-29 10:28:40.478] [smf_app] [debug] Set NRF Heartbeat timer (10)
+[2026-12-29 10:28:41.417] [smf_n4 ] [info] TIME-OUT event timer id 60
+[2026-12-29 10:28:41.417] [smf_n4 ] [info] PFCP HEARTBEAT PROCEDURE hash 9398732145197715671 starting
+[2026-12-29 10:28:41.417] [smf_n4 ] [info] handle_receive(16 bytes)
+[2026-12-29 10:28:41.417] [smf_n4 ] [debug] handle_receive_pfcp_msg msg type 2 length 12

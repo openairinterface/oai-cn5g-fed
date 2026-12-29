@@ -1,0 +1,410 @@
+# SPDX-License-Identifier: MIT
+#
+# Roaming of a commercial phone over the air: the phone with a SIM card of the
+# home PLMN (999/70) registers in the visited PLMN (999/20), whose gNB uses a
+# LibreSDR. The home subscription selects the roaming type for each DNN:
+# "oai-hr" is home-routed (V-SMF/V-UPF and H-SMF/H-UPF, N16 through the
+# SEPPs, N9 over the inter-PLMN network), "oai-lbo" uses local breakout.
+
+services:
+######################################################################################
+#                             Visited PLMN (MCC: 999, MNC: 20)                 #
+######################################################################################
+    mysql-visited:
+        container_name: "mysql-visited"
+        image: mysql:9.6.0
+        volumes:
+            - ./database/roaming/oai_roaming_db_A.sql:/docker-entrypoint-initdb.d/oai_db.sql
+            - ./healthscripts/mysql-healthcheck2.sh:/tmp/mysql-healthcheck.sh
+            - mysql_visited_data:/var/lib/mysql
+        environment:
+            - TZ=Europe/Paris
+            - MYSQL_DATABASE=oai_db
+            - MYSQL_USER=test
+            - MYSQL_PASSWORD=test
+            - MYSQL_ROOT_PASSWORD=linux
+        networks:
+            public_net_visited:
+                ipv4_address: 192.168.71.131
+
+    oai-nrf-visited:
+        container_name: "nrf.5gc.mnc20.mcc999.3gppnetwork.org"
+        image: oai-nrf:roaming-hr
+        expose:
+            - 80/tcp
+            - 8080/tcp
+        volumes:
+            - ./conf/roaming-cots/visited.yaml:/openair-nrf/etc/config.yaml
+        environment:
+            - TZ=Europe/Paris
+        networks:
+            public_net_visited:
+                ipv4_address: 192.168.71.136
+
+    oai-udr-visited:
+        container_name: "udr.5gc.mnc20.mcc999.3gppnetwork.org"
+        image: oai-udr:roaming-hr
+        expose:
+            - 80/tcp
+            - 8080/tcp
+        volumes:
+            - ./conf/roaming-cots/visited.yaml:/openair-udr/etc/config.yaml
+        environment:
+            - TZ=Europe/Paris
+        depends_on:
+            - mysql-visited
+            - oai-nrf-visited
+        networks:
+            public_net_visited:
+                ipv4_address: 192.168.71.134
+
+    oai-udm-visited:
+        container_name: "udm.5gc.mnc20.mcc999.3gppnetwork.org"
+        image: oai-udm:roaming-hr
+        expose:
+            - 80/tcp
+            - 8080/tcp
+        volumes:
+            - ./conf/roaming-cots/visited.yaml:/openair-udm/etc/config.yaml
+        environment:
+            - TZ=Europe/Paris
+        depends_on:
+            - oai-nrf-visited
+            - oai-udr-visited
+        networks:
+            public_net_visited:
+                ipv4_address: 192.168.71.135
+
+    oai-ausf-visited:
+        container_name: "ausf.5gc.mnc20.mcc999.3gppnetwork.org"
+        image: oaisoftwarealliance/oai-ausf:develop
+        expose:
+            - 80/tcp
+            - 8080/tcp
+        volumes:
+            - ./conf/roaming-cots/visited.yaml:/openair-ausf/etc/config.yaml
+        environment:
+            - TZ=Europe/Paris
+        depends_on:
+            - oai-nrf-visited
+            - oai-udm-visited
+        networks:
+            public_net_visited:
+                ipv4_address: 192.168.71.133
+
+    oai-amf-visited:
+        container_name: "amf.5gc.mnc20.mcc999.3gppnetwork.org"
+        image: oai-amf:roaming-hr
+        expose:
+            - 80/tcp
+            - 8080/tcp
+            - 38412/sctp
+        volumes:
+            - ./conf/roaming-cots/visited.yaml:/openair-amf/etc/config.yaml
+        environment:
+            - TZ=Europe/Paris
+            - INT_ALGO_LIST=["NIA2" , "NIA1"]
+            - CIPH_ALGO_LIST=["NEA0" , "NEA2", "NEA1"]
+        depends_on:
+            - oai-nrf-visited
+            - oai-ausf-visited
+        networks:
+            public_net_visited:
+                ipv4_address: 192.168.71.137
+
+    oai-smf-visited:
+        container_name: "smf.5gc.mnc20.mcc999.3gppnetwork.org"
+        image: oai-smf:roaming-hr
+        expose:
+            - 80/tcp
+            - 8080/tcp
+            - 8805/udp
+        volumes:
+            - ./conf/roaming-cots/visited.yaml:/openair-smf/etc/config.yaml
+        environment:
+            - TZ=Europe/Paris
+        depends_on:
+            - oai-nrf-visited
+            - oai-amf-visited
+        networks:
+            public_net_visited:
+                ipv4_address: 192.168.71.138
+
+    oai-upf-visited:
+        container_name: "upf.5gc.mnc20.mcc999.3gppnetwork.org"
+        image: oai-upf:roaming-hr
+        expose:
+            - 80/tcp
+            - 8080/tcp
+            - 2152/udp
+            - 8805/udp
+        volumes:
+            - ./conf/roaming-cots/visited.yaml:/openair-upf/etc/config.yaml
+        environment:
+            - TZ=Europe/Paris
+        cap_add:
+            - NET_ADMIN
+            - SYS_ADMIN
+        cap_drop:
+            - ALL
+        privileged: true
+        labels:
+            # V-UPF address on the inter-PLMN network, N9 towards the H-UPF
+            - "org.openairinterface.n9.ipv4=192.168.72.139"
+        depends_on:
+            - oai-nrf-visited
+            - oai-smf-visited
+        networks:
+            public_net_visited:
+                ipv4_address: 192.168.71.139
+
+    oai-sepp-visited:
+        container_name: "sepp.5gc.mnc20.mcc999.3gppnetwork.org"
+        image: oai-sepp:roaming-hr
+        expose:
+            - 443/tcp
+            - 80/tcp
+            - 8080/tcp
+        environment:
+            - SSLKEYLOGFILE=/openair-sepp/certs/sslkeylog.log
+        volumes:
+            - ./conf/roaming-cots/visited.yaml:/openair-sepp/etc/config.yaml:ro
+            - ./conf/roaming/certs:/openair-sepp/certs/
+        cap_add:
+            - NET_ADMIN
+            - SYS_ADMIN
+        cap_drop:
+            - ALL
+        privileged: true
+        depends_on:
+            - oai-nrf-visited
+        networks:
+            public_net_visited:
+                ipv4_address: 192.168.71.132
+            public_net_roaming:
+                ipv4_address: 192.168.72.111
+
+    oai-gnb:
+        container_name: "oai-gnb"
+        image: oaisoftwarealliance/oai-gnb:develop
+        privileged: true               # USB access and real-time priority for the SDR
+        ulimits:
+            rtprio: 99
+            memlock: -1
+        environment:
+            - TZ=Europe/Paris
+            - UHD_IMAGES_DIR=/uhd
+            - USE_ADDITIONAL_OPTIONS=-E --continuous-tx --log_config.global_log_options level,nocolor,time
+        volumes:
+            - ./ran-conf/gnb.sa.band78.51prb.libresdr-roaming.conf:/opt/oai-gnb/etc/gnb.conf:ro
+            - ./libresdr-uhd-images:/uhd:ro
+            - /dev/bus/usb:/dev/bus/usb
+        depends_on:
+            - oai-amf-visited
+            - oai-upf-visited
+        networks:
+            public_net_visited:
+                ipv4_address: 192.168.71.140
+
+######################################################################################
+#                             Home PLMN (MCC: 999, MNC: 70)                 #
+######################################################################################
+    mysql-home:
+        container_name: "mysql-home"
+        image: mysql:9.6.0
+        volumes:
+            - ./database/roaming/oai_roaming_db_B.sql:/docker-entrypoint-initdb.d/oai_db.sql
+            - ./healthscripts/mysql-healthcheck2.sh:/tmp/mysql-healthcheck.sh
+            - mysql_home_data:/var/lib/mysql
+        environment:
+            - TZ=Europe/Paris
+            - MYSQL_DATABASE=oai_db
+            - MYSQL_USER=test
+            - MYSQL_PASSWORD=test
+            - MYSQL_ROOT_PASSWORD=linux
+        networks:
+            public_net_home:
+                ipv4_address: 192.168.73.131
+
+    oai-nrf-home:
+        container_name: "nrf.5gc.mnc70.mcc999.3gppnetwork.org"
+        image: oai-nrf:roaming-hr
+        expose:
+            - 80/tcp
+            - 8080/tcp
+        volumes:
+            - ./conf/roaming-cots/home.yaml:/openair-nrf/etc/config.yaml
+            - ./conf/roaming/certs:/openair-sepp/certs/
+        environment:
+            - TZ=Europe/Paris
+        networks:
+            public_net_home:
+                ipv4_address: 192.168.73.132
+
+    oai-udr-home:
+        container_name: "udr.5gc.mnc70.mcc999.3gppnetwork.org"
+        image: oai-udr:roaming-hr
+        expose:
+            - 80/tcp
+            - 8080/tcp
+        volumes:
+            - ./conf/roaming-cots/home.yaml:/openair-udr/etc/config.yaml
+        environment:
+            - TZ=Europe/Paris
+        depends_on:
+            - mysql-home
+            - oai-nrf-home
+        networks:
+            public_net_home:
+                ipv4_address: 192.168.73.134
+
+    oai-udm-home:
+        container_name: "udm.5gc.mnc70.mcc999.3gppnetwork.org"
+        image: oai-udm:roaming-hr
+        expose:
+            - 80/tcp
+            - 8080/tcp
+        volumes:
+            - ./conf/roaming-cots/home.yaml:/openair-udm/etc/config.yaml
+        environment:
+            - TZ=Europe/Paris
+        depends_on:
+            - oai-nrf-home
+            - oai-udr-home
+        networks:
+            public_net_home:
+                ipv4_address: 192.168.73.135
+
+    oai-ausf-home:
+        container_name: "ausf.5gc.mnc70.mcc999.3gppnetwork.org"
+        image: oaisoftwarealliance/oai-ausf:develop
+        expose:
+            - 80/tcp
+            - 8080/tcp
+        volumes:
+            - ./conf/roaming-cots/home.yaml:/openair-ausf/etc/config.yaml
+        environment:
+            - TZ=Europe/Paris
+        depends_on:
+            - oai-nrf-home
+            - oai-udm-home
+        networks:
+            public_net_home:
+                ipv4_address: 192.168.73.133
+
+    oai-amf-home:
+        container_name: "amf.5gc.mnc70.mcc999.3gppnetwork.org"
+        image: oai-amf:roaming-hr
+        expose:
+            - 80/tcp
+            - 8080/tcp
+            - 38412/sctp
+        volumes:
+            - ./conf/roaming-cots/home.yaml:/openair-amf/etc/config.yaml
+        environment:
+            - TZ=Europe/Paris
+        depends_on:
+            - oai-nrf-home
+            - oai-ausf-home
+        networks:
+            public_net_home:
+                ipv4_address: 192.168.73.137
+
+    oai-smf-home:
+        container_name: "smf.5gc.mnc70.mcc999.3gppnetwork.org"
+        image: oai-smf:roaming-hr
+        expose:
+            - 80/tcp
+            - 8080/tcp
+            - 8805/udp
+        volumes:
+            - ./conf/roaming-cots/home.yaml:/openair-smf/etc/config.yaml
+        environment:
+            - TZ=Europe/Paris
+        depends_on:
+            - oai-nrf-home
+            - oai-amf-home
+        networks:
+            public_net_home:
+                ipv4_address: 192.168.73.138
+
+    oai-upf-home:
+        container_name: "upf.5gc.mnc70.mcc999.3gppnetwork.org"
+        image: oai-upf:roaming-hr
+        expose:
+            - 80/tcp
+            - 8080/tcp
+            - 2152/udp
+            - 8805/udp
+        volumes:
+            - ./conf/roaming-cots/home.yaml:/openair-upf/etc/config.yaml
+        environment:
+            - TZ=Europe/Paris
+        cap_add:
+            - NET_ADMIN
+            - SYS_ADMIN
+        cap_drop:
+            - ALL
+        privileged: true
+        labels:
+            # H-UPF address on the inter-PLMN network, N9 towards the V-UPF
+            - "org.openairinterface.n9.ipv4=192.168.72.239"
+        depends_on:
+            - oai-nrf-home
+            - oai-smf-home
+        networks:
+            public_net_home:
+                ipv4_address: 192.168.73.139
+
+    oai-sepp-home:
+        container_name: "sepp.5gc.mnc70.mcc999.3gppnetwork.org"
+        image: oai-sepp:roaming-hr
+        expose:
+            - 443/tcp
+            - 80/tcp
+            - 8080/tcp
+        volumes:
+            - ./conf/roaming-cots/home.yaml:/openair-sepp/etc/config.yaml:ro
+            - ./conf/roaming/certs:/openair-sepp/certs/
+        cap_add:
+            - NET_ADMIN
+            - SYS_ADMIN
+        cap_drop:
+            - ALL
+        privileged: true
+        depends_on:
+            - oai-nrf-home
+        networks:
+            public_net_home:
+                ipv4_address: 192.168.73.136
+            public_net_roaming:
+                ipv4_address: 192.168.72.222
+
+
+networks:
+    public_net_visited:
+        driver: bridge
+        name: oai-public-net-visited
+        ipam:
+            config:
+                - subnet: 192.168.71.0/24
+        driver_opts:
+            com.docker.network.bridge.name: "cn5g-visited"
+    public_net_roaming:
+        name: oai-public-roam
+        ipam:
+            config:
+                - subnet: 192.168.72.0/24
+        driver_opts:
+            com.docker.network.bridge.name: "cn5g-roam"
+    public_net_home:
+        driver: bridge
+        name: oai-public-net-home
+        ipam:
+            config:
+                - subnet: 192.168.73.0/24
+        driver_opts:
+            com.docker.network.bridge.name: "cn5g-home"
+volumes:
+    mysql_visited_data:
+    mysql_home_data:
